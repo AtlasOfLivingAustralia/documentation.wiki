@@ -1,4 +1,4 @@
-# Atlas of Living Scotland    production environment details
+# Atlas of Living Scotland production environment details
 
 ![](https://raw.githubusercontent.com/nbnuk/als-install/master/Arch.jpg)
 
