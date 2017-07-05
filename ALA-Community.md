@@ -1,4 +1,4 @@
-# ALA API
+# ALA Community
 
 Here are useful informations about the ALA community : 
 
