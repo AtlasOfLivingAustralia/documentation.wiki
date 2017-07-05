@@ -12,7 +12,7 @@
     * [[GBIF Portugal|GBIF-Portugal-production-environment]]
     * [[GBIF Spain|GBIF-Spain-production-environment]]
 * ALA modules
-    * [[Modules informations.md|Modules_informations]]
+    * [[Modules informations|Modules_informations]]
     * [[ALA API|ALA-API]]
     * [[ALA4R|ALA4R]]
     * [[Image Service|Image-service]]
