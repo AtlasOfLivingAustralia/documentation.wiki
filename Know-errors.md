@@ -1,4 +1,4 @@
-#Dealing with CorruptSSTableException
+# Dealing with CorruptSSTableException
 
 ## Procedure
 
