@@ -24,7 +24,7 @@
 * Data management in ALA Architecture
     * [[Resume|Resume]]
     * [[Vocabulary in ALA|Vocabulary-ALA]]
-    * [[Step 0 : Information needed|Informations needed]]
+    * [[Step 0 : Information needed|Information needed]]
     * [[Step 1 : Upload data|Upload-data]]
     * [[Step 2 : Data mappings|Data-mappings]]
     * [[Step 3 : Data ingestion|Data-ingestion]]
