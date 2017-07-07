@@ -1,5 +1,3 @@
-# ALA Community
-
 Here are useful informations about the ALA community : 
 
 ## What is ALA
