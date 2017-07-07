@@ -1,11 +1,3 @@
-This is current production environment of GBIF France for the occurrence research engine (generic-hub) and metadata portal (collectory) architecture. 
-
-![GBIF France architecture](https://github.com/gbiffrance/documentation/blob/master/screenshot/GBIF_France_architecture.PNG)
-
-----------
-
-# New pattern :
-
 ## Presentation
 
 The Atlas of Living France portal (ALF portal) can be found here : http://portail.gbif.fr/
