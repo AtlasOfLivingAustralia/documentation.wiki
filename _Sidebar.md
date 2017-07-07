@@ -24,7 +24,7 @@
 * Data management in ALA Systems
     * [[Prerequisites|Prerequisites]]
     * [[Vocabulary in ALA|Vocabulary-ALA]]
-    * [[Data paths|Data-paths]]
+    * [[Loading data|Loading-data]]
     * [[Upload data|Upload-data]]
     * [[Data mappings|Data-mappings]]
     * [[Data ingestion|Data-ingestion]]
@@ -54,4 +54,3 @@
     * [[Good practices|Good-practices]]
 * Study case
     * [[Setting up Atlas of Living Scotland|Setting-up-Atlas-of-Living-Scotland]]
-    * [[Setting up Atlas of Living Belgium|Setting-up-Atlas-of-Living-Belgium]]
