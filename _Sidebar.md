@@ -13,7 +13,7 @@
     * [[GBIF Spain|GBIF-Spain-production-environment]]
 * ALA modules
     * [[Modules informations|Modules-informations]]
-    * [[Modules specification|Modules-specification]]
+    * [[Modules specifications|Modules-specifications]]
     * [[ALA API|ALA-API]]
     * [[ALA4R|ALA4R]]
     * [[Image Service|Image-service]]
