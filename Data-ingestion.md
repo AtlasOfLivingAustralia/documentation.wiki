@@ -1,4 +1,4 @@
-@todo : to be completed ?
+@Todo : to be completed ?
 
 ## Ingest of resources
 
@@ -81,10 +81,12 @@ With the `-t` option, you will give the number of CPU you want to use for the pr
 
 With the `-ps` option, you will give the number of occurrences per pages on SOLR. 
 
-## use & good pratices of Biocache
+## Use & good pratices of Biocache
 		
-@todo : to be completed ; don't enter on biocache for biocache command line (flag by institution/ALA production)
-	
-## command for spatial module
+@Todo : Tips and good pratices to add
 
-@todo : to be completed
+@Todo : Tips : You don't need to enter on biocache environnment to execute biocache command line (flag by institution/ALA production)
+	
+## Command for spatial module
+
+@Todo : Instruction to add
