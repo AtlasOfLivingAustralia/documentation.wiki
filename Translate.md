@@ -1,3 +1,5 @@
+## Crowdin
+
 Crowdin is a localization project management platfom and translation tool for developers and website owners. It was choose by the ALA community because of this friendly interface and easy ways to use.
 
 A good way to start is here :
@@ -6,7 +8,7 @@ A good way to start is here :
 
 To contribute in the i18n project, please visit the page of the project: [https://crowdin.com/project/ala-i18n/](https://crowdin.com/project/ala-i18n/) and request your participation to one of managers.
 
-** Note: **
+** Note:
 
  * If you use Crowdin on your website, don't forget to add the Crowdin logo on your pages.
 
