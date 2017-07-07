@@ -4,7 +4,7 @@
     * [[ALA Community|ALA-Community]]
     * [[Presentations of ALA project|Presentations-ala-project]]
     * [[Roadmap|RoadMap]]
-* ALA portals in production
+* Portals in production
     * [[Atlas of Living Australia|ALA-production-environment]]  
     * [[Atlas of Living Scotland|ALS-production-environment]]
     * [[GBIF Argentina|GBIF-Argentina-production-environment]] 
@@ -21,34 +21,33 @@
     * [[First steps|First-steps]]
     * [[Requirements|Requirements]]
     * [[Installation|Installation]]
-* Data management in ALA Systems
-    * [[Prerequisites|Prerequisites]]
+* Data management in ALA Architecture
+    * [[Resume|Resume]]
     * [[Vocabulary in ALA|Vocabulary-ALA]]
-    * [[Loading data|Loading-data]]
-    * [[Upload data|Upload-data]]
-    * [[Data mappings|Data-mappings]]
-    * [[Data ingestion|Data-ingestion]]
+    * [[Step 0 : Information needed|Informations needed]]
+    * [[Step 1 : Upload data|Upload-data]]
+    * [[Step 2 : Data mappings|Data-mappings]]
+    * [[Step 3 : Data ingestion|Data-ingestion]]
     * [[GBIF-ALA correlation|GBIF-ALA-correlation]]
     * [[Name indexer|Name-indexer]]
 * DataHub
     * [[Presentation|Presentation]]    
 * Customization
     * [[Good pratices to customisation|Good-pratices-customisation]]
+    * [[Styling the web app|Styling-the-web-app]]
     * [[Cases of customisation|Cases-of-customisations]]
-        * [[Styling the web app|Styling-the-web-app]]
-    * [[MySQL modification|MySQL-modification]]
+    * [[MySQL modifications|MySQL-modifications]]
 * Internationalization (i18n)
     * [[Introduction|Introduction]]
     * [[Translate|Translate]]
     * [[Know issues|Know-issues]]
     * [[Multilingual management|Multilingual management]]
 * Administration system
-    * [[Backup|Backup]]
+    * [[Backups|Backups]]
     * [[Know errors|Know-errors]]
-        * [[CorruptSSTableException | Dealing-with-CorruptSSTableException]]
     * [[Logs Location|Logs-location]]
     * [[Google API|Google-API]]
-    * [[Secure systems|Secure-systems]]
+    * [[Secure system|Secure-system]]
     * [[Composants versioning|Composants-versioning]]
 * Contribution to main project
     * [[Good practices|Good-practices]]
