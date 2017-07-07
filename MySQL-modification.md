@@ -1,1 +1,1 @@
-@todo : to be completed
+@Todo : to be completed with informations about BDD choose by example
