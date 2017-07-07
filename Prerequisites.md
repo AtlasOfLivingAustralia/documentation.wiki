@@ -1,1 +1,0 @@
-@Todo : to be completed with notion and all the informations the user need to know
