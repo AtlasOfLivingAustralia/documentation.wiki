@@ -26,5 +26,5 @@ However, in this guide, the [Vagrantfile](https://github.com/AtlasOfLivingAustra
 
 Now you're ready to start the actual installation of the ALA portal.
 
-#### Tested environment
+## Tested environment
 * Vagrant 1.6.2 + VirtualBox v4.3.12 r93733 + Ansible 1.6.1 on Mac OS X 10.8.5.
