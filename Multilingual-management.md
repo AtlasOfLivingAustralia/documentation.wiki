@@ -1,3 +1,3 @@
 Implemented by the GBIF Spain
 
-@todo : to be completed
+@todo : information to add by Santiago
