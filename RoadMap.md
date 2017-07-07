@@ -1,5 +1,3 @@
-# Roadmap
-
 1. Upgrade [biocache-hubs](https://github.com/AtlasOfLivingAustralia/biocache-hubs) and [generic-hub](https://github.com/AtlasOfLivingAustralia/generic-hub) to **Bootstrap 3**
 
 2. Upgrade [collectory-plugin](https://github.com/AtlasOfLivingAustralia/collectory-plugin) and [generic-collectory](https://github.com/AtlasOfLivingAustralia/generic-collectory) to **Bootstrap 3**
