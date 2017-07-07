@@ -75,9 +75,11 @@ But if it's more than that, you should do:
     biocache> bulk-processor
 
 ## Supported checklist formats
-@todo : To be written.
+
+@Todo : Text to add (mayby images as well)
 
 ## About homonyms
+
 The name indexing by default looks for `/data/lucene/sources/IRMNG_DWC_HOMONYMS` to analyse homonyms. If you have alternative homonyms to detect against, run `nameindexer` with `-irmng` flag and point to your own extracted homonym DwC-A.
 
-To avoid obvious homonym indexing error, you can provide taxonomy hints in the Collectory when you edit the metadata of data resources by providing a taxonomy hint. The URL would be `/collectory/dataResource/edit/[druid]?page=%2Fshared%2FeditTaxonomyHints`. (Replace [druid] with your own.)
+To avoid obvious homonym indexing error, you can provide taxonomy hints in the Collectory-hub when you edit the metadata of data resources by providing a taxonomy hint. The URL would be `/collectory/dataResource/edit/[druid]?page=%2Fshared%2FeditTaxonomyHints`. (Replace [druid] with your own.)
