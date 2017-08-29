@@ -5,10 +5,13 @@ In this page, we will list all talks and posters made by members of the Living A
 If you want to add more documents to this page or report a missing links, please contact dev@gbif.fr. 
 
 ### Table of contents
-* [TDWG 2016](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Presentations-ALA-project#tdwg-2016)
-* [Atlas of Living Australia workshop 2016](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Presentations-ALA-project#paris-workshop-2016)
-* [TDWG 2015](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Presentations-ALA-project#tdwg-2015)
-* [Atlas of Living Australia workshop 2015](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Presentations-ALA-project#paris-workshop-2015)
+[TDWG 2016](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Presentations-ALA-project#tdwg-2016)   
+[Atlas of Living Australia workshop 2016](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Presentations-ALA-project#paris-workshop-2016)   
+[GEO Bon Open Science Conference](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Presentations-ALA-project#geo-bon-open-science-conference)   
+[Public Symposium, GB22](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Presentations-ALA-project#public-symposium-gb22)   
+[Atlas of Living Australia workshop 2015](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Presentations-ALA-project#atlas-of-living-australia-workshop-2015)   
+[TDWG 2015](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Presentations-ALA-project#tdwg-2015)   
+[2nd CoopBioPlat workshop](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Presentations-ALA-project#2nd-coopbioplat-workshop)   
 
 ### TDWG 2016
 TDWG 2016 took place in Santa Clara de San Carlos, Costa Rica between the 5th and 9th of September.
