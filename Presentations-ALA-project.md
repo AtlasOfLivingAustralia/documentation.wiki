@@ -5,8 +5,8 @@ In this page, we will list all talks and posters made by members of the Living A
 If you want to add more documents to this page or report a missing links, please contact dev@gbif.fr. 
 
 ### Table of contents
-* Paris workshop 2015
-* TDWG 2015
+* [Paris workshop 2015](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Presentations-ALA-project#paris-workshop-2015)
+* [TDWG 2015](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Presentations-ALA-project#tdwg-2015)
 
 ### Paris workshop 2015 
 
