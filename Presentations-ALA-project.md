@@ -5,6 +5,8 @@ In this page, we will list all talks and posters made by members of the Living A
 If you want to add more documents to this page or report a missing links, please contact dev@gbif.fr. 
 
 ### Table of contents
+[International ALA workshop 2017]()   
+[European Nodes Meeting 2017]()   
 [TDWG 2016](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Presentations-ALA-project#tdwg-2016)   
 [Atlas of Living Australia workshop 2016](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Presentations-ALA-project#atlas-of-living-australia-workshop-2016)   
 [GEO Bon Open Science Conference](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Presentations-ALA-project#geo-bon-open-science-conference)   
@@ -12,6 +14,17 @@ If you want to add more documents to this page or report a missing links, please
 [Atlas of Living Australia workshop 2015](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Presentations-ALA-project#atlas-of-living-australia-workshop-2015)   
 [TDWG 2015](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Presentations-ALA-project#tdwg-2015)   
 [2nd CoopBioPlat workshop](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Presentations-ALA-project#2nd-coopbioplat-workshop)   
+
+### International ALA workshop 2017
+This workshop was a side event of the European Nodes Meeting 2017. It took place in Stockholm between the 8th and the 11th of May.
+
+#### Presentation
+
+### European Nodes Meeting 2017
+The ENM 2017 took place in Stockholm, Sweden between the 8th and the 11th of May. 
+
+#### Presentation
+
 
 ### TDWG 2016
 TDWG 2016 took place in Santa Clara de San Carlos, Costa Rica between the 5th and 9th of September.
@@ -107,6 +120,6 @@ Link: [GBIF.PT report](https://drive.google.com/file/d/0BxXroyZNSkrUb1lmNmlvSEZk
 Speaker: Marie-Elise Lecoq (GBIF France) <br />
 Link: [Atlas of Living France (ALF)](https://drive.google.com/file/d/0B8pUDYEQpQ1kQ1c3Rm5xTGIwNGs/view?usp=sharing)
 
-Speaker: Paco Pando (GBIF Spain), Rui Figueira (GBIF France), David Martin (ALA), Marie-Elise Lecoq (GBIF France), Fabien Cavière (GBIF France), Santiago Martinez de la Riva (GBIF Spain), Miguel Carboni (Ministry of Science and Technology, Argentina), Luis Eugênio Barbosa (GBIF Brazil)
-Type: video
+Speaker: Paco Pando (GBIF Spain), Rui Figueira (GBIF France), David Martin (ALA), Marie-Elise Lecoq (GBIF France), Fabien Cavière (GBIF France), Santiago Martinez de la Riva (GBIF Spain), Miguel Carboni (Ministry of Science and Technology, Argentina), Luis Eugênio Barbosa (GBIF Brazil) <br />
+Type: video <br />
 Link: [CoopBioPlat - Madrid 2015](https://youtu.be/molYVbldkwM)
