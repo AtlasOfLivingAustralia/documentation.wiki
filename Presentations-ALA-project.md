@@ -26,7 +26,7 @@ Writer: Marie-Elise Lecoq, Fabien Caviere, Dave Martin
 type: poster
 Link:
 
-### Atlas of Living Australia Workshop 2016
+### International ALA Workshop 2016
 This technical workshop took place in Madrid, Spain between the 3rd and 5th of October 2016. 
 
 #### Talks
@@ -61,7 +61,7 @@ Speaker: Paco Pando (GBIF Spain) <br />
 Type: presentation <br />
 Link: [ALA for nodes](https://drive.google.com/file/d/0BzNtzhUIIHeNX2Z1TUZESV9XMVE/view?usp=sharing)
 
-### Atlas of Living Australia workshop 2015 
+### International ALA workshop 2015 
 
 This technical workshop took place in Paris between the 4th and 5th of May 2015. For more information, you can access to the [official event website](http://enm-2015.gbif.fr/workshop/index).
 
@@ -106,3 +106,7 @@ Link: [GBIF.PT report](https://drive.google.com/file/d/0BxXroyZNSkrUb1lmNmlvSEZk
 
 Speaker: Marie-Elise Lecoq (GBIF France) <br />
 Link: [Atlas of Living France (ALF)](https://drive.google.com/file/d/0B8pUDYEQpQ1kQ1c3Rm5xTGIwNGs/view?usp=sharing)
+
+Speaker: Paco Pando (GBIF Spain), Rui Figueira (GBIF France), David Martin (ALA), Marie-Elise Lecoq (GBIF France), Fabien Cavière (GBIF France), Santiago Martinez de la Riva (GBIF Spain), Miguel Carboni (Ministry of Science and Technology, Argentina), Luis Eugênio Barbosa (GBIF Brazil)
+Type: video
+Link: [CoopBioPlat - Madrid 2015](https://youtu.be/molYVbldkwM)
