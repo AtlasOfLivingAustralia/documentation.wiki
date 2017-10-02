@@ -72,7 +72,7 @@ and then add that module to `ApplicationResources.groovy`:
         resource url: [dir:'js', file:'yourOrg.js']
     }
 
-##Grails tag##
+## Grails tag ##
 
 Format : `<g:tag_name option=”value_of_option” />`
 
