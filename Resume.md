@@ -1,3 +1,1 @@
-@todo : to be completed (texts)
-
-@todo : add diagram
+See sections 5 Loading data and  5.1 Type of data on the [[ALA Key Technical Documentation (English) |https://www.gbif.org/document/82847/ala-key-technical-documentation-english]]
