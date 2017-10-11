@@ -1,3 +1,1 @@
-@Todo : to be completed with general informations about modules (non technical)
-
-@Todo : links to other general documentations
+See the section 2.9 Technical basic principles on the [[ALA Key Technical Documentation (English) |https://www.gbif.org/document/82847/ala-key-technical-documentation-english]]
