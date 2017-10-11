@@ -1,1 +1,1 @@
-@Todo : Informations to add (idea, requirements, ...)
+See the section 2.6 Data Hub on the [[ALA Key Technical Documentation (English) |https://www.gbif.org/document/82847/ala-key-technical-documentation-english]]
