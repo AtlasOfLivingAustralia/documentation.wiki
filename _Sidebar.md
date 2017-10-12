@@ -1,8 +1,6 @@
 **Index**
 * [[Wiki home|Home]]
 * Community
-    * [[ALA Community|ALA-Community]]
-    * [[Presentations of ALA project|Presentations-ala-project]]
     * [[Roadmap|RoadMap]]
 * Portals in production
     * [[Atlas of Living Australia|ALA-production-environment]]  
