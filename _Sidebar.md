@@ -5,6 +5,7 @@
 * Portals in production
     * [[Atlas of Living Australia|ALA-production-environment]]  
     * [[Atlas of Living Scotland|ALS-production-environment]]
+    * [[Canadensys|Canadensys-production-environment]]
     * [[GBIF Argentina|GBIF-Argentina-production-environment]] 
     * [[GBIF France|GBIF-France-production-environment]]
     * [[GBIF Portugal|GBIF-Portugal-production-environment]]
