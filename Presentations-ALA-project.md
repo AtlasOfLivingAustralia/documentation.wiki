@@ -120,6 +120,6 @@ Link: [GBIF.PT report](https://drive.google.com/file/d/0BxXroyZNSkrUb1lmNmlvSEZk
 Speaker: Marie-Elise Lecoq (GBIF France) <br />
 Link: [Atlas of Living France (ALF)](https://drive.google.com/file/d/0B8pUDYEQpQ1kQ1c3Rm5xTGIwNGs/view?usp=sharing)
 
-Speaker: Paco Pando (GBIF Spain), Rui Figueira (GBIF France), David Martin (ALA), Marie-Elise Lecoq (GBIF France), Fabien Cavière (GBIF France), Santiago Martinez de la Riva (GBIF Spain), Miguel Carboni (Ministry of Science and Technology, Argentina), Luis Eugênio Barbosa (GBIF Brazil) <br />
+Speaker: Paco Pando (GBIF Spain), Rui Figueira (GBIF Portugal), David Martin (ALA), Marie-Elise Lecoq (GBIF France), Fabien Cavière (GBIF France), Santiago Martinez de la Riva (GBIF Spain), Miguel Carboni (Ministry of Science and Technology, Argentina), Luis Eugênio Barbosa (GBIF Brazil) <br />
 Type: video <br />
 Link: [CoopBioPlat - Madrid 2015](https://youtu.be/molYVbldkwM)
