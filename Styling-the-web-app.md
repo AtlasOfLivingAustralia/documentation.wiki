@@ -183,7 +183,7 @@ Here is a non-exhaustive list of Grails tags with explanations :
 
 ## Custom internationalisation (i18n)
 
-See the separate wiki page: [[Internationalization (i18n)|Internationalization-(i18n)]]
+See the separate wiki section : [[Internationalization (i18n)|Introduction]]
 
 ## Examples
 
