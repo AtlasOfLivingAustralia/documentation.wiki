@@ -72,7 +72,7 @@ and then add that module to `ApplicationResources.groovy`:
         resource url: [dir:'js', file:'yourOrg.js']
     }
 
-## Grails tag ##
+## Grails tag
 
 Format : `<g:tag_name option=”value_of_option” />`
 
@@ -149,7 +149,7 @@ Here is a non-exhaustive list of Grails tags with explanations :
 >http://docs.grails.org/latest/ref/Tags/textField.html
 ***
 
-##Bootstrap 3 : tips##
+## Bootstrap 3 : tips
 
  Add the module bootstrap3 in your `applicationRessource.groovy` file using these commands : 
 
