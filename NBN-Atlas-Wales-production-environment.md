@@ -1,0 +1,6 @@
+The NBN Atlas Wales can be found here: https://scotland.nbnatlas.org/
+
+This is current production environment of NBN Atlas Wales architecture. 
+![](https://raw.githubusercontent.com/nbnuk/als-install/master/Arch.jpg)
+
+The NBN Atlas Wales is currently running on Microsoft Azure, Ubuntu 14 virtual machine instances.
