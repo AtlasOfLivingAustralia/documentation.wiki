@@ -11,7 +11,7 @@
     * [[GBIF Portugal|GBIF-Portugal-production-environment]]
     * [[GBIF Spain|GBIF-Spain-production-environment]]
     * [[GBIF Sweden|GBIF-Sweden-production-environment]]
-    * [[NBN Atlas Scotland|NBNA-Scotland-production-environment]]
+    * [[NBN Atlas Scotland|NBN-Atlas-Scotland-production-environment]]
 * ALA modules
     * [[Modules informations|Modules-informations]]
     * [[Modules specifications|Modules-specifications]]
