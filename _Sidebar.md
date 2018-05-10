@@ -4,7 +4,6 @@
     * [[Roadmap|RoadMap]]
 * Portals in production
     * [[Atlas of Living Australia|ALA-production-environment]]  
-    * [[Atlas of Living Scotland|ALS-production-environment]]
     * [[Canadensys|Canadensys-production-environment]]
     * [[CRBio|CRBio-production-environment]]
     * [[GBIF Argentina|GBIF-Argentina-production-environment]] 
@@ -12,6 +11,7 @@
     * [[GBIF Portugal|GBIF-Portugal-production-environment]]
     * [[GBIF Spain|GBIF-Spain-production-environment]]
     * [[GBIF Sweden|GBIF-Sweden-production-environment]]
+    * [[NBN Atlas Scotland|ALS-production-environment]]
 * ALA modules
     * [[Modules informations|Modules-informations]]
     * [[Modules specifications|Modules-specifications]]
