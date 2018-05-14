@@ -67,5 +67,3 @@ If you have any question about the wiki, feel free to contact the head of the do
 ## Tips
 
 When you create or edit a page, you can display the help block: it will show all the information you need to know about text formatting
-
-![Help Button on the Editing of a wiki page](https://drive.google.com/file/d/1_wYYvVQ9NSprxj4LTDE9eMoi_KH2I90D/view?usp=sharing)
