@@ -11,4 +11,16 @@ The NBN Trust employs one full-time developer to manage, support and develop the
 This is current production environment of NBN Atlas architecture. 
 ![](https://raw.githubusercontent.com/nbnuk/als-install/master/Arch.jpg)
 
-The NBN Atlas is currently running on Microsoft Azure, Ubuntu 14 virtual machine instances.
+The NBN Atlas is currently running on Microsoft Azure and more than 40 virtual machine instances.
+
+## NBN Atlas species dictionary
+The NBN Atlas uses the [[UK Species Inventory|http://www.nhm.ac.uk/our-science/data/uk-species/species/index.html]] as the species dictionary for the name indexer.
+
+## Overview of content and users
+The NBN Atlas holds: 
+219 million species records
+127 data providers
+xx spatial layers
+3219 registered users (average of 434 users per day)
+
+
