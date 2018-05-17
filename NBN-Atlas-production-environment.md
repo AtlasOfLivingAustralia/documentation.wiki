@@ -18,9 +18,9 @@ The NBN Atlas uses the [[UK Species Inventory|http://www.nhm.ac.uk/our-science/d
 
 ## Overview of content and users
 The NBN Atlas holds: 
-219 million species records
-127 data providers
-xx spatial layers
-3219 registered users (average of 434 users per day)
+* 219 million species records
+* 127 data providers
+* xx spatial layers
+* 3219 registered users (average of 434 users per day)
 
 
