@@ -15,7 +15,7 @@ The NBN Atlas uses the following ALA components:
 * lists
 * bie
 
-This is current production environment of NBN Atlas architecture. 
+(Not so) current production environment diagram:
 ![](https://raw.githubusercontent.com/nbnuk/als-install/master/Arch.jpg)
 
 The NBN Atlas is currently running on Microsoft Azure and more than 40 virtual machine instances.
