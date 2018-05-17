@@ -8,4 +8,4 @@ The NBN Atlas Scotland is currently running on Microsoft Azure, Ubuntu 14 virtua
 @Todo : see new pattern on [[GBIF France|GBIF-France-production-environment]]
 
 ## Introduction
-The objectives of the NBN Atlas Scotland, as with the NBN Atlases, are about education, promotion of biodiversity and providing a trusted portal for Scottish biodiversity data.
+The objectives of the NBN Atlas Scotland, as with the NBN Atlases, are about education, promotion of biodiversity and providing a trusted portal for Scottish biodiversity data. Many people and organisations in Scotland are involved in observing, monitoring and recording nature including government and non-government organisations, research and educational institutions, Local Environmental Record Centres, museums and botanic gardens, community groups and national and regional biological recording schemes and societies. This Atlas provides a platform to bring the data, collected by these organisations, together, and to merge them with other environmental data such as spatial layers for soil, climate and habitats.
