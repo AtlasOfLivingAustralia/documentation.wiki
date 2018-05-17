@@ -16,5 +16,5 @@ The NBN Atlas Isle of Man uses the following ALA components:
 The NBN Atlas Isle of Man is currently running on Microsoft Azure and runs off four front-end component VMs.
 
 ## Overview of content and users
-The NBN Isle of Man Scotland holds: 
+The NBN Atlas Isle of Man holds: 
 * xx million species records
