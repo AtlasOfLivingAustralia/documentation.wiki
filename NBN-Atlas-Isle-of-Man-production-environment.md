@@ -1,4 +1,4 @@
-The NBN Atlas Isle of Man can be found here: https://isleofman.nbnatlas.org/
+The NBN Atlas Isle of Man can be found here: https://isleofman.nbnatlas.org/. It is a hub of the NBN Atlas.
 
 This is current production environment of NBN Atlas Isle of Man architecture. 
 ![](https://raw.githubusercontent.com/nbnuk/als-install/master/Arch.jpg)
