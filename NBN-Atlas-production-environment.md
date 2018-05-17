@@ -6,7 +6,14 @@ The objectives of the NBN Atlas concern education, promotion of biodiversity and
 ## NBN Atlas development
 The NBN Trust employs one full-time developer to manage, support and develop the NBN Atlas and country hubs.
 
-## NBN Atlas architecture diagram
+## NBN Atlas architecture
+The NBN Atlas uses the following ALA components:
+* collectory
+* records
+* layers
+* images
+* lists
+* bie
 
 This is current production environment of NBN Atlas architecture. 
 ![](https://raw.githubusercontent.com/nbnuk/als-install/master/Arch.jpg)
