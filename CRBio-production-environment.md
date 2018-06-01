@@ -1,4 +1,6 @@
-## Presentation
+# Introduction
+
+The [Atlas of Living Costa Rica](http://www.crbio.cr/) was launched in 2006 aiming at providing integrated, free, and open access to data and information about the Costa Rican biodiversity to support science, education, and biodiversity conservation.
 
 @Todo : Introduction to add
 
