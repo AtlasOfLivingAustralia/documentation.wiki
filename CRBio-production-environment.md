@@ -9,6 +9,7 @@ Four developers are currently working on the portal. The source code is availabl
 The Atlas of Living Costa Rica is implementing the following ALA modules:
 
 **Biocache**: for searching occurrence records.
+
 **Collectory**: for managing metadata about institutions and their datasets.
 
 Work is in progress regarding the implementation of the Biodiversity Information Explorer (BIE) for managing species pages.
