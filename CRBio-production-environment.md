@@ -3,7 +3,7 @@ The [Atlas of Living Costa Rica](http://www.crbio.cr/) was launched in 2006 aimi
 
 Currently, the Atlas of Living Costa Rica includes nearly eight million georeferenced species occurrence records, mediated by the [Global Biodiversity Information Facility (GBIF)](https://www.gbif.org/), which come from more than 900 databases and have been published by research centers in 36 countries. Half of those records are published by Costa Rican institutions. In addition, CRBio is making a special effort to enrich and share more than 5000 species pages, developed by INBio, about Costa Rican vertebrates, arthropods, molluscs, nematodes, plants and fungi.
 
-Four developers are currently working on the portal. The source code is available at the [GitHub page of the Atlas of Living Costa Rica](https://github.com/AtlasBiodiversidadCostaRica).
+Four developers are currently working on the portal. The source code is available at the [GitHub repository of the Atlas of Living Costa Rica](https://github.com/AtlasBiodiversidadCostaRica).
 
 ## Architecture
 The Atlas of Living Costa Rica is implementing the following ALA modules:
