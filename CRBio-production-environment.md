@@ -14,16 +14,5 @@ The Atlas of Living Costa Rica is implementing the following ALA modules:
 
 Work is in progress regarding the implementation of the Biodiversity Information Explorer (BIE) for managing species pages.
 
-@Todo : informations about :
-
-@Todo :  - the structure that host the portal 
-
-@Todo :  - the portal architecture
-
-@Todo :  - other informations (who, what, how, when and where)
-		
-@Todo : specification to add (the set up for this portal)
-
 ## Diagram
-
 @Todo : Diagram to add
