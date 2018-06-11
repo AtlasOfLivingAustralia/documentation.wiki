@@ -44,7 +44,8 @@ Targeted (in two years):
 
 ## Diagram
 
-![Canadensys ALA Diagram](https://www.dropbox.com/s/k9z9ps9jz8y84mt/canadensys_ala_wikipage.png?dl=0)
+![Canadensys ALA Diagram](https://www.dropbox.com/s/k9z9ps9jz8y84mt/canadensys_ala_wikipage.png?dl=1)
+
 
 ## Mains local points to this portal
 
