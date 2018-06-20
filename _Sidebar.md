@@ -7,6 +7,7 @@
     * [[Canadensys|Canadensys-production-environment]]
     * [[CRBio|CRBio-production-environment]]
     * [[GBIF Argentina|GBIF-Argentina-production-environment]] 
+    * [[GBIF Estonia|GBIF-Estonia-production-environment]]
     * [[GBIF France|GBIF-France-production-environment]]
     * [[GBIF Portugal|GBIF-Portugal-production-environment]]
     * [[GBIF Spain|GBIF-Spain-production-environment]]
