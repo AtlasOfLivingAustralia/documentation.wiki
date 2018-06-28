@@ -33,7 +33,7 @@ These are supported by the following components which are shared among all hubs:
 (Not so) current production environment diagram:
 ![](https://raw.githubusercontent.com/nbnuk/als-install/master/Arch.jpg)
 
-The NBN Atlas is currently running on Microsoft Azure and more than 40 virtual machine instances.
+The NBN Atlas is currently running on AWS EC2 and Microsoft Azure and comprises more than 40 virtual machine instances. The Cassandra biocache occurrence database is sharded across 4 servers, as is the main biocache SOLR index. The hub-specific front-end components are hosted on EC2 t2.micro instances, except for the spatial portals which are t2.medium instances. Other components (e.g. bie-index, layers-service) require larger servers.
 
 ## NBN Atlas species dictionary
 The NBN Atlas uses the [[UK Species Inventory|http://www.nhm.ac.uk/our-science/data/uk-species/species/index.html]] as the species dictionary for the name indexer.
