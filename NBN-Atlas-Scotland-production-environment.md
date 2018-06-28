@@ -13,7 +13,7 @@ The NBN Atlas Scotland uses the following ALA components:
 (Not so) current production environment diagram:
 ![](https://raw.githubusercontent.com/nbnuk/als-install/master/Arch.jpg)
 
-The NBN Atlas Scotland is currently running on Microsoft Azure and runs off four front-end component VMs.
+The NBN Atlas Scotland is currently running on AWS EC2 and runs off four front-end component VMs.
 
 ## Overview of content and users
 The NBN Atlas Scotland holds: 
