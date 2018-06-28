@@ -7,13 +7,28 @@ The objectives of the NBN Atlas concern education, promotion of biodiversity and
 The NBN Trust employs one full-time developer to manage, support and develop the NBN Atlas and country hubs.
 
 ## NBN Atlas architecture
-The NBN Atlas uses the following ALA components:
+The NBN Atlas uses the following user-facing ALA components:
+* alerts
+* bie (hub specific)
+* biocache-hubs (hub specific)
 * collectory
-* records
-* layers
-* images
-* lists
-* bie
+* regions (hub specific)
+* spatial-portal (hub specific)
+* specieslist
+* webapi
+* userdetails
+
+These are supported by the following components which are shared among all hubs:
+* bie-index
+* biocache-service
+* biocache-store
+* cas
+* image-service
+* layer-ingestion
+* layers-service
+* logger-service
+* sds
+
 
 (Not so) current production environment diagram:
 ![](https://raw.githubusercontent.com/nbnuk/als-install/master/Arch.jpg)
