@@ -4,11 +4,11 @@ The NBN Atlas Wales can be found here: https://scotland.nbnatlas.org/. It is a h
 The NBN Trust employs one full-time developer to manage, support and develop the NBN Atlas and country hubs.
 
 ## NBN Atlas Wales architecture
-The NBN Atlas Wales uses the following ALA components:
-* records
-* species
-* spatial
+The NBN Atlas Wales uses the following hub-specific user-facing ALA components:
+* bie
+* biocache-hubs
 * regions
+* spatial-portal
 
 (Not so) current production environment diagram:
 ![](https://raw.githubusercontent.com/nbnuk/als-install/master/Arch.jpg)
