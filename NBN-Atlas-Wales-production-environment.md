@@ -13,7 +13,7 @@ The NBN Atlas Wales uses the following hub-specific user-facing ALA components:
 (Not so) current production environment diagram:
 ![](https://raw.githubusercontent.com/nbnuk/als-install/master/Arch.jpg)
 
-The NBN Atlas Wales is currently running on AWS EC2 and runs off four front-end component VMs.
+The NBN Atlas Wales hub-specific front-end components are hosted on EC2 t2.micro instances, except for the spatial portal which is a t2.medium instance. 
 
 ## Overview of content and users
 The NBN Atlas Wales holds: 
