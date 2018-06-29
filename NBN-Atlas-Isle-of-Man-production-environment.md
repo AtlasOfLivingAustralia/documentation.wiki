@@ -4,11 +4,11 @@ The NBN Atlas Isle of Man can be found here: https://isleofman.nbnatlas.org/. It
 The NBN Trust employs one full-time developer to manage, support and develop the NBN Atlas and country hubs.
 
 ## NBN Atlas Isle of Man architecture
-The NBN Atlas Isle of Man uses the following ALA components:
-* records
-* species
-* spatial
-* regions
+The NBN Atlas Isle of Man uses the following hub-specific user-facing ALA components:
+*     bie
+*     biocache-hubs
+*     regions
+*     spatial-portal
 
 (Not so) current production environment diagram:
 ![](https://raw.githubusercontent.com/nbnuk/als-install/master/Arch.jpg)
