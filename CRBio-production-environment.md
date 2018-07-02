@@ -30,3 +30,8 @@ The Atlas of Living Costa Rica is currently running on a dedicated server hosted
 1. **ALA modules (biocache and collectory)**: Ubuntu 14, 12 GB RAM.
 2. **Species pages**: Ubuntu 14, 6 GB RAM.
 3. **Communication portal**: Ubuntu 14, 2 GB RAM.
+
+## Stats
+* 8 million occurrence records
+* 900 datasets
+* 5 thousand species pages
