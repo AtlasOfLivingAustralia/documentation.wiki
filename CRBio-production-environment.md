@@ -1,7 +1,7 @@
 ## Introduction
 The [Atlas of Living Costa Rica](http://www.crbio.cr/) was launched in 2006 aiming at providing integrated, free, and open access to data and information about the Costa Rican biodiversity in order to support science, education, and biodiversity conservation. In 2016, it was rebuild with software components developed by the [Atlas of Living Australia (ALA)](https://www.ala.org.au/). The Atlas is managed by the **Biodiversity Informatics Research Center (CRBio)** and the **National Biodiversity Institute (INBio)**.
 
-Nowadays, the Atlas of Living Costa Rica includes nearly eight million georeferenced species occurrence records, mediated by the [Global Biodiversity Information Facility (GBIF)](https://www.gbif.org/), which come from more than 900 databases and have been published by research centers in 36 countries. Half of those records are published by Costa Rican institutions. In addition, CRBio is making a special effort to enrich and share more than 5000 species pages, developed by INBio, about Costa Rican vertebrates, arthropods, molluscs, nematodes, plants and fungi.
+Nowadays, the Atlas of Living Costa Rica includes nearly seven million georeferenced species occurrence records, mediated by the [Global Biodiversity Information Facility (GBIF)](https://www.gbif.org/), which come from more than 900 databases and have been published by research centers in 36 countries. Half of those records are published by Costa Rican institutions. In addition, CRBio is making a special effort to enrich and share more than 5000 species pages, developed by INBio, about Costa Rican vertebrates, arthropods, molluscs, nematodes, plants and fungi.
 
 Four developers are currently working on the portal. The source code is available at the [GitHub repository of the Atlas of Living Costa Rica](https://github.com/AtlasBiodiversidadCostaRica).
 
@@ -32,6 +32,6 @@ The Atlas of Living Costa Rica is currently running on a dedicated server hosted
 3. **Communication portal**: Ubuntu 15, 2 GB RAM, 200 GB HD.
 
 # Stats
-* 8 million occurrence records.
+* 7 million occurrence records.
 * 900 datasets.
 * 5 thousand species pages.
