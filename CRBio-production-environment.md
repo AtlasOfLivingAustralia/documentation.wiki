@@ -16,7 +16,7 @@ Besides, the portal includes the following homemade modules:
 
 **_Atta_ biodiversity information system**: it has been developed by INBio to manage the Costa Rican biodiversity information that the institution generates. The system includes a module for species pages publication that is also in use in the Atlas of Living Costa Rica.
 
-** Communication portal **: implemented in the WordPress content management system. Works also as an entry point to the whole system.
+**Communication portal**: implemented in the WordPress content management system. Works also as an entry point to the whole system.
 
 
 Work is in progress regarding the implementation of the Biodiversity Information Explorer (BIE) for managing species pages.
