@@ -22,4 +22,3 @@ Besides, the portal includes the following homemade modules:
 Work is in progress regarding the implementation of the Biodiversity Information Explorer (BIE) for managing species pages.
 
 ## Diagram
-@Todo : Diagram to add
