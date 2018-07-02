@@ -27,11 +27,11 @@ Work is in progress regarding the implementation of the Biodiversity Information
 ## Infrastructure that hosts the portal
 The Atlas of Living Costa Rica is currently running on a dedicated server hosted at [ServerPronto](https://www.serverpronto.com/) which contains three virtual machines:
 
-1. **ALA modules (biocache and collectory)**: Ubuntu 14, 12 GB RAM.
-2. **Species pages**: Ubuntu 14, 6 GB RAM.
-3. **Communication portal**: Ubuntu 14, 2 GB RAM.
+1. **ALA modules (biocache and collectory)**: Ubuntu 14, 12 GB RAM, 300 GB HD.
+2. **Species pages**: Ubuntu 15, 6 GB RAM, 600 GB HD.
+3. **Communication portal**: Ubuntu 15, 2 GB RAM, 200 GB HD.
 
-## Stats
-* 8 million occurrence records
-* 900 datasets
-* 5 thousand species pages
+# Stats
+* 8 million occurrence records.
+* 900 datasets.
+* 5 thousand species pages.
