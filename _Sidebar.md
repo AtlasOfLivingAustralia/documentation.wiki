@@ -11,7 +11,7 @@
     * [[GBIF France|GBIF-France-production-environment]]
     * [[GBIF Portugal|GBIF-Portugal-production-environment]]
     * [[GBIF Spain|GBIF-Spain-production-environment]]
-    * [[GBIF Sweden|GBIF-Sweden-production-environment]]
+    * [[BioAtlas Sweden|BioAtlas-Sweden-production-environment]]
     * [[NBN Atlas|NBN-Atlas-production-environment]]
     * [[NBN Atlas Isle of Man|NBN-Atlas-Isle-of-Man-production-environment]]
     * [[NBN Atlas Scotland|NBN-Atlas-Scotland-production-environment]]
