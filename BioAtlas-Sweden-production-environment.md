@@ -67,4 +67,4 @@ The BioAtlas Sweden Data Portal is hosted on a virtual server with the following
 * 40 GB Swap space
 * 2 TB NFS mount
 
-![](img/bas-infra-figure.png)
+![](https://user-images.githubusercontent.com/7394330/43396535-26fe2990-9402-11e8-80ba-b9ef61b007cf.png)
