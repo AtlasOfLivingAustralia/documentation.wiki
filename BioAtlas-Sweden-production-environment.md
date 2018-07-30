@@ -68,13 +68,3 @@ The BioAtlas Sweden Data Portal is hosted on a virtual server with the following
 * 2 TB NFS mount
 
 ![](img/bas-infra-figure.png)
-
-@Todo : specification to add (the set up for this portal)
-
-## Diagram
-
-@Todo : Diagram to add
-
-## Mains local points to this portal
-
-@Todo : Informations to add
