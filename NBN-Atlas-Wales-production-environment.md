@@ -1,4 +1,4 @@
-The NBN Atlas Wales can be found here: https://scotland.nbnatlas.org/. It is a hub of the [[NBN Atlas|NBN-Atlas-production-environment]] and was launched in April 2017.
+The NBN Atlas Wales can be found here: https://wales.nbnatlas.org/. It is a hub of the [[NBN Atlas|NBN-Atlas-production-environment]] and was launched in April 2017.
 
 ## NBN Atlas Wales development
 The NBN Trust employs one full-time developer to manage, support and develop the NBN Atlas and country hubs.
