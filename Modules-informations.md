@@ -1,1 +1,15 @@
-See the section 2.9 Technical basic principles on the [[ALA Key Technical Documentation (English) |https://www.gbif.org/document/82847/ala-key-technical-documentation-english]]
+## Tools used by ALA:
+
+>**Grails (*) :** collectory and occurrence research
+>
+>**Web application Archive (WAR) :** modules
+>
+>**Tomcat 7 :** web server
+>
+>**MSQL** for database used by the collectory module
+>
+>Apache SOLR : indexation (occurrence search)
+>
+>Apache Cassandra : storage (occurrence search) 
+>***
+>(*) Grails, a web framework as main tool, it is based on the Groovy language and it works with Java and hibernate among others.
