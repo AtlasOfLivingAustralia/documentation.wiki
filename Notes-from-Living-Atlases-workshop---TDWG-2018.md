@@ -16,4 +16,4 @@ The general topic of discussion was centred around the future governance, code s
 - Marie-Elise talked about the next LA workshop to take place in Paris in April 2019.
 - Donald talked a bit more about the resourcing of the LA workshops, etc., and how the funding model will change in 2019. He asked for feedback on how this can be improved (email Donald).
 - Patricia mentioned there are foundations in Europe that provide funding that the LA community could apply for.
-- Holger (GBIF Sweden) suggested member counties could provide "extra" national contributions to GBIF to help fund the LA workshops, as it was easier to make an increased payments to GBIF than separate funding.
+- Holger Dettki (Sweden) suggested member counties could provide "extra" national contributions to GBIF to help fund the LA workshops, as it was easier to make an increased payments to GBIF than separate funding.
