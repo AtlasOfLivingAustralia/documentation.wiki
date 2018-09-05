@@ -2,6 +2,7 @@
 * [[Wiki home|Home]]
 * Community
     * [[Roadmap|RoadMap]]
+    * [[Notes from 2018 TDWG workshop|Notes-from-Living-Atlases-workshop---TDWG-2018]]
 * Portals in production
     * [[Atlas of Living Australia|ALA-production-environment]]  
     * [[Canadensys|Canadensys-production-environment]]
