@@ -54,15 +54,15 @@ If you have any question about the wiki, feel free to contact the head of the do
 	***
 
 - For the page on the "Portals in production" section, respect the following structure :
- 1) an introduction : informations like
-   + metadata on the portal development (number of developers and time allowed to the portal for instance)
-   + the structure that host the portal
-   + the portal architecture
-   + who, what, how, when and where
-   + stats
-   + specification
- 2) a diagram
- 3) the mains local points to this portal
+	1) an introduction : informations like
+		+ metadata on the portal development (number of developers and time allowed to the portal for instance)
+		+ the structure that host the portal
+		+ the portal architecture
+		+ who, what, how, when and where
+		+ stats
+		+ specification
+	2) a diagram
+	3) the mains local points to this portal
 
 ## Tips
 
