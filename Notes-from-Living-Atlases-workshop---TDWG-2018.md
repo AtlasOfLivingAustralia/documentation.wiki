@@ -22,7 +22,7 @@ The general topic of discussion was centred around the future governance, code s
 - Donald suggested future components (such as ecological data tools) could be incorporated to broaden the biodiversity data reach of the platform.
 - Holger asked: how do we form this umbrella organisation?
 - Donald responded saying GBIF (?) could provide some roles and instigate actions to help community but still keeping branding separate from GBIF (Nick: not 100% sure about this interpretation of my notes).
-- Donald talked about the Apache Foundation as a model we could follow. He suggested people Google "the apache way" ([direct link](http://theapacheway.com/)) to see video explaining this (taken from GBIC 2 conference).
+- Donald talked about the Apache Foundation as a model we could follow. He suggested people Google "the apache way" ([LMGTFY link](https://www.google.com/search?q=the+apache+way)) to see video explaining this (taken from GBIC 2 conference).
 - Peggy Newman (ALA) suggested the R community "R openSci" could also be a good model.
 - Actions needed to move forward: get tacet approval for developing a governance model; agree to move core code into shared GitHub organisation; agree on roles and rules (Nick: part of governance really); document suggestions and process for obtaining approval.
 - start a mailing list to allow participants to discuss these issues (?)
