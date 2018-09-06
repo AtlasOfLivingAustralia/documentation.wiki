@@ -24,4 +24,11 @@ The general topic of discussion was centred around the future governance, code s
 - Donald responded saying GBIF (?) could provide some roles and instigate actions to help community but still keeping branding separate from GBIF (Nick: not 100% sure about this interpretation of my notes).
 - Donald talked about the Apache Foundation as a model we could follow. He suggested people Google "the apache way" to see video explaining this (taken from GBIC 2 conference).
 - Peggy Newman (ALA) suggested the R community "R openSci" could also be a good model.
+- Actions needed to move forward: get tacet approval for developing a governance model; agree to move core code into shared GitHub organisation; agree on roles and rules (Nick: part of governance really); document suggestions and process for obtaining approval.
+- start a mailing list to allow participants to discuss these issues (?)
+- Improve the architectural overview to better explain the components
+- Prabhakar: Do we need separate teams to take responsibility of various components? Its not clear there are sufficient resources to allow this to happen.
+- Patricia:  Foundations and Fellowships are available and applying for these requires some role to own this and a commitment over time to make it happen.
+- Prabhakar: Capacity amongst members must be improved (collectively)
+- Roles might include "technical advisors", e.g. Lee for SP, Dave Martin for biocache, etc.
 
