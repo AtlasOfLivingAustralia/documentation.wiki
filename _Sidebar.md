@@ -5,6 +5,7 @@
     * [[Notes from 2018 TDWG workshop|Notes-from-Living-Atlases-workshop---TDWG-2018]]
 * Portals in production
     * [[Atlas of Living Australia|ALA-production-environment]]  
+    * [[BioAtlas Sweden|BioAtlas-Sweden-production-environment]]
     * [[Canadensys|Canadensys-production-environment]]
     * [[CRBio|CRBio-production-environment]]
     * [[GBIF Argentina|GBIF-Argentina-production-environment]] 
@@ -12,7 +13,6 @@
     * [[GBIF France|GBIF-France-production-environment]]
     * [[GBIF Portugal|GBIF-Portugal-production-environment]]
     * [[GBIF Spain|GBIF-Spain-production-environment]]
-    * [[BioAtlas Sweden|BioAtlas-Sweden-production-environment]]
     * [[NBN Atlas|NBN-Atlas-production-environment]]
     * [[NBN Atlas Isle of Man|NBN-Atlas-Isle-of-Man-production-environment]]
     * [[NBN Atlas Scotland|NBN-Atlas-Scotland-production-environment]]
