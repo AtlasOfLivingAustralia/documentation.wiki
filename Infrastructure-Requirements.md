@@ -16,13 +16,16 @@ A basic installation of the core components with support for up to 20 million re
 
 For installations requiring the indexing of large amounts of data (over 50 million records and/or indexing of large number of spatial layers), we would recommend a clustered installation. This clustered installation is in use by Australia (75 million records and 500+ spatial layers) and UK (219 million records and 50+ spatial layers).
 
+Clustering affects the installation of Apache SOLR, Apache Cassandra and the Biocache command-line tools.
+
 ## Core components for a Living Atlas 
 
 The core set of components that an Living Atlas will require as a starting point are the following:
 
 * Data registry (component name: collectory, example: [UK registry](https://registry.nbnatlas.org))
 * Occurrence search UI (component name: biocache-hub, example: [ALA occurrence search](https://biocache.ala.org.au))
-* Occurrence web searces (component name: biocache-service)
+* Occurrence web services (component name: biocache-service)
+* Occurrence data loading tools (component name: biocache-store)
 * Images service (component name: images-service, example: [ALA images](https://images.ala.org.au))
 * Apache SOLR
 * Apache Cassandra
