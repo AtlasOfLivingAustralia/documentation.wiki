@@ -14,7 +14,7 @@ A basic installation of the core components with support for up to 20 million re
 
 ## Recommended Installation for larger installations
 
-For installations requiring the indexing of large amounts of data (over 50 million records and /or indexing of large number of spatial layers), we would recommend a clustered installation.
+For installations requiring the indexing of large amounts of data (over 50 million records and/or indexing of large number of spatial layers), we would recommend a clustered installation. This clustered installation is in use by Australia (75 million records and 500+ spatial layers) and UK (219 million records and 50+ spatial layers).
 
 ## Core components for a Living Atlas 
 
