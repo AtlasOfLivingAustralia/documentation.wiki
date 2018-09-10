@@ -10,7 +10,7 @@ We recommend the use of cloud infrastructures for Living Atlas installations. Th
 
 ## Basic Installation
 
-A basic installation of the core components with support for up to 20 million records could be a single server with 4-8 CPU, 32GB RAM and SSD storage. Ideally though, we'd recommend running Cassandra and SOLR on separate virtual machines, as both of these components require a reasonable amount of resources.
+A basic installation of the core components with support for up to 20 million records could be a single server with **4-8 CPU, 32GB RAM and SSD storage**. Ideally though, we'd recommend running Cassandra and SOLR on separate virtual machines, as both of these components require a reasonable amount of resources.
 
 ## Recommended Installation for larger installations
 
@@ -18,25 +18,26 @@ For installations requiring the indexing of large amounts of data (over 50 milli
 
 ## Core components for a Living Atlas 
 
-* Data registry (component name: collectory)
-* Occurrence search UI (component name: biocache-hub)
+The core set of components that an Living Atlas will require as a starting point are the following:
+
+* Data registry (component name: collectory, example: [https://registry.nbnatlas.org](UK registry))
+* Occurrence search UI (component name: biocache-hub, example: [https://biocache.ala.org.au](ALA occurrence search))
 * Occurrence web searces (component name: biocache-service)
-* Images service
+* Images service (component name: images-service, example: [https://images.ala.org.au](ALA images))
 * Apache SOLR
 * Apache Cassandra
 * MySQL
 
+These components are installed as part of the [ALA demo installation scripts](https://github.com/AtlasOfLivingAustralia/ala-install#setup-the-living-atlas-demo). This is the recommended starting point for projects in the initial phase of looking at the Living Atlases components for their project.
+
 ## Addition components
+
+In addition to the core components, the following components can be setup to enhance an installation further:
 
 * Species lists
 * Species pages & services
-
-
-## Advanced components
-
 * Spatial services
 * Spatial portal
-
 
 ## Basic Installation
 
