@@ -28,9 +28,16 @@ The core set of components that an Living Atlas will require as a starting point
 * Apache Cassandra
 * MySQL
 
+These components will give a Living Atlas installation the following capabilities:
+* metadata editing for collections, institutions, data publishers
+* loading, processing and indexing of darwin core archives
+* occurrence searching
+* image storage and serving
+* basic mapping capabilities
+
 These components are installed as part of the [ALA demo installation scripts](https://github.com/AtlasOfLivingAustralia/ala-install#setup-the-living-atlas-demo). This is the recommended starting point for projects in the initial phase of looking at the Living Atlases components for their project.
 
-## Addition components
+## Additional components - advanced installations
 
 In addition to the core components, the following components can be setup to enhance an installation further:
 
