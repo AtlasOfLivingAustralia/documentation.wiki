@@ -1,16 +1,16 @@
 # Infrastructure Requirements for running a Living Atlas
 
-The infrastructure required to run a Living Atlases depends on several factors. The key factors are:
+The infrastructure required to run a Living Atlases depends on following factors:
 
 * The number of components beyond the [core set of components](#core-components-for-a-living-atlas) you wish to run
 * Amount of occurrence records you need to index in your system
 * The number of spatial layers you wish to incorporate
 
-We recommend the use of cloud infrastructures for Living Atlas installations. This could be a commercial provider (e.g. Amazon EC2, Google Cloud Engine, Microsoft Azure), or a cloud infrastructure within your country operated by an institution.
+We recommend the use of cloud infrastructures for Living Atlas installations. This could be a commercial provider (e.g. Amazon EC2, Google Cloud Engine, Microsoft Azure), or a cloud infrastructure within your country operated by an institution (e.g. an OpenStack based installation).
 
 ## Basic Installation
 
-A basic installation of the core components with support for up to 20 million records could be a single **Ubuntu 16 server with 4-8 CPU, 32GB RAM and SSD storage**. Ideally though, we'd recommend running Cassandra and SOLR on separate virtual machines, as both of these components require a reasonable amount of resources.
+A basic installation of the core components with support for up to 20 million records could be a single **Ubuntu 16 server with 4-8 CPU, 32GB RAM and SSD storage**. Ideally though, it is recommended that Cassandra and SOLR are ran on separate virtual machines, as both of these components require a reasonable amount of resources. Running Cassandra and SOLR separately will allow you to run data maintenance task (loading, processing, indexing) without impacting the performance of your web portal tools.
 
 ## Recommended Installation for larger installations
 
@@ -34,16 +34,7 @@ These components are installed as part of the [ALA demo installation scripts](ht
 
 In addition to the core components, the following components can be setup to enhance an installation further:
 
-* Species lists
+* Species lists (component name: specieslist, example: [https://lists.nbnatlas.org](NBN UK lists portal))
 * Species pages & services
 * Spatial services
-* Spatial portal
-
-## Basic Installation
-
-A basic installation for a project in its initial phases could be a single server
-
-## Recommended Installation for larger installations
-
-For installations 
-Clustered
+* Spatial portal - advanced spatial tools and species distribution modelling (component name: spatial-hub, example: [https://spatial.ala.org.au](ALA spatial portal))
