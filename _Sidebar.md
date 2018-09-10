@@ -3,6 +3,7 @@
 * Community
     * [[Roadmap|RoadMap]]
     * [[Notes from 2018 TDWG workshop|Notes-from-Living-Atlases-workshop---TDWG-2018]]
+* [[Infrastructure Requirements]]
 * Portals in production
     * [[Atlas of Living Australia|ALA-production-environment]]  
     * [[BioAtlas Sweden|BioAtlas-Sweden-production-environment]]
