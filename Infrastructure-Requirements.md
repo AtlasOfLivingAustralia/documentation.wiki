@@ -20,10 +20,10 @@ For installations requiring the indexing of large amounts of data (over 50 milli
 
 The core set of components that an Living Atlas will require as a starting point are the following:
 
-* Data registry (component name: collectory, example: [https://registry.nbnatlas.org](UK registry))
-* Occurrence search UI (component name: biocache-hub, example: [https://biocache.ala.org.au](ALA occurrence search))
+* Data registry (component name: collectory, example: [UK registry](https://registry.nbnatlas.org))
+* Occurrence search UI (component name: biocache-hub, example: [ALA occurrence search](https://biocache.ala.org.au))
 * Occurrence web searces (component name: biocache-service)
-* Images service (component name: images-service, example: [https://images.ala.org.au](ALA images))
+* Images service (component name: images-service, example: [ALA images](https://images.ala.org.au))
 * Apache SOLR
 * Apache Cassandra
 * MySQL
@@ -34,7 +34,7 @@ These components are installed as part of the [ALA demo installation scripts](ht
 
 In addition to the core components, the following components can be setup to enhance an installation further:
 
-* Species lists (component name: specieslist, example: [https://lists.nbnatlas.org](NBN UK lists portal))
+* Species lists (component name: specieslist, example: [NBN UK lists portal](https://lists.nbnatlas.org) )
 * Species pages & services
 * Spatial services
-* Spatial portal - advanced spatial tools and species distribution modelling (component name: spatial-hub, example: [https://spatial.ala.org.au](ALA spatial portal))
+* Spatial portal - advanced spatial tools and species distribution modelling (component name: spatial-hub, example: [ALA spatial portal](https://spatial.ala.org.au))
