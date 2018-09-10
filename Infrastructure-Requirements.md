@@ -2,7 +2,7 @@
 
 The infrastructure required to run a Living Atlases depends on several factors. The key factors are:
 
-* The number of components beyond the core set of components you wish to run
+* The number of components beyond the [core set of components](#core-components-for-a-living-atlas) you wish to run
 * Amount of occurrence records you need to index in your system
 * The number of spatial layers you wish to incorporate
 
