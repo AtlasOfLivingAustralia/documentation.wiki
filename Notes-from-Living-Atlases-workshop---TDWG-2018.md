@@ -1,4 +1,4 @@
-The following notes were taken by Nick dos Remedios at the [2018 TDWG conference](http://spnhc-tdwg2018.nz/) during the Living Altases workshop (W06), which was organised by Marie-Elise Lecoc. See session details: https://doi.org/10.3897/biss.2.25487. 
+The following notes were taken by Nick dos Remedios at the [2018 TDWG conference](http://spnhc-tdwg2018.nz/) during the Living Altases workshop (W06), which was organised by Marie-Elise Lecoq. See session details: https://doi.org/10.3897/biss.2.25487. 
 
 The general topic of discussion was centred around the future governance, code sharing and roadmap for the maintenance and development of core software components that comprise the Living Atlases code base.
 
