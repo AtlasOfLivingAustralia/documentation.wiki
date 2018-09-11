@@ -68,11 +68,7 @@ To use the new name index, you can zip these two directories and unzip and repla
 
 If only a few datasets with a rather small number (< ~5m) of record, you would simply run:
 
-    biocache> index -dr [druid]
-
-But if it's more than that, you should do:
-
-    biocache> bulk-processor
+    biocache ingest -dr [druid]
 
 ## Supported checklist formats
 
