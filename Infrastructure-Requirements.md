@@ -44,7 +44,12 @@ These components are installed as part of the [ALA demo installation scripts](ht
 
 In addition to the core components, the following components can be setup to enhance an installation further:
 
+* Authentication (CAS based)
 * Species lists (component name: specieslist, example: [NBN UK lists portal](https://lists.nbnatlas.org) )
 * Species pages & services
 * Spatial services
 * Spatial portal - advanced spatial tools and species distribution modelling (component name: spatial-hub, example: [ALA spatial portal](https://spatial.ala.org.au))
+* Alerts
+* Regions
+* Dashboard
+* Sandbox
