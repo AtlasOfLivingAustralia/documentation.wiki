@@ -61,3 +61,5 @@
     * [[Good practices|Good-practices]]
 * Study case
     * [[Setting up Atlas of Living Scotland|Setting-up-Atlas-of-Living-Scotland]]
+* Guides
+    * [[A Guide to Getting Names into the ALA|A-Guide-to-Getting-Names-into-the-ALA]]
