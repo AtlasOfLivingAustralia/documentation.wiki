@@ -1,4 +1,4 @@
-### Introduction
+## Introduction
 
 The first contact of GBIF Portugal with Atlas of Living Australia happened in the scope of the activities of the GBIF CESP mentoring project [France-Portugal-Spain](http://www.gbif.pt/node/187), in 2014. The platform raised the interest of GBIF Portugal, that had not a national data portal implemented.  Since that time, Portugal has participated in several workshops with hands-on sessions, the first one in Paris, in 2015 (as a co-located event of the European Nodes Meeting). After a second hands-on workshop in Madrid, in the beginning of 2016, it was possible to launch the production portal in 19th October 2016, with the support of Santiago Martinez de la Riva (GBIF Spain) and David Martin (ALA). To know more, check the [report of GBIF Portugal 2016](http://www.gbif.pt/node/385).
 
@@ -6,7 +6,7 @@ The platform was implemented on a cloud service provided by [INCD - National Dis
 
 The name of the Portuguese data portal is *_Portal de Dados de Biodiversidade de Portugal_*, accessible through http://dados.gbif.pt 
 
-### Infrastructure
+## Infrastructure
 
 The cloud environment provided by INCD is managed with Openstack. The resources available in the project created in OpenStack are
 - up to 30 instances
@@ -15,7 +15,7 @@ The cloud environment provided by INCD is managed with Openstack. The resources 
 - up to 10 volumes
 - up to 2 TB of storage
 
-### Architecture
+## Architecture
 
 The _Portal de Dados de Biodiversidade de Portugal_ is implementing the following ALA modules:
 
