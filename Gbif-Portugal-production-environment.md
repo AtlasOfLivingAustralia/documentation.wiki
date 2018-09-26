@@ -27,4 +27,12 @@ The architecture is as follows:
 
 ![Portal de dados de biodiversdiade de Portugal](https://cloud.githubusercontent.com/assets/11174864/20481179/cb99f750-afdd-11e6-8e66-2449a1cb3926.png)
 
-@Todo : see new pattern on [[GBIF France|GBIF-France-production-environment]]
+## Data and data management
+
+The datasets included in the portal architecture:
+
+- all datasets published through by a Portuguese institution, regardless of being endorsed or not by GBIF Portugal;
+
+- the repatriated dataset of Portugal.
+
+Datasets are ingested to the platform after their download at GBIF.org. No datasets are ingested directly from the source IPT. This dataflow tries to ensure that all records are equal, regardless of being accessed at GBIF.org or at the national portal.
