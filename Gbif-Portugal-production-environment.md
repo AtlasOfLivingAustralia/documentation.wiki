@@ -4,7 +4,7 @@ The first contact of GBIF Portugal with Atlas of Living Australia happened in th
 
 The platform was implemented on a cloud service provided by [INCD - National Distributed Computing Infrastructure](https://www.incd.pt). INCD is a research Infrastructure created to provide digital services and support to the other infrastructures of the [Portuguese Roadmap of Research Infrastructures](https://www.fct.pt/apoios/equipamento/roteiro/index.phtml.en). One of these infrastructures is the Portuguese E-Infrastructure for Information and Research on Biodiversity (PORBIOTA), of which GBIF Portugal is a member. This framework enables the access to GBIF Portugal to the resources of the grid computing community in Portugal. 
 
-The name of the Portuguese data portal is *_Portal de Dados de Biodiversidade de Portugal_*, accessible through http://dados.gbif.pt 
+The name of the Portuguese data portal is *_Portal de Dados de Biodiversidade de Portugal_*, accessible through http://dados.gbif.pt. It is also accessible from the [ communication portal](http://www.gbif.pt) of GBIF Portugal, at www.gbif.pt/dados (PT). 
 
 ## Infrastructure
 
@@ -22,6 +22,8 @@ The _Portal de Dados de Biodiversidade de Portugal_ is implementing the followin
 Biocache: for searching occurrence records.
 Collectory: for managing metadata about institutions and their datasets.
 Images: for managing associated to records.
+
+## Diagram
 
 The architecture is as follows:
 
