@@ -41,8 +41,7 @@
 * DataHub
     * [[Presentation|Presentation]]    
 * Customization
-    * [[Good pratices to customisation|Good-pratices-customisation]]
-    * [[Styling the web app|Styling-the-web-app]]
+    * [[Basic styling of web apps|Styling-the-web-app]]
     * [[Cases of customisation|Cases-of-customisations]]
     * [[MySQL modifications|MySQL-modifications]]
 * Internationalization (i18n)
