@@ -12,7 +12,7 @@ For userdetails and apikey, the version are respectively:
 
 You need to add 2 new roles for each coming from:
 * https://github.com/AtlasOfLivingAustralia/ala-install/tree/05f3a72d4ae3a8700dab8b8d9a077603032ec3c8/ansible/roles/userdetails => userdetails-cas2
-* and https://github.com/AtlasOfLivingAustralia/ala-install/tree/05f3a72d4ae3a8700dab8b8d9a077603032ec3c8/ansible/roles/apikey => apikey-cas2 \
+* and https://github.com/AtlasOfLivingAustralia/ala-install/tree/05f3a72d4ae3a8700dab8b8d9a077603032ec3c8/ansible/roles/apikey => apikey-cas2 
 
 The playbook will look like:
 ```
