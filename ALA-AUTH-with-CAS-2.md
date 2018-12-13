@@ -575,9 +575,13 @@ server {
 
 For tomcat7, in /etc/tomcat7/server.xml (Ubuntu 16.04):\
 Comment this line \
-`#<!--    <Connector port="8080" protocol="HTTP/1.1" connectionTimeout="20000" URIEncoding="UTF-8" redirectPort="8443"/>--> `\
+```
+#<!--    <Connector port="8080" protocol="HTTP/1.1" connectionTimeout="20000" URIEncoding="UTF-8" redirectPort="8443"/>-->
+```
 Add this line just after \
-`<Connector port="8080" protocol="HTTP/1.1" connectionTimeout="20000" redirectPort="8443" proxyPort="443" secure="true" scheme="https"/>`
+```
+<Connector port="8080" protocol="HTTP/1.1" connectionTimeout="20000" redirectPort="8443" proxyPort="443" secure="true" scheme="https"/>
+```
 
 
 
