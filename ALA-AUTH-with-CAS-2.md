@@ -8,7 +8,7 @@
 The current AUTH on ALA install is can be used with: cas2: 2.0.4 \
 For userdetails and apikey, the version are respectively:
 * userdetails: 0.12.0
-* apikey: 1.4-SNAPSHOT \
+* apikey: 1.4-SNAPSHOT 
 
 You need to add 2 new roles for each coming from:
 * https://github.com/AtlasOfLivingAustralia/ala-install/tree/05f3a72d4ae3a8700dab8b8d9a077603032ec3c8/ansible/roles/userdetails => userdetails-cas2
