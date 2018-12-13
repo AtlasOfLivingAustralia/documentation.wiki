@@ -1,5 +1,5 @@
 # ALA AUTH with CAS 2
-## Dependencies:
+## Roles included:
 * cas2
 * userdetails
 * apikey
