@@ -25,6 +25,7 @@
     * [[ALA API|ALA-API]]
     * [[ALA4R|ALA4R]]
     * [[Image Service|Image-service]]
+    * [[ALA AUTH with CAS-2|ALA-AUTH-with-CAS-2]]
 * Demonstration portal
     * [[First steps|First-steps]]
     * [[Requirements|Requirements]]
