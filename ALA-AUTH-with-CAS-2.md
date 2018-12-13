@@ -14,7 +14,7 @@ You need to add 2 new roles for each coming from:
 * https://github.com/AtlasOfLivingAustralia/ala-install/tree/05f3a72d4ae3a8700dab8b8d9a077603032ec3c8/ansible/roles/userdetails => userdetails-cas2
 * and https://github.com/AtlasOfLivingAustralia/ala-install/tree/05f3a72d4ae3a8700dab8b8d9a077603032ec3c8/ansible/roles/apikey => apikey-cas2 \
 
-The playbook will looks like:
+The playbook will look like:
 ```
 - hosts: auth
     roles:
@@ -32,7 +32,7 @@ The playbook will looks like:
 ### CAS 2.0.10, userdetails 1.0.0
 You will have to create a new role for CAS2 (cas2-2). This role is similar to cas2 except for schema.sql and sp_get_user_attributes.sql which need updates.\
 
-The playbook will looks like:
+The playbook will look like:
 
 ```- hosts: auth
     roles:
