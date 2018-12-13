@@ -1,56 +1,3 @@
-# ALA CAS2 behind a proxy
-
-"You are currently accessing CAS over a non-secure connection. Single Sign On WILL NOT WORK. In order to have single sign on work, you MUST log in over HTTPS."
-
-```
-[User] <==(https)==> [proxy] <==(http)==> [auth]
-```
-
-
-For nginx:
-
-```
-server {
-    server_name  your_server_name;
-
-    proxy_set_header    Host            $host;
-    proxy_set_header    X-Real-IP       $remote_addr;
-    proxy_set_header        X-Forwarded-For $proxy_add_x_forwarded_for;
-    proxy_set_header         X-Forwarded-Host $server_name;
-    proxy_set_header         X-Forwarded-Proto https;
-    proxy_redirect off;
-    port_in_redirect    off;
-
-    location /cas {
-        add_header Access-Control-Allow-Origin *;
-        proxy_pass http://casserver:8080/cas;
-    }
-
-    location /userdetails {
-        add_header Access-Control-Allow-Origin *;
-        proxy_pass http://userdetails:8080/userdetails;
-    }
-
-    location /apikey {
-        add_header Access-Control-Allow-Origin *;
-        proxy_pass http://apikey:8080/apikey;
-    }
-
-    location / {
-        add_header Access-Control-Allow-Origin *;
-        proxy_pass http://casserver:8080/cas;
-    }
-}
-```
-
-For tomcat7, in /etc/tomcat7/server.xml (Ubuntu 16.04):\
-Comment this line \
-`#<!--    <Connector port="8080" protocol="HTTP/1.1" connectionTimeout="20000" URIEncoding="UTF-8" redirectPort="8443"/>--> `\
-Add this line just after \
-`<Connector port="8080" protocol="HTTP/1.1" connectionTimeout="20000" redirectPort="8443" proxyPort="443" secure="true" scheme="https"/>`
-
-
-
 # ALA AUTH with CAS 2
 ## Roles included:
 * cas2
@@ -579,6 +526,60 @@ admin.export.csv.primary.fields=id,userName,firstName,lastName,email,activated,l
 ```
 
 a complete install is available here: https://github.com/Canadensys/canadensys-ala-install/tree/canadensys-ala-install
+
+
+# ALA CAS2 behind a proxy
+
+"You are currently accessing CAS over a non-secure connection. Single Sign On WILL NOT WORK. In order to have single sign on work, you MUST log in over HTTPS."
+
+```
+[User] <==(https)==> [proxy] <==(http)==> [auth]
+```
+
+
+For nginx:
+
+```
+server {
+    server_name  your_server_name;
+
+    proxy_set_header    Host            $host;
+    proxy_set_header    X-Real-IP       $remote_addr;
+    proxy_set_header        X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header         X-Forwarded-Host $server_name;
+    proxy_set_header         X-Forwarded-Proto https;
+    proxy_redirect off;
+    port_in_redirect    off;
+
+    location /cas {
+        add_header Access-Control-Allow-Origin *;
+        proxy_pass http://casserver:8080/cas;
+    }
+
+    location /userdetails {
+        add_header Access-Control-Allow-Origin *;
+        proxy_pass http://userdetails:8080/userdetails;
+    }
+
+    location /apikey {
+        add_header Access-Control-Allow-Origin *;
+        proxy_pass http://apikey:8080/apikey;
+    }
+
+    location / {
+        add_header Access-Control-Allow-Origin *;
+        proxy_pass http://casserver:8080/cas;
+    }
+}
+```
+
+For tomcat7, in /etc/tomcat7/server.xml (Ubuntu 16.04):\
+Comment this line \
+`#<!--    <Connector port="8080" protocol="HTTP/1.1" connectionTimeout="20000" URIEncoding="UTF-8" redirectPort="8443"/>--> `\
+Add this line just after \
+`<Connector port="8080" protocol="HTTP/1.1" connectionTimeout="20000" redirectPort="8443" proxyPort="443" secure="true" scheme="https"/>`
+
+
 
 
 # Thanks:
