@@ -583,4 +583,4 @@ Add this line just after \
 
 
 # Thanks:
-Simon, Manash, Ruben, Dave.
+Simon, Manash, Reuben, Dave.
