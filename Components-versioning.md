@@ -14,3 +14,8 @@
 |2.1.7|3.0.5|1.5.4|2.3.5|3.1|2.3.5|3.0|1.4.1|1.4.1|0.9|[commit](https://github.com/AtlasOfLivingAustralia/ala-install/blob/127f0d9388f286f759eac6094f4bcc2b2f0d5d06/ansible/ala-demo.yml)|
 |2.1.7|3.0.5|1.5.4|2.3.5|3.1|2.3.5|3.0|1.4.2.2|1.4.1|0.9|[commit](https://github.com/AtlasOfLivingAustralia/ala-install/blob/03a8bbd14a5c6e4b25d3f37bbb33ca798ba4d2d1/ansible/ala-demo.yml)|
 
+## Cassandra
+
+### Schemas migration
+
+From [time](https://github.com/AtlasOfLivingAustralia/ala-install/commit/127f0d9388f286f759eac6094f4bcc2b2f0d5d06#diff-bcc68e4707423d31c813b2c91e505563) to [time](https://github.com/AtlasOfLivingAustralia/ala-install/commit/7794e32df2e75027e116c5efb0e1ad1eeafb6c6f) our cassandra schema changes. We can use `ALTER TABLE` statements to update it, however the `biocache-store` detects missing fields and adds them automatically.
