@@ -1,0 +1,16 @@
+@Todo : one big array with :
+@Todo : - Actuals versions of the tools (Cassandra, SoLR, etc..)
+@Todo : - How to upgrade them
+
+## Components versions tested in ala-install demo
+
+| biocache-service | biocache-hub | collectory | biocache-cli | nameindexer | logger-service | species-list | bie-index | bie-hub | image-service | github |
+| -:               | -            | -          | -            | -           | -              | -            | -         | -       | -             | - |
+|2.1.11|3.0.6|1.5.4|2.3.7|3.1|2.3.5|3.0|1.4.2.2|1.4.3|0.9|[commit](https://github.com/AtlasOfLivingAustralia/ala-install/blob/733bb610515edf795f6a5c6c97523cbdbe0ddb95/ansible/ala-demo.yml)|
+|2.1.7|3.0.6|1.5.4|2.3.7|3.1|2.3.5|3.0|1.4.2.2|1.4.3|0.9|[commit](https://github.com/AtlasOfLivingAustralia/ala-install/blob/df6f94c57616507f6d18a0d7d982a9dbcdde26e5/ansible/ala-demo.yml)|
+|2.1.7|3.0.6|1.5.4|2.3.7|3.1|2.3.5|3.0|1.4.2.2|1.4.2|0.9|[commit](https://github.com/AtlasOfLivingAustralia/ala-install/blob/b440a4c780072068a6eab21f04552e47b4a4f8eb/ansible/ala-demo.yml)|
+|2.1.7|3.0.6|1.5.4|2.3.6|3.1|2.3.5|3.0|1.4.2.2|1.4.2|0.9|[commit](https://github.com/AtlasOfLivingAustralia/ala-install/blob/d87fad5774aa288d5215e55852bc6d7d33d0b8a0/ansible/ala-demo.yml)|
+|2.1.7|3.0.5|1.5.4|2.3.5|3.1|2.3.5|3.0|1.4.2.2|1.4.1|0.9|[commit](https://github.com/AtlasOfLivingAustralia/ala-install/blob/8919bd405db5b022bcea66c95cc0d1518e5ae5d8/ansible/ala-demo.yml)|
+|2.1.7|3.0.5|1.5.4|2.3.5|3.1|2.3.5|3.0|1.4.1|1.4.1|0.9|[commit](https://github.com/AtlasOfLivingAustralia/ala-install/blob/127f0d9388f286f759eac6094f4bcc2b2f0d5d06/ansible/ala-demo.yml)|
+|2.1.7|3.0.5|1.5.4|2.3.5|3.1|2.3.5|3.0|1.4.2.2|1.4.1|0.9|[commit](https://github.com/AtlasOfLivingAustralia/ala-install/blob/03a8bbd14a5c6e4b25d3f37bbb33ca798ba4d2d1/ansible/ala-demo.yml)|
+
