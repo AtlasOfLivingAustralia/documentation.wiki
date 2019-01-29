@@ -56,7 +56,7 @@
     * [[Logs Location|Logs-location]]
     * [[Google API|Google-API]]
     * [[Secure system|Secure-system]]
-    * [[Composants versioning|Composants-versioning]]
+    * [[Components versioning|Components-versioning]]
 * Contribution to main project
     * [[Good practices|Good-practices]]
 * Study case
