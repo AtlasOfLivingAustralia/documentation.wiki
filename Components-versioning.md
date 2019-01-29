@@ -19,3 +19,8 @@
 ### Schemas migration
 
 From [time](https://github.com/AtlasOfLivingAustralia/ala-install/commit/127f0d9388f286f759eac6094f4bcc2b2f0d5d06#diff-bcc68e4707423d31c813b2c91e505563) to [time](https://github.com/AtlasOfLivingAustralia/ala-install/commit/7794e32df2e75027e116c5efb0e1ad1eeafb6c6f) our cassandra schema changes. We can use `ALTER TABLE` statements to update it, however the `biocache-store` detects missing fields and adds them automatically.
+
+### Cassandra data wipe
+
+Currently the `biocache-db` role has a task that [removes all previous data](https://github.com/AtlasOfLivingAustralia/ala-install/blob/d610dceee1b85ea494fa66c83af63d0025fdc23a/ansible/roles/cassandra3/tasks/main.yml#L103), so be careful re-running your playbooks and use `--skip-tags cassandra` or don't rerun the `biocache-db` role if you want to avoid this.
+
