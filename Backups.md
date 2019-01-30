@@ -84,3 +84,5 @@ When ready, you can use the 'Swap' feature to use the backup.
 ## How to re-index
 
 @todo : Instructions to add
+
+@todo:: Maybe include [`max` option](https://github.com/AtlasOfLivingAustralia/biocache-store/blob/d74e8327b6b77ea6a49c7742e8d226d42c75b51a/src/main/scala/au/org/ala/biocache/tool/IndexLocalRecordsV2.scala#L80) re-indexing to test with few records.
