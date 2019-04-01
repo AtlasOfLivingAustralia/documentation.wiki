@@ -4,9 +4,13 @@ BioAtlas Sweden Data Portal is a multi-container Docker application based on ALA
 
 The portal is under active development and the source code is publicly available at:
 
-https://github.com/bioatlas/ala-docker .
+https://github.com/bioatlas/ala-docker
 
-The system is created, installed, configured and managed primarily by the following set of files:
+Usage instructions for deploying the system are here:
+
+https://bioatlas.github.io
+
+The system is created, installed, configured and managed primarily by the following set of text files:
 
 * A GNU Makefile with directives to either build the components and the system from scratch or to deploy it has been implemented.
 
