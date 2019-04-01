@@ -21,7 +21,7 @@ If you have any question about the wiki, feel free to contact the head of the do
 
 ## Editing's rules
 	
-- Always specifie an "Edit Message". This way, other people will understand more easily your modifications
+- Always specify an "Edit Message". This way, other people will understand more easily your modifications
 	
 ## Rules of text formating
 
