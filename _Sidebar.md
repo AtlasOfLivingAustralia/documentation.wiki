@@ -19,6 +19,7 @@
     * [[NBN Atlas Isle of Man|NBN-Atlas-Isle-of-Man-production-environment]]
     * [[NBN Atlas Scotland|NBN-Atlas-Scotland-production-environment]]
     * [[NBN Atlas Wales|NBN-Atlas-Wales-production-environment]]
+    * [[Living Norway|LivingNorway]]
 * ALA modules
     * [[Modules informations|Modules-informations]]
     * [[Modules specifications|Modules-specifications]]
