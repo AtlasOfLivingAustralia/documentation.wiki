@@ -1,0 +1,1 @@
+Norway is planning a Living Atlas
