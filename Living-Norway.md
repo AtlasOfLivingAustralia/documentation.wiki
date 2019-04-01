@@ -1,1 +1,1 @@
-Norway is planning a Living Atlas
+Norway is planning a Living Atlas with a new [Living Norway](https://livingnorway.no/) project based on the [Norwegian GBIF Node](https://www.gbif.no) network.
