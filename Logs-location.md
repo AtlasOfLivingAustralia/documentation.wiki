@@ -5,6 +5,7 @@ Here are the locations of all the log files (depending on the service you are ru
 - `/var/log/tomcat*/catalina.out`
 - `/var/log/tomcat*/*.txt`
 - `/var/log/cassandra/*.log`
+- `/var/log/atlas/`
 - `/opt/solr-*/server/logs/solr.log` 
 - `/data/ala/data/geoserver_data_dir/logs/geoserver.log`
 - `/var/log/apache2/`
