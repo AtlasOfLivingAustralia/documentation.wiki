@@ -13,9 +13,9 @@ All Beninese data (datasets, data providers and institutions) are insert in the 
 
 ## Diagram :
 
-This is current and total production environment architecture : the system support the GBIF France, GBIF Benine and GBIF Togo data and hubs. 
+This is current and total production environment architecture :
 
-![GBIF France architecture](https://github.com/gbiffrance/documentation/img/schema_nouvelle_architecture_portail_gbif.png)
+![GBIF France architecture](https://raw.githubusercontent.com/wiki/AtlasOfLivingAustralia/documentation/img/schema_nouvelle_architecture_portail_gbif.png)
 
 
 ## Stats :
