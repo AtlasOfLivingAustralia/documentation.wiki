@@ -19,9 +19,7 @@ Since French is an UTF8 language, a certain amont of code modification is necess
 
 This is current production environment of GBIF France for the occurrence research engine (generic-hub) and metadata portal (collectory) architecture. 
 
-![GBIF France architecture](https://github.com/gbiffrance/documentation/img/schema_nouvelle_architecture_portail_gbif.png)
-
-Because of a incoming migration on our hosting new architecture, the VMs name will change but the global architecture will mostly remain the same.
+![GBIF France architecture](https://raw.githubusercontent.com/wiki/AtlasOfLivingAustralia/documentation/img/schema_nouvelle_architecture_portail_gbif.png)
 
 ## Mains local points to this portal
 
