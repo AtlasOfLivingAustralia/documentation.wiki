@@ -15,7 +15,7 @@ All togolese data (datasets, data providers and institutions) will be insert in 
 
 This will be the current and total production environment architecture
 
-![GBIF France architecture](https://github.com/gbiffrance/documentation/img/schema_nouvelle_architecture_portail_gbif.png)
+![GBIF France architecture](https://raw.githubusercontent.com/wiki/AtlasOfLivingAustralia/documentation/img/schema_nouvelle_architecture_portail_gbif.png)
 
 ## Stats :
 
