@@ -1,6 +1,6 @@
-Logs files can be very helpfull when you have an issue.
+Logs files can be very helpful when you have an issue.
 
-Here are the locations of all the log files (depending on the service you are running on which host): 
+Here are the locations of many of the log files (depending on the service you are running on which host): 
 
 Main/core services:
 - `/var/log/tomcat*/catalina.out`
@@ -22,3 +22,7 @@ Databases:
 - `/var/log/mysql/`
 - `/var/log/postgresql/`
 - `/var/log/mongodb/`
+
+Jenkins (if you are using):
+- `/var/lib/jenkins/jobs/*/builds/*/log`
+- `/var/log/jenkins/`
