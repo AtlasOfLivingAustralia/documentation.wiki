@@ -26,3 +26,5 @@ Databases:
 Jenkins (if you are using):
 - `/var/lib/jenkins/jobs/*/builds/*/log`
 - `/var/log/jenkins/`
+
+TODO: Add info about how to increase logs level
