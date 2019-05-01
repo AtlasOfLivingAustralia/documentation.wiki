@@ -16,9 +16,12 @@ Our main infrastructure is hosted in the [CSIC-IFCA datacenter](https://ifca.uni
 | [index.gbif.es](https://index.gbif.es)               | solr                             |
 | [geo-ws.gbif.es](https://geo-ws.gbif.es)             | geoserver, layer-service         |
 | [regiones.gbif.es](https://regiones.gbif.es)         | regions                          |
-| [especies.gbif.es](https://especies.gbif.es)         | species lists (wip)              |
+| [listas.gbif.es](https://listas.gbif.es)             | species lists                    |
+| [especies.gbif.es](https://especies.gbif.es)         | species                          |
+| [especies-ws.gbif.es](https://especies-ws.gbif.es)   | species service                  |
 | [logger.gbif.es](https://logger.gbif.es)             | logger                           |
 | [imágenes.gbif.es](https://imágenes.gbif.es)         | images                           |
+| [auth.gbif.es](https://auth.gbif.es/cas)             | Auth CAS service                 |
 | [demo.gbif.es](https://demo.gbif.es)                 | demo site                        |
 
 ### Instances and components diagram
