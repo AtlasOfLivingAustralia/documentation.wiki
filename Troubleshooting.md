@@ -1,0 +1,207 @@
+## Troubleshooting
+
+*Draft*
+
+###  Table of Contents
+
+<!--ts-->
+* [Intro](#intro)
+* [Basic service checks, is tomcat/solr/cassandra/apache/cas/mysql/whatever running correctly?](#basic-service-checks-is-tomcatsolrcassandraapachecasmysqlwhatever-running-correctly)
+* [Basic ports checks, is tomcat/solr/cassandra/apache/cas/mysql/whatever listening correctly?](#basic-ports-checks-is-tomcatsolrcassandraapachecasmysqlwhatever-listening-correctly)
+  * [Locally](#locally)
+  * [From the outside](#from-the-outside)
+* [Some strategies to solve a service problem](#some-strategies-to-solve-a-service-problem)
+  * [Divide and conquer strategy](#divide-and-conquer-strategy)
+  * [Log checking aka "get your microscope"](#log-checking-aka-get-your-microscope)
+  * [It's just me?](#its-just-me)
+  * [Are our service components and data compatible?](#are-our-service-components-and-data-compatible)
+  * [Search LA github &amp; slack channel for your error](#search-la-github--slack-channel-for-your-error)
+  * [XY problem?](#xy-problem)
+* [Services](#services)
+  * [Cassandra](#cassandra)
+    * [Cassandra does not start?](#cassandra-does-not-start)
+    * [Cassandra test queries](#cassandra-test-queries)
+  * [Solr](#solr)
+    * [Solr test queries](#solr-test-queries)
+  * [APIs](#apis)
+<!--te-->
+
+### Intro
+
+This document tries to document some common problems with LA software and some common tools & strategies to try to solve then. Also tries to document some common questions/answers like typical "Is cassandra running?".
+
+### Basic service checks, is tomcat/solr/cassandra/apache/cas/mysql/whatever running correctly?
+
+A simple check like `service tomcat7 status` or `service cas status` etc can give you a minimal info about some service and if is running or not.
+
+`journalctl -f -u SOME_SERVICE` can provide you some additional log message if something goes wrong.
+
+### Basic ports checks, is tomcat/solr/cassandra/apache/cas/mysql/whatever listening correctly?
+
+#### Locally
+
+Some easy check is to check if that service is listening in some port from the virtual machine. You can use a tool like `lsof` locally to detect if some service is listening to some port.
+
+Common ports:
+
+- cassandra: 9042
+- solr: 8983
+- tomcat: 8009, and/or 8080,
+- mysql: 3306
+- mongo: 27017
+- apikey: 9002
+- cas: 9000
+- cas-management: 8070
+- userdetails: 9001
+
+Some usage sample:
+
+- Looks for process solr and find for its listen ports:
+```
+
+# lsof -p $(pgrep -f solr) | grep LISTEN
+java    23141 solr   45u     IPv6          203903883         0t0       TCP localhost:7983 (LISTEN)
+java    23141 solr  118u     IPv6          203930236         0t0       TCP *:8983 (LISTEN)
+```
+
+- Find if some process is listening in cassandra port:
+
+```
+# lsof -i :9042
+COMMAND   PID      USER   FD   TYPE    DEVICE SIZE/OFF NODE NAME
+java    14626 cassandra   81u  IPv4 909890103      0t0  TCP 172.16.16.52:9042->172.16.16.246:43622 (ESTABLISHED)
+java    14626 cassandra   83u  IPv4 909890111      0t0  TCP 172.16.16.52:9042->172.16.16.246:43624 (ESTABLISHED)
+java    14626 cassandra  308u  IPv4  22633942      0t0  TCP *:9042 (LISTEN)
+```
+
+#### From the outside
+
+If the services are working and listening as expected you can check if your machines and services communicate correctly, and you don't have, for instance firewall issues.
+
+Tool like `nc` (netcat), `curl` or even `links` (a text browser) can be useful, to test if some port is open, or some web page is accessible, etc.
+
+### Some strategies to solve a service problem
+
+Many times, when you have some service problem, we are trying to test the whole thing.
+
+Imagine a chain of elements like `BrowserClient->A->B->C->D->Server` that fails (partially or totally).
+
+Or a real chain like:
+
+```
+BrowserClient -> Internet -> CDN -> Proxy (nginx) -> collectory (tomcat) -> biocache-hub (tomcat) -> biocache-service (tomcat) -> solr & cassandra
+```
+
+and something it does not work as expected. This problem can be a detail (some field does not return the value you expect), or more severe (like a total `biocache` search failure).
+
+We can use different strategies to try to find what is going on.
+
+#### Divide and conquer strategy
+
+Try to check first small parts of the chain, like `D->Server` and later, if works, `C->D->Server` etc to detect where the problem is. When you think that the problem is solved, tests the complete system.
+
+Using a metaphor: When we have an electrical machine that stops to work, the first thing is verify if there is power in the socket, later the electrical plug, later the cable, and so on... but to try to test the whole machine... is like more difficult to know where the problem is.
+
+#### Log checking aka "get your microscope"
+
+Other strategy to detect the source of a problem is to check [LA logs carefully](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Logs-location) looking for some Error/exception/etc. Other option if this is not enough is to increase the level of logs in the servers (look for log4j configuration files).
+
+#### It's just me?
+
+Some good question to ask you is if this is working in other portals. Try to make similar queries or try to use the faulty functionality in other bigger portal like: https://ala.org.au and compare the results.
+
+#### Are our service components and data compatible?
+
+Sometimes there is a incompatibility between software version that makes that, for instance, `biocache-hub`, `biocache-service` and `biocache-store` generated indexes are not compatible, so the queries don't work, etc.
+
+#### Search LA github & slack channel for your error
+
+Sometimes is useful to find for a error log or message in ALA github looking for a issue.
+
+A query like:
+https://github.com/search?q=org%3AAtlasOfLivingAustralia+%22Unable+to+retrieve+email+from+User+Principal%22
+search all github repos for this particular quoted message. It's a fast way to find a message in code or a error message in some issue looking in all the ALA repos.
+
+A faster way is to add a "Searcher" in your chrome/chromium browser like this:
+
+so you type: `ala` `TAB` `some query` in your chorme browser to search all ALA repos.
+
+![Screenshot of how to configure a ALA github repos searcher in chrome](/AtlasOfLivingAustralia/documentation/wiki/img/ala-github-search-engine.png)
+
+Recommendation: You can add a similar search engine for GBIF repos in github, if for example, you node uses IPT and you want to search fast for some IPT error.
+
+#### XY problem?
+
+Sometimes we try to find a solution or to find an answer from the community thinking in a solution instead of focusing in the problem it self.
+
+Quoting [http://xyproblem.info/](http://xyproblem.info/), "The problem occurs when people get stuck on what they believe is the solution and are unable step back and explain the issue in full".
+
+### Services
+
+#### Cassandra
+
+##### Cassandra does not start?
+
+For instance you can get some error like this running ansible:
+```
+Running ansible, I reached this step, with the following error: TASK [biocache-db : ensure cassandra 3.x is running] ***************************
+fatal: [demo.livingatlas.org]: FAILED! => {"changed": false, "elapsed": 300, "msg": "Timeout when waiting for 127.0.0.1:9042"}
+```
+
+Or after a machine reboot, your `cassandra` does not start.
+
+Many times this is because the machine hostname does not match with the its configuration. This is tipical if you change the `hostname` of a machine after running `ansible` LA inventories or if you virtualization system does not persist correctly your selected machine hostnames (this happens offen using `openstack`). Just ensure that `/etc/hosts` and `hostname` has the same name that the one used in your ansible cassandra inventory.
+
+##### Cassandra test queries
+
+A tipical occurrence search looking for some occurrence id looks like:
+
+```
+# cqlsh
+Connected to ALA at 127.0.0.1:9042.
+[cqlsh 5.0.1 | Cassandra 3.11.3 | CQL spec 3.4.4 | Native protocol v4]
+Use HELP for help.
+cqlsh> use occ;
+cqlsh:occ> expand on;
+Now Expanded output is enabled
+cqlsh:occ> select * from occ where rowkey='4497d99a-21b4-40b0-b709-3f6762c36a53';
+
+@ Row 1
+(...)
+ day_p                                     | 20
+ decimalLatitude                           | 42.83
+ decimalLatitude_p                         | 42.83
+ decimalLatitudelatitude                   | null
+ decimalLongitude                          | -1.72
+ decimalLongitude_p                        | -1.72
+ defaultValuesUsed                         | false
+(...)
+cqlsh:occ> exit
+```
+So there you can detect things like if some field like the `collectionUid_p` is not null or the institution to detect wrong mappings.
+
+#### Solr
+
+##### Solr test queries
+
+The Solr web interface allows to do queries via a form that is a good way to test for some indexing of `biocache` or `bie` problem.
+
+A basic query like q=*:*, to check all occurrences search is a good simple test of the health of the index selecting the core you are interested in.
+
+Later you can do more advances queries to check is some field is NULL, or NOT NULL, etc.
+
+![Example of basic query in Solr to check if taxon_concept_lsid has  correct values (NOT NULL)](/AtlasOfLivingAustralia/documentation/wiki/img/solr-taxon-non-null.png)
+
+![Example of Solr query a specific taxon_concept_lsid value](/AtlasOfLivingAustralia/documentation/wiki/img/solr-taxon-correct-value.png)
+
+Sometimes If you want to debug some `lucene` index (for instance after a `biocache-store` re-index) a command line tool like `clue` its useful:
+
+![Same previous query from the command line using clue](/AtlasOfLivingAustralia/documentation/wiki/img/lucene-clue-query.png)
+
+More info: https://github.com/javasoze/clue/
+
+#### APIs
+
+If you do some queries in Cassandra and Solr and you don't see nothing strange, you can do the same tests via the API, to detect if the API works as expected or not.
+
+See [the API wiki page](https://github.com/AtlasOfLivingAustralia/documentation/wiki/ALA-API.md) for more info.
