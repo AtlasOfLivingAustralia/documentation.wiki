@@ -17,13 +17,14 @@ This page tries to give some basic recommendations before looking for help in ou
 
 Service problems is a good way to understand how the LA software works and/or to learn how to tune your infrastructure, so "Keep calm and main the bug".
 
-Also is a good way to improve our documentation and provide future help and solutions to others.
+Also is a good way to improve our documentation and provide future help and solutions to others, and then a healthful LA nodes ecosystem.
 
 ## Before asking
 
 - Try to search the `slack`channel for previous similar questions & solutions
 - Try to search `github` ALA repositories for some similar issue. Here you have [some tip to search LA repositories easily](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Troubleshooting#search-la-github--slack-channel-for-your-error).
 - Try to search the ALA documentation
+- Try our [troubleshooting tips](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Troubleshooting)
 - If you have a standard error (like a java error) try to search the internet for your error.
 - If all this fails ask for help:
 
