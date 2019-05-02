@@ -35,14 +35,16 @@ Also is a good way to improve our documentation and provide future help and solu
 
 ## After asking
 
-- If someone answer solves your issue, please give feedback so others can find the solution in the future
-- If after some time you cannot find a solution to your node problem, try to fill a issue in `github` in the relevant component with as much info as you can.
+- Did some answer solves your issue?, please give feedback, so others can find the solution in the future
+- If after some time you cannot find a solution to your node problem, try to fill a issue in `github` in the relevant component repository with as much info as you can (like when asking).
 - If all this fails and this issue is something important for your node, try to debug. FIXME (link to future Dev Guide).
 
-## Strategies for improve our documentation with responses and shared knowledge
+## Possible strategies for improve our documentation with responses and shared knowledge
 
 - *"Who ask, should document"*: If you ask, please try to document the answers or improve the wiki documentation. Many times the one that answer are quite busy to also document or don't have the same environment like the one who ask. So please try to improve this wiki.
 - other option is *"Who answer, first, document"* or improve this documentation and answer with a link to the answer (instead of a ephemeral chat/email)
+
+This will avoid respond again and again the same questions.
 
 ## Further readings
 
