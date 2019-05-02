@@ -23,6 +23,8 @@
   * [Solr](#solr)
     * [Solr test queries](#solr-test-queries)
   * [APIs](#apis)
+* [Other resources:](#other-resources)
+
 <!--te-->
 
 ### Intro
