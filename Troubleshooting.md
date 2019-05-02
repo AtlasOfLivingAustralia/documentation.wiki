@@ -262,6 +262,7 @@ If you do some queries in `cassandra` and `solr` and you don't see nothing stran
 See [the API wiki page](https://github.com/AtlasOfLivingAustralia/documentation/wiki/ALA-API) for more info.
 
 ### Other resources:
+- https://docs.ansible.com/ansible/latest/user_guide/playbooks_debugger.html
 - https://wiki.apache.org/tomcat/FAQ/Troubleshooting_and_Diagnostics
 - https://cassandra.apache.org/doc/latest/troubleshooting/
 - https://wiki.apache.org/solr/SolrPerformanceProblems 
