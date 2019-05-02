@@ -12,6 +12,7 @@
   * [Divide and conquer strategy](#divide-and-conquer-strategy)
   * [Log checking aka "get your microscope"](#log-checking-aka-get-your-microscope)
   * [It's just me?](#its-just-me)
+  * [Did we change something recently?](#did-we-change-something-recently)
   * [Are our service components and data compatible?](#are-our-service-components-and-data-compatible)
   * [Search LA github &amp; slack channel for your error](#search-la-github--slack-channel-for-your-error)
   * [XY problem?](#xy-problem)
