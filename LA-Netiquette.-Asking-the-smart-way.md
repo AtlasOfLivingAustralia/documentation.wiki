@@ -21,7 +21,7 @@ Also is a good way to improve our documentation and provide future help and solu
 
 ## Before asking
 
-- Try to search the channel for previous/similar questions & solutions
+- Try to search the `slack`channel for previous similar questions & solutions
 - Try to search `github` ALA repositories for some similar issue. Here you have [some tip to search LA repositories easily](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Troubleshooting#search-la-github--slack-channel-for-your-error).
 - Try to search the ALA documentation
 - If you have a standard error (like a java error) try to search the internet for your error.
