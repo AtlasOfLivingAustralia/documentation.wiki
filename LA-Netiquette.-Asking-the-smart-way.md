@@ -49,4 +49,4 @@ This will avoid respond again and again the same questions.
 
 ## Further readings
 
-- The classic [How To Ask Questions The Smart Way, Eric Steven Raymond](http://www.catb.org/~esr/faqs/smart-questions.html)
+- The classic [How To Ask Questions The Smart Way, by Eric Steven Raymond](http://www.catb.org/~esr/faqs/smart-questions.html)
