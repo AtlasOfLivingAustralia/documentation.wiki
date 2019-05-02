@@ -170,7 +170,7 @@ Sometimes we try to find a solution or to find an answer from the community thin
 
 Quoting [http://xyproblem.info/](http://xyproblem.info/), "The problem occurs when people get stuck on what they believe is the solution and are unable step back and explain the issue in full".
 
-When you are stuck in something, get distance and think if you are focusing the issue correctly.
+When you are stuck in some error, get distance and think if you are focusing the issue correctly.
 
 ### Services
 
