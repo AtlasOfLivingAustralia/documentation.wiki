@@ -29,7 +29,7 @@ Also is a good way to improve our documentation and provide future help and solu
 
 ## When asking
 
-- Try to avoid direct messages in slack or email to other LA members because we want to share knowledge, solutions, tips. Emails are very ephemeral and a "knowledge sink". In contraposition, issues or slack channel is searchable and public to others in the future.
+- Try to avoid direct messages in `slack` or email to other LA members because we want to share knowledge, solutions, tips. Emails are very ephemeral and a "knowledge sink". In contraposition, issues or slack channel are searchable and public to others in the future.
 - Try to provide enough info to facilitate others to understand your problem and to try to help you: a good description of your situation, some error logs, screenshots, URLs of your faulty service, a little of background (if your problem arises after an upgrade, or a initial installation, etc).
 - Avoid non-descriptive errors like simple "Some service does not work". Using a metaphor, imagine that you fell sick and you call a doctor just saying "I'm sick". This forces your doctor to make you questions to try to understand and help you from the distance getting more info about your problem. Well with IT and LA infrastructure it's the same, others members don't have super-powers that detect what is going on in others machines & software, so please provide meaningful information of your problem.
 
