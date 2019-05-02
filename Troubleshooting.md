@@ -113,7 +113,7 @@ Some good question to ask is if this functionality is working in other portals. 
 
 #### Did we change something recently?
 
-Sometimes a new re-configuration via `ansible` or an update or a power-outage or a reboot can be a source of problems. So keep track or your changes in your inventories using github.
+Sometimes a new re-configuration via `ansible` or an update or a power-outage or a reboot can be a source of problems. So keep track or your changes in your inventories using `git`.
 
 *Recommendation*: Use `etckeeper` to see changes in `/etc` during time. You can check what changed after re-running `ansible`. As `etckeeper` only tracks changes in ... bingo... `/etc`, you can use plain git in your `/data/*/config/` directories to track `ansible` changes in your configurations and detect new variables introduced by `ansible`. For instance, after configuring `CAS` via `ansible` (or other new service in your node) it's easy to detect our configuration changes via `git diff` and detect also a missed variable in our inventories:
 
