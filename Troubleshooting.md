@@ -169,11 +169,13 @@ https://github.com/search?q=org%3AAtlasOfLivingAustralia+%22Unable+to+retrieve+e
 search all github repos for this particular quoted message. 
 This is a fast way to find a message in code or a error message in some issue searching in all the ALA code repos.
 
-A faster way is to add a custom [Search engine](chrome://settings/searchEngines) in your `chrome`/`chromium` browser like this:
+A faster way is to add a custom search engine in your `chrome`/`chromium` browser like this:
 
 ![Screenshot of how to configure a ALA github repos searcher in chrome](/AtlasOfLivingAustralia/documentation/wiki/img/ala-github-search-engine.png)
 
-so you type: `ala` `TAB` `some query` (or some "quoted query") in your `chrome` browser bar to fast search all ALA repositories.
+so you can type: `ala` `TAB` `some query` (or some "quoted query") in your `chrome` browser bar to fast search all ALA repositories.
+
+Look for [chrome://settings/searchEngines](chrome://settings/searchEngines) or right click in chrome url bar -> Edi Search engines.
 
 *Recommendation*: You can add a similar search engine for GBIF repos in github, if for example, your LA node uses IPT and you want to search fast for some IPT error.
 
