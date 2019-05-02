@@ -261,6 +261,8 @@ See [the API wiki page](https://github.com/AtlasOfLivingAustralia/documentation/
 
 ### Other resources:
 - https://wiki.apache.org/tomcat/FAQ/Troubleshooting_and_Diagnostics
+- http://cassandra.apache.org/doc/4.0/troubleshooting/
+- https://wiki.apache.org/solr/SolrPerformanceProblems 
 - https://docs.geoserver.org/latest/en/user/production/troubleshooting.html
 - https://docs.geoserver.org/stable/en/user/geowebcache/troubleshooting.html
 
