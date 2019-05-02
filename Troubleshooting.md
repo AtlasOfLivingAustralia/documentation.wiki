@@ -169,7 +169,7 @@ https://github.com/search?q=org%3AAtlasOfLivingAustralia+%22Unable+to+retrieve+e
 search all github repos for this particular quoted message. 
 This is a fast way to find a message in code or a error message in some issue searching in all the ALA code repos.
 
-A faster way is to add a "Searcher" in your `chrome`/`chromium` browser like this:
+A faster way is to add a custom [Search engine](chrome://settings/searchEngines) in your `chrome`/`chromium` browser like this:
 
 ![Screenshot of how to configure a ALA github repos searcher in chrome](/AtlasOfLivingAustralia/documentation/wiki/img/ala-github-search-engine.png)
 
