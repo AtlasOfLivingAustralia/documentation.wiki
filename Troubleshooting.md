@@ -28,7 +28,7 @@
 
 ### Intro
 
-This document tries to document some common problems with LA software and some common tools & strategies to try to solve then. Also tries to document some common questions/answers like typical "Is cassandra running?".
+This document tries to document some common problems with LA software and some common tools & strategies to try to solve them. Also it tries to document some common questions/answers like the typical "Is cassandra running?".
 
 ### Basic service checks, is tomcat/solr/cassandra/apache/cas/mysql/whatever running correctly?
 
