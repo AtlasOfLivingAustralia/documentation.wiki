@@ -239,11 +239,15 @@ A basic query like `q=*:*` to search all occurrences is a good simple test of th
 
 Later you can do more advances queries to check is some field is `NULL`, or `NOT NULL`, etc.
 
+Example of basic query in `solr` to check if `taxon_concept_lsid` has correct values (NOT NULL):
+
 ![Example of basic query in `solr` to check if `taxon_concept_lsid` has correct values (NOT NULL)](/AtlasOfLivingAustralia/documentation/wiki/img/solr-taxon-non-null.png)
+
+Example of `solr` query a specific `taxon_concept_lsid` value:
 
 ![Example of `solr` query a specific `taxon_concept_lsid` value](/AtlasOfLivingAustralia/documentation/wiki/img/solr-taxon-correct-value.png)
 
-Sometimes If you want to debug some `lucene` index (for instance after a `biocache-store` re-index) a command line tool like `clue` its useful:
+Sometimes If you want to debug some `lucene` index (for instance after a `biocache-store` re-index) a command line tool like `clue` its useful. Same previous query from the command line using `clue`:
 
 ![Same previous query from the command line using `clue`](/AtlasOfLivingAustralia/documentation/wiki/img/lucene-clue-query.png)
 
