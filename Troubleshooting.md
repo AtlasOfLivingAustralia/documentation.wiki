@@ -88,6 +88,8 @@ Connection to a.b.c.d 8983 port [tcp/*] succeeded!
 ```
 * `links https://yourbiocache-service`
 
+If something goes wrong you can use tools like `tcptraceroute` (`apt install tcptraceroute`) to find who is filtering your traffic.
+
 ### Some strategies to solve a service problem
 
 Many times, when you have some service problem, we are trying to test the whole thing.
