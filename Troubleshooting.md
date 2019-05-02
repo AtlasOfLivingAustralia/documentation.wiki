@@ -1,6 +1,6 @@
 *Draft*
 
-###  Table of Contents
+##  Table of Contents
 
 <!--ts-->
 * [Intro](#intro)
@@ -27,19 +27,19 @@
 
 <!--te-->
 
-### Intro
+## Intro
 
 This document tries to document some common problems with LA software and some common tools & strategies to try to solve them. Also it tries to document some common questions/answers like the typical "Is cassandra running?".
 
-### Basic service checks, is tomcat/solr/cassandra/apache/cas/mysql/whatever running correctly?
+## Basic service checks, is tomcat/solr/cassandra/apache/cas/mysql/whatever running correctly?
 
 A simple check like `service tomcat7 status` or `service cas status` etc can give you a minimal info about some service and if is running or not.
 
 `journalctl -f -u SOME_SERVICE` can provide you some additional log message if something goes wrong.
 
-### Basic ports checks, is tomcat/solr/cassandra/apache/cas/mysql/whatever listening correctly?
+## Basic ports checks, is tomcat/solr/cassandra/apache/cas/mysql/whatever listening correctly?
 
-#### Locally
+### Locally
 
 Some easy check is to check if that service is listening in some port from the virtual machine. You can use a tool like `lsof` locally to detect if some service is listening to some port.
 
@@ -77,7 +77,7 @@ java    14626 cassandra  308u  IPv4  22633942      0t0  TCP *:9042 (LISTEN)
 
 *Recommendation*: Use [some monitoring software](https://en.wikipedia.org/wiki/Comparison_of_network_monitoring_systems) to periodically auto-check that some service is running and to notify you about service issues. Do these checks externally and internally. An extra [process supervision](https://en.wikipedia.org/wiki/Process_supervision) like [monit](https://mmonit.com/monit/) can be also useful to relaunch some dead service for you.
 
-#### From the outside
+### From the outside
 
 If the services are working and listening as expected you can check if your machines and services communicate correctly each others, and you don't have, for instance firewall issues.
 
@@ -92,7 +92,7 @@ Connection to a.b.c.d 8983 port [tcp/*] succeeded!
 
 If something goes wrong you can use tools like `tcptraceroute` (`apt install tcptraceroute`) to find who is filtering your traffic.
 
-### Some strategies to solve a service problem
+## Some strategies to solve a service problem
 
 Many times, when you have some service problem, we are trying to test the whole thing.
 
@@ -101,7 +101,7 @@ Imagine a chain of elements like `BrowserClient->A->B->C->D->Server` that fails 
 Or a real chain like:
 
 ```
-BrowserClient -> Internet -> CDN -> Proxy (nginx) -> collectory (tomcat) -> 
+BrowserClient -> Internet -> CDN -> Proxy (nginx) -> collectory (tomcat) ->
   -> biocache-hub (tomcat) -> biocache-service (tomcat) -> solr & cassandra
 ```
 
@@ -109,21 +109,21 @@ and something does not work as expected. This problem can be a detail (some fiel
 
 We can use different strategies to try to find what is going on.
 
-#### Divide and conquer strategy
+### Divide and conquer strategy
 
 Try to check first small parts of the chain, like `D->Server` and later, if works, `C->D->Server` etc to detect where the problem is. When you think that the problem is solved, tests the complete system.
 
 Using a metaphor: When we have an electrical machine that stops to work, the first thing is verify if there is power in the socket, later the electrical plug, later the cable, and so on... but to try to test the whole machine is like more difficult to know where the problem is.
 
-#### Log checking aka "get your microscope"
+### Log checking aka "get your microscope"
 
 Other strategy to detect the source of a problem is to check [LA logs carefully](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Logs-location) looking for some Error/exception/etc. Other option if this is not enough is to increase the level of logs in the servers (look for `log4j` configuration files).
 
-#### It's just me?
+### It's just me?
 
 Some good question to ask is if this functionality is working in other portals. Try to make similar queries or try to use the faulty functionality in other bigger portal like: https://ala.org.au and compare the results.
 
-#### Did we change something recently?
+### Did we change something recently?
 
 Sometimes a new re-configuration via `ansible` or an update or a power-outage or a reboot can be a source of problems. So to keep track of your changes in your inventories using `git` can be very useful.
 
@@ -136,7 +136,7 @@ index f7e6ca2..d7f0a96 100644
 --- a/ala-hub-config.properties
 +++ b/ala-hub-config.properties
 @@ -6,17 +6,17 @@ grails.resources.work.dir=/data/ala-hub/cache
- 
+
  # CAS Config
  serverName=https://biocache.somedomain
 -security.cas.casServerName=
@@ -156,17 +156,17 @@ index f7e6ca2..d7f0a96 100644
 +security.cas.uriFilterPattern=/admin.*,/alaAdmin.*,/download.*
 ```
 
-#### Are our service components and data compatible?
+### Are our service components and data compatible?
 
 Sometimes there is an incompatibility between software version that makes that, for instance, `biocache-hub`, `biocache-service` and `biocache-store` generated indexes are not compatible, so the queries don't work, etc.
 
-#### Search LA github & slack channel for your error
+### Search LA github & slack channel for your error
 
 Sometimes is useful to find for a error log or message in ALA github looking for a issue.
 
 A query like:
 https://github.com/search?q=org%3AAtlasOfLivingAustralia+%22Unable+to+retrieve+email+from+User+Principal%22
-search all github repos for this particular quoted message. 
+search all github repos for this particular quoted message.
 This is a fast way to find a message in code or a error message in some issue searching in all the ALA code repos.
 
 A faster way is to add a custom search engine in your `chrome`/`chromium` browser like this:
@@ -179,7 +179,7 @@ Look for [chrome://settings/searchEngines](chrome://settings/searchEngines) or r
 
 *Recommendation*: You can add a similar search engine for GBIF repos in github, if for example, your LA node uses IPT and you want to search fast for some IPT error.
 
-#### XY problem?
+### XY problem?
 
 Sometimes we try to find a solution or to find an answer from the community thinking in a solution instead of focusing in the problem itself.
 
@@ -187,11 +187,11 @@ Quoting [http://xyproblem.info/](http://xyproblem.info/), "The problem occurs wh
 
 When you are stuck in some error, get distance and think if you are focusing the issue correctly.
 
-### Services
+## Services
 
-#### Cassandra
+### Cassandra
 
-##### Cassandra does not start?
+#### Cassandra does not start?
 
 For instance you can get some error like this running `ansible`:
 ```
@@ -203,7 +203,7 @@ Or after a machine reboot, your `cassandra` does not start.
 
 Many times this is because the machine `hostname` does not match with the cassandra configuration. This is typical if you change the `hostname` of a machine after running `ansible` LA inventories or if you virtualization system does not persist correctly your selected machine hostname (this happens often using `openstack`). Just ensure that `/etc/hosts` and `hostname` has the same name that the one used in your `ansible` `cassandra` inventory.
 
-##### Cassandra test queries
+#### Cassandra test queries
 
 A typical occurrence search looking for some occurrence id looks like:
 
@@ -231,9 +231,9 @@ cqlsh:occ> exit
 ```
 So there you can detect things like if some field like the `collectionUid_p` is not null or the institution to detect wrong data mappings.
 
-#### Solr
+### Solr
 
-##### Solr test queries
+#### Solr test queries
 
 The `solr` web interface allows to query via a form. This is a good way to test for some indexing of `biocache` or `bie` problem.
 
@@ -255,17 +255,17 @@ Sometimes If you want to debug some `lucene` index (for instance after a `biocac
 
 More info: https://github.com/javasoze/clue/
 
-#### APIs
+### APIs
 
 If you do some queries in `cassandra` and `solr` and you don't see nothing strange, you can do the same tests via the API, to detect if the API works as expected or not.
 
 See [the API wiki page](https://github.com/AtlasOfLivingAustralia/documentation/wiki/ALA-API) for more info.
 
-### Other resources:
+## Other resources:
+
 - https://docs.ansible.com/ansible/latest/user_guide/playbooks_debugger.html
 - https://wiki.apache.org/tomcat/FAQ/Troubleshooting_and_Diagnostics
 - https://cassandra.apache.org/doc/latest/troubleshooting/
-- https://wiki.apache.org/solr/SolrPerformanceProblems 
+- https://wiki.apache.org/solr/SolrPerformanceProblems
 - https://docs.geoserver.org/latest/en/user/production/troubleshooting.html
 - https://docs.geoserver.org/stable/en/user/geowebcache/troubleshooting.html
-
