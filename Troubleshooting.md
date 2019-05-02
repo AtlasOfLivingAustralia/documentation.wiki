@@ -77,9 +77,9 @@ java    14626 cassandra  308u  IPv4  22633942      0t0  TCP *:9042 (LISTEN)
 
 #### From the outside
 
-If the services are working and listening as expected you can check if your machines and services communicate correctly, and you don't have, for instance firewall issues.
+If the services are working and listening as expected you can check if your machines and services communicate correctly each others, and you don't have, for instance firewall issues.
 
-Tool like `netcat`, `curl` or even `links` (a text browser) can be useful, to test if some port is open, or some web page is accessible, etc. Samples:
+Tool like `netcat`, `curl` or even `links` (a text browser) can be useful, to test if some port is open from some VM to other VM, or some web page is accessible, etc. Samples:
 
 * `netcat`:
 ```
