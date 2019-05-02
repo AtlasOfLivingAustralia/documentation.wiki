@@ -175,7 +175,7 @@ A faster way is to add a custom search engine in your `chrome`/`chromium` browse
 
 so you can type: `ala` `TAB` `some query` (or some "quoted query") in your `chrome` browser bar to fast search all ALA repositories.
 
-Look for [chrome://settings/searchEngines](chrome://settings/searchEngines) or right click in chrome url bar -> Edi Search engines.
+Look for [chrome://settings/searchEngines](chrome://settings/searchEngines) or right click in the chrome url bar -> `Edit Search engines`.
 
 *Recommendation*: You can add a similar search engine for GBIF repos in github, if for example, your LA node uses IPT and you want to search fast for some IPT error.
 
