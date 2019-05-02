@@ -128,14 +128,17 @@ index f7e6ca2..d7f0a96 100644
  
  # CAS Config
  serverName=https://registros.gbif.es
--security.cas.casServerName=                                                                                                               +security.cas.casServerName=https://auth.gbif.es
+-security.cas.casServerName=                                                                                                              
++security.cas.casServerName=https://auth.gbif.es
  security.cas.appServerName=https://registros.gbif.es
 -security.cas.casServerUrlPrefix=/cas
 -security.cas.casServerLoginUrl=/cas/login
 -security.cas.casServerLogoutUrl=/cas/logout
--security.cas.loginUrl=/cas/login                                                                                                          -security.cas.logoutUrl=/cas/logout
+-security.cas.loginUrl=/cas/login                                                                                                         
+-security.cas.logoutUrl=/cas/logout
 -security.cas.uriFilterPattern=
-+security.cas.casServerUrlPrefix=https://auth.gbif.es/cas                                                                                  +security.cas.casServerLoginUrl=https://auth.gbif.es/cas/login
++security.cas.casServerUrlPrefix=https://auth.gbif.es/cas                                                                                 
++security.cas.casServerLoginUrl=https://auth.gbif.es/cas/login
 +security.cas.casServerLogoutUrl=https://auth.gbif.es/cas/logout
 +security.cas.loginUrl=https://auth.gbif.es/cas/login
 +security.cas.logoutUrl=https://auth.gbif.es/cas/logout
