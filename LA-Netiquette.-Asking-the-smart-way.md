@@ -17,7 +17,7 @@ This page tries to give some basic recommendations before looking for help in ou
 
 Service problems is a good way to understand how the LA software works and/or to learn how to tune your infrastructure, so "Keep calm and main the bug".
 
-Also is a good way to improve our documentation and provide future help and solutions to others, and then a healthful LA nodes ecosystem.
+Also is a good way to improve our documentation and provide future help and solutions to others, and then a healthful LA ecosystem.
 
 ## Before asking
 
