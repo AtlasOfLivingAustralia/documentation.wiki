@@ -93,7 +93,7 @@ BrowserClient -> Internet -> CDN -> Proxy (nginx) -> collectory (tomcat) ->
   -> biocache-hub (tomcat) -> biocache-service (tomcat) -> solr & cassandra
 ```
 
-and something it does not work as expected. This problem can be a detail (some field does not return the value you expect), or more severe (like a total `biocache` search failure).
+and something does not work as expected. This problem can be a detail (some field does not return the value you expect), or more severe (like a total `biocache` search failure).
 
 We can use different strategies to try to find what is going on.
 
