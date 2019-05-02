@@ -1,5 +1,3 @@
-## Troubleshooting
-
 *Draft*
 
 ###  Table of Contents
