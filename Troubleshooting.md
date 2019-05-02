@@ -113,9 +113,33 @@ Some good question to ask is if this functionality is working in other portals. 
 
 #### Did we change something recently?
 
-Sometimes a new re-configuration via ansible or an update or a power-outage or a reboot can be a source of problems. So keep track or your changes in your inventories using github.
+Sometimes a new re-configuration via `ansible` or an update or a power-outage or a reboot can be a source of problems. So keep track or your changes in your inventories using github.
 
-Recommendation: Use `etckeeper` to see changes in `/etc` during time. You can check what changed after re-running `ansible`. As `etckeeper` only tracks changes in ... bingo... `/etc`, you can use plain git in your `/data/*/config/` directories to track ansible changes in your configurations, and for instance, detect new variables introduced by ansible.
+*Recommendation*: Use `etckeeper` to see changes in `/etc` during time. You can check what changed after re-running `ansible`. As `etckeeper` only tracks changes in ... bingo... `/etc`, you can use plain git in your `/data/*/config/` directories to track `ansible` changes in your configurations, and for instance, detect new variables introduced by `ansible`. For instance, after configuring `CAS` via `ansible` (or other new service in your node) it easy to detect our configuration changes via `git diff` and detect also a missed variable in our inventories:
+
+```
+root@gbif-registros:/data/ala-hub/config# git diff
+diff --git a/ala-hub-config.properties b/ala-hub-config.properties
+index f7e6ca2..d7f0a96 100644
+--- a/ala-hub-config.properties
++++ b/ala-hub-config.properties
+@@ -6,17 +6,17 @@ grails.resources.work.dir=/data/ala-hub/cache
+ 
+ # CAS Config
+ serverName=https://registros.gbif.es
+-security.cas.casServerName=                                                                                                                +security.cas.casServerName=https://auth.gbif.es
+ security.cas.appServerName=https://registros.gbif.es
+-security.cas.casServerUrlPrefix=/cas
+-security.cas.casServerLoginUrl=/cas/login
+-security.cas.casServerLogoutUrl=/cas/logout
+-security.cas.loginUrl=/cas/login                                                                                                           -security.cas.logoutUrl=/cas/logout
+-security.cas.uriFilterPattern=
++security.cas.casServerUrlPrefix=https://auth.gbif.es/cas                                                                                   +security.cas.casServerLoginUrl=https://auth.gbif.es/cas/login
++security.cas.casServerLogoutUrl=https://auth.gbif.es/cas/logout
++security.cas.loginUrl=https://auth.gbif.es/cas/login
++security.cas.logoutUrl=https://auth.gbif.es/cas/logout
++security.cas.uriFilterPattern=/admin.*,/alaAdmin.*,/download.*
+```
 
 #### Are our service components and data compatible?
 
