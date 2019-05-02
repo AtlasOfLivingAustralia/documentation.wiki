@@ -242,4 +242,4 @@ More info: https://github.com/javasoze/clue/
 
 If you do some queries in `cassandra` and `solr` and you don't see nothing strange, you can do the same tests via the API, to detect if the API works as expected or not.
 
-See [the API wiki page](https://github.com/AtlasOfLivingAustralia/documentation/wiki/ALA-API.md) for more info.
+See [the API wiki page](https://github.com/AtlasOfLivingAustralia/documentation/wiki/ALA-API) for more info.
