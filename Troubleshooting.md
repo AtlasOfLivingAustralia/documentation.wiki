@@ -74,6 +74,8 @@ java    14626 cassandra   83u  IPv4 909890111      0t0  TCP 172.16.16.52:9042->1
 java    14626 cassandra  308u  IPv4  22633942      0t0  TCP *:9042 (LISTEN)
 ```
 
+*Recommendation*: Use [some monitoring software](https://en.wikipedia.org/wiki/Comparison_of_network_monitoring_systems) to periodically auto-check that some service is running and to notify you about service issues. Do these checks externally and internally. An extra [process supervision](https://en.wikipedia.org/wiki/Process_supervision) like [monit](https://mmonit.com/monit/) can be also useful to relaunch some dead service for you.
+
 #### From the outside
 
 If the services are working and listening as expected you can check if your machines and services communicate correctly, and you don't have, for instance firewall issues.
@@ -150,14 +152,17 @@ Sometimes there is an incompatibility between software version that makes that, 
 Sometimes is useful to find for a error log or message in ALA github looking for a issue.
 
 A query like:
-- https://github.com/search?q=org%3AAtlasOfLivingAustralia+%22Unable+to+retrieve+email+from+User+Principal%22
-search all github repos for this particular quoted message. This is a fast way to find a message in code or a error message in some issue searching in all the ALA code repos.
+https://github.com/search?q=org%3AAtlasOfLivingAustralia+%22Unable+to+retrieve+email+from+User+Principal%22
+search all github repos for this particular quoted message. 
+This is a fast way to find a message in code or a error message in some issue searching in all the ALA code repos.
 
 A faster way is to add a "Searcher" in your `chrome`/`chromium` browser like this:
-![Screenshot of how to configure a ALA github repos searcher in chrome](/AtlasOfLivingAustralia/documentation/wiki/img/ala-github-search-engine.png)
-so you type: `ala` `TAB` `some query` in your `chrome` browser to search all ALA repos.
 
-Recommendation: You can add a similar search engine for GBIF repos in github, if for example, your LA node uses IPT and you want to search fast for some IPT error.
+![Screenshot of how to configure a ALA github repos searcher in chrome](/AtlasOfLivingAustralia/documentation/wiki/img/ala-github-search-engine.png)
+
+so you type: `ala` `TAB` `some query` (or some "quoted query") in your `chrome` browser bar to fast search all ALA repositories.
+
+*Recommendation*: You can add a similar search engine for GBIF repos in github, if for example, your LA node uses IPT and you want to search fast for some IPT error.
 
 #### XY problem?
 
