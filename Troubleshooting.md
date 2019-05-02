@@ -119,7 +119,7 @@ Sometimes a new re-configuration via `ansible` or an update or a power-outage or
 *Recommendation*: Use `etckeeper` to see changes in `/etc` during time. You can check what changed after re-running `ansible`. As `etckeeper` only tracks changes in ... bingo... `/etc`, you can use plain git in your `/data/*/config/` directories to track `ansible` changes in your configurations and detect new variables introduced by `ansible`. For instance, after configuring `CAS` via `ansible` (or other new service in your node) it's easy to detect our configuration changes via `git diff` and detect also a missed variable in our inventories:
 
 ```
-root@gbif-registros:/data/ala-hub/config# git diff
+root@biocache:/data/ala-hub/config# git diff
 diff --git a/ala-hub-config.properties b/ala-hub-config.properties
 index f7e6ca2..d7f0a96 100644
 --- a/ala-hub-config.properties
@@ -127,21 +127,21 @@ index f7e6ca2..d7f0a96 100644
 @@ -6,17 +6,17 @@ grails.resources.work.dir=/data/ala-hub/cache
  
  # CAS Config
- serverName=https://registros.gbif.es
+ serverName=https://biocache.somedomain
 -security.cas.casServerName=
-+security.cas.casServerName=https://auth.gbif.es
- security.cas.appServerName=https://registros.gbif.es
++security.cas.casServerName=https://auth.somedomain
+ security.cas.appServerName=https://biocache.somedomain
 -security.cas.casServerUrlPrefix=/cas
 -security.cas.casServerLoginUrl=/cas/login
 -security.cas.casServerLogoutUrl=/cas/logout
 -security.cas.loginUrl=/cas/login
 -security.cas.logoutUrl=/cas/logout
 -security.cas.uriFilterPattern=
-+security.cas.casServerUrlPrefix=https://auth.gbif.es/cas
-+security.cas.casServerLoginUrl=https://auth.gbif.es/cas/login
-+security.cas.casServerLogoutUrl=https://auth.gbif.es/cas/logout
-+security.cas.loginUrl=https://auth.gbif.es/cas/login
-+security.cas.logoutUrl=https://auth.gbif.es/cas/logout
++security.cas.casServerUrlPrefix=https://auth.somedomain/cas
++security.cas.casServerLoginUrl=https://auth.somedomain/cas/login
++security.cas.casServerLogoutUrl=https://auth.somedomain/cas/logout
++security.cas.loginUrl=https://auth.somedomain/cas/login
++security.cas.logoutUrl=https://auth.somedomain/cas/logout
 +security.cas.uriFilterPattern=/admin.*,/alaAdmin.*,/download.*
 ```
 
