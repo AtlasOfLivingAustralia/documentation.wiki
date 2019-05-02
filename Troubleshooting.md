@@ -79,7 +79,14 @@ java    14626 cassandra  308u  IPv4  22633942      0t0  TCP *:9042 (LISTEN)
 
 If the services are working and listening as expected you can check if your machines and services communicate correctly, and you don't have, for instance firewall issues.
 
-Tool like `nc` (netcat), `curl` or even `links` (a text browser) can be useful, to test if some port is open, or some web page is accessible, etc.
+Tool like `netcat`, `curl` or even `links` (a text browser) can be useful, to test if some port is open, or some web page is accessible, etc. Samples:
+
+* `netcat`:
+```
+netcat -v -z a.b.c.d 8983
+Connection to a.b.c.d 8983 port [tcp/*] succeeded!
+```
+* `links https://yourbiocache-service`
 
 ### Some strategies to solve a service problem
 
