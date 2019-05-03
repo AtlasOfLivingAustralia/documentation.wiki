@@ -92,6 +92,6 @@ regions_uri_filter_pattern=
 biocache_hub_uri_filter_pattern=
 bypass_cas=true
 ```
-adapt these var to your inventory/ies.
+adapt these vars to your inventory/ies.
 
 In the future, if you install a CAS system, you can comment these filters set `bypass_cas=false` to enable CAS authentication.
