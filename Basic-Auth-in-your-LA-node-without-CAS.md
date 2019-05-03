@@ -75,7 +75,7 @@ Later you have to leave blank the previous `security.cas.uriFilterPattern` in ea
 For instance in `collectory`, after running `ansible` you should get something like:
 ```
 security.cas.uriFilterPattern=
-security.cas.bypass=false
+security.cas.bypass=true                                                                                                                  disableCAS=true
 ```
 in your `/data/ala-collectory/config/ala-collectory-config.properties`.
 
