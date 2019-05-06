@@ -15,7 +15,7 @@
 
 This page tries to give some basic recommendations before looking for help in our LA `slack` channel, or using emails or mailing lists.
 
-Service problems is a good way to understand how the LA software works and/or to learn how to tune your infrastructure, so "Keep calm and main the bug".
+Service problems is a good way to understand how the LA software works and/or to learn how to tune your infrastructure, so "Keep calm and mind the bug".
 
 Also is a good way to improve our documentation and provide future help and solutions to others, and then a healthful LA ecosystem.
 
@@ -26,7 +26,7 @@ Also is a good way to improve our documentation and provide future help and solu
 - Try to search the ALA documentation
 - Try our [troubleshooting tips](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Troubleshooting)
 - If you have a standard error (like a java error) try to search the internet for your error.
-- If all this fails ask for help:
+- If all this fails ask for help, so:
 
 ## When asking
 
