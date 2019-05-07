@@ -187,7 +187,39 @@ Quoting [http://xyproblem.info/](http://xyproblem.info/), "The problem occurs wh
 
 When you are stuck in some error, get distance and think if you are focusing the issue correctly.
 
-## Services
+## Tools & Services
+
+### Ansible
+
+#### Initial ssh access  
+
+The easiest way to run LA `ansible` inventories is via a passwordless `ssh` key and `sudo`. [Here] you can check a good tutorial of how to configure it. So some basic checks you should test:
+
+- Is your machine accessible via `ssh`? Check if port 22 is accesible.
+- Has a `ubuntu` user?
+- Has `sudo` enabled?
+ 
+You can test your initial VM passwordless setup with some `ssh` command like:
+```
+ssh -i ~/.ssh/MyKey.pem ubuntu@12.12.12.12 sudo ls /root
+```
+
+to see if `ansible` will run without too much pain.
+
+#### Default property values
+
+Also a common issue running LA ansible inventories is not configure some var, so look for default vars in some role:
+```
+grep -ri orgName ansible/roles/biocache*
+# or look for defaults values
+grep -r "default(" ansible/roles/biocache-service 
+```
+
+#### Debugging ansible
+
+If something goes wrong running `ansible` with `-vvvv` is a good way to get a detailed output of the failed command and output.
+
+Also check more ways to debug not so verbose: https://docs.ansible.com/ansible/latest/user_guide/playbooks_debugger.html
 
 ### Cassandra
 
@@ -263,7 +295,6 @@ See [the API wiki page](https://github.com/AtlasOfLivingAustralia/documentation/
 
 ## Other resources:
 
-- https://docs.ansible.com/ansible/latest/user_guide/playbooks_debugger.html
 - https://wiki.apache.org/tomcat/FAQ/Troubleshooting_and_Diagnostics
 - https://cassandra.apache.org/doc/latest/troubleshooting/
 - https://wiki.apache.org/solr/SolrPerformanceProblems
