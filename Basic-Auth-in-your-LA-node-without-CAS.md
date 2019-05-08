@@ -8,6 +8,7 @@ Take into account that without CAS there are several things that nowadays will n
 - the new download plugin
 - some functionality in `image-service` like select/delete & albums
 - some lists species actions like deletion, setting 'authoritative' flag, ...
+- some spatial admin tasks
 - etc
 
 ## Basic Apache Authentication in LA
