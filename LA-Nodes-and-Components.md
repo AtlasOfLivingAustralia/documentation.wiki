@@ -23,6 +23,7 @@ Please, add your node components (try to use an alphabetical order):
 | [Canadensys](http://canadensys.net) | [✓](http://collections.canadensys.net) | [✓](http://explorer.canadensys.net) | [✓](http://explorer-ws.canadensys.net) |  |  |  |  | [✓](http://images.canadensys.net) |
 | [GBIF Argentina](http://datos.sndb.mincyt.gob.ar/) | [✓](http://datos.sndb.mincyt.gob.ar/collectory/) | [✓](http://datos.sndb.mincyt.gob.ar/ala-hub/) | [✓](http://datos.sndb.mincyt.gob.ar/biocache-service) |  |  |  |  | [✓](http://datos.sndb.mincyt.gob.ar/ala-images) |
 | [GBIF France](http://portail.gbif.fr/) | [✓](http://metadonnees.gbif.fr/) | [✓](http://recherche.gbif.fr/) | [✓](http://recherche-ws.gbif.fr) |  |  |  |  |  | [✓](http://spatial.gbif.fr/) |
+| [GBIF Portugal](http://dados.gbif.pt/) | [✓](http://metadados.gbif.pt/collectory/) | [✓](http://dados.gbif.pt/generic-hub) |
 | [GBIF Spain](https://gbif.es)                   | [✓](https://colecciones.gbif.es)     | [✓](https://registros.gbif.es)        | [✓](https://registros-ws.gbif.es)          | [✓](https://especies.gbif.es) | [✓](https://especies-ws.gbif.es) | [✓](https://listas.gbif.es)   | [✓](https://regiones.gbif.es)   | [✓](https://imagenes.gbif.es)   | [~](https://geo-ws.gbif.es/layers-service) | [✓](https://auth.gbif.es)     | ✘                                  | ✘                              | ✘                                 |                     |
 | *Add your node here* |                                                                       
 <!--tends-->
