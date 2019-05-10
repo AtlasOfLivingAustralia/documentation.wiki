@@ -25,6 +25,7 @@ Please, add your node components (try to use an alphabetical order):
 | [GBIF France](http://portail.gbif.fr/) | [✓](http://metadonnees.gbif.fr/) | [✓](http://recherche.gbif.fr/) | [✓](http://recherche-ws.gbif.fr) |  |  |  |  |  | [✓](http://spatial.gbif.fr/) |
 | [GBIF Portugal](http://dados.gbif.pt/) | [✓](http://metadados.gbif.pt/collectory/) | [✓](http://dados.gbif.pt/generic-hub) |
 | [GBIF Spain](https://gbif.es)                   | [✓](https://colecciones.gbif.es)     | [✓](https://registros.gbif.es)        | [✓](https://registros-ws.gbif.es)          | [✓](https://especies.gbif.es) | [✓](https://especies-ws.gbif.es) | [✓](https://listas.gbif.es)   | [✓](https://regiones.gbif.es)   | [✓](https://imagenes.gbif.es)   | [~](https://geo-ws.gbif.es/layers-service) | [✓](https://auth.gbif.es)     | ✘                                  | ✘                              | ✘                                 |                     |
+| [NBN Atlas](https://nbnatlas.org/) | [✓](https://registry.nbnatlas.org/) | [✓](https://records.nbnatlas.org/) | [✓](https://records-ws.nbnatlas.org/) | [✓](https://species.nbnatlas.org/) | [✓](https://species.nbnatlas.org/) | [✓](https://lists.nbnatlas.org) | [✓](https://regions.nbnatlas.org/) | [✓](https://images.nbnatlas.org/) | [✓](https://spatial.nbnatlas.org/) | [✓](https://auth.nbnatlas.org/cas/) |  | [✓](https://alerts.nbnatlas.org/) |
 | *Add your node here* |                                                                       
 <!--tends-->
 
