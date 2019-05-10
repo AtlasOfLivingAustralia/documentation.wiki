@@ -220,9 +220,16 @@ grep -r "default(" ansible/roles/biocache-service
 ```
 
 With an example: imagine the `bie-hub` service have some wrong url in your generated `/data/ala-bie/config/ala-bie-config.properties` in your `bie-hub` machine. Image that is the `collectory` url that is pointing to .au url instead of using your collectory url. You can do something like:
-`grep -r url ansible/roles/bie-hub/templates | grep collectory`
+
+```
+grep -r url ansible/roles/bie-hub/templates | grep collectory
+```
+
 that returns:
-```ansible/roles/bie-hub/templates/bie-hub-config.properties:collectory.baseURL={{ collectory_url | default('https://collections.ala.org.au') }}```
+
+```
+ansible/roles/bie-hub/templates/bie-hub-config.properties:collectory.baseURL={{ collectory_url | default('https://collections.ala.org.au') }}
+```
 
 to know the name of the `ansible` variable. So you can add `collectory_url` var to your inventory with the correct url of your collectory.
 
