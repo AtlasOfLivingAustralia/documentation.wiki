@@ -40,7 +40,7 @@ Symbol **~** means "Work in progress".
 - Please *Preview* if this table renders correctly prior to save this page
 - Please try to maintain the same concise format so later an utility can generate a matrix of component versions
 
-## Use this urls & services
+## Use these urls & services
 
 You can get this table in raw format with:
 
