@@ -10,7 +10,7 @@ This can useful for:
 - collect data stats 
 - and finally, auto-generate an equivalent matrix with up-to-date running component versions (thanks to the [Grails Build Info plugin](https://grails.org/plugin/build-info)).
 
-Please, add your node components (try to use an alphabetical order):
+Please, add & update your node components (try to use an alphabetical order):
 
 ## Nodes and components
 
