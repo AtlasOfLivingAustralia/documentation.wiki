@@ -7,6 +7,7 @@ This page is a matrix of LA main components running in each LA node.
 This can useful for:
 - just informational purposes,
 - testing when trying to help other nodes
+- collect data stats 
 - and finally, auto-generate an equivalent matrix with up-to-date running component versions (thanks to the [Grails Build Info plugin](https://grails.org/plugin/build-info)).
 
 Please, add your node components (try to use an alphabetical order):
