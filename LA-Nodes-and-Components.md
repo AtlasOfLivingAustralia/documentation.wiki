@@ -39,3 +39,12 @@ Symbol **~** means "Work in progress".
 - Copy/paste again here
 - Please *Preview* if this table renders correctly prior to save this page
 - Please try to maintain the same concise format so later an utility can generate a matrix of component versions
+
+## Use this urls & services
+
+You can get this table in raw format with:
+
+```
+curl -s -o - https://raw.githubusercontent.com/wiki/AtlasOfLivingAustralia/documentation/LA-Nodes-and-Components.md | egrep -v "Add your node|Node Name|\| -|^$" | awk '/tstart/{flag=1;next}/tends/{flag=0}flag'
+```
+please link here your derivative works (stats, graphs, etc).
