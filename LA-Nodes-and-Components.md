@@ -1,0 +1,34 @@
+*Draft*
+
+## Intro
+
+This page is a matrix of LA main components running in each LA node.
+
+This can useful for:
+- just informational purposes,
+- testing when trying to help other nodes
+- and finally, auto-generate an equivalent matrix with up-to-date running component versions (thanks to the [Grails Build Info plugin](https://grails.org/plugin/build-info)).
+
+Please, add your node components (try to use an alphabetical order):
+
+## Nodes and components
+
+<!--tstart-->
+
+| Node Name                                       | Collectory                           | Biocache                              | Biocache Service                           | Species                       | Species Service                  | Species Lists                 | Regions                         | Images                          | Spatial                                    | CAS                           | Sightings                          | Alerts                         | Volunteer                         | Add components here |
+| -                                               | -                                    | -                                     | -                                          | -                             | -                                | -                             | -                               | -                               | -                                          | -                             | -                                  | -                              | -                                 | -                   |
+| [Atlas of Living Australia](https://ala.org.au) | [✓](https://collections.ala.org.au)  | [✓](https://biocache.ala.org.au)      | [✓](https://biocache.ala.org.au/ws)        | [✓](https://bie.ala.org.au)   | [✓](https://bie.ala.org.au/ws)   | [✓](https://lists.ala.org.au) | [✓](https://regions.ala.org.au) | [✓](https://images.ala.org.au)  | [✓](https://spatial.ala.org.au)            | [✓](https://auth.ala.org.au)  | [✓](https://sightings.ala.org.au/) | [✓](https://alerts.ala.org.au) | [✓](https://volunteer.ala.org.au) |                     |
+| [BioAtlas Sweden](https://bioatlas.se/)         | [✓](https://bioatlas.se/collectory/) | [✓](https://bioatlas.se/generic-hub/) | [✓](https://bioatlas.se/biocache-service/) |                               |                                  |                               |                                 | [✓](https://bioatlas.se/images) |                                            | [✓](https://auth.bioatlas.se) |                                    |                                |                                   |                     |
+| (...Add your node here)                         |                                      |                                       |                                            |                               |                                  |                               |                                 |                                 |                                            |                               |                                    |                                |                                   |                     |
+| [GBIF Spain](https://gbif.es)                   | [✓](https://colecciones.gbif.es)     | [✓](https://registros.gbif.es)        | [✓](https://registros-ws.gbif.es)          | [✓](https://especies.gbif.es) | [✓](https://especies-ws.gbif.es) | [✓](https://listas.gbif.es)   | [✓](https://regiones.gbif.es)   | [✓](https://imagenes.gbif.es)   | [~](https://geo-ws.gbif.es/layers-service) | [✓](https://auth.gbif.es)     | ✘                                  | ✘                              | ✘                                 |                     |
+<!--tends-->
+
+Symbol **~** means "Work in progress".
+
+## Suggestions to update this table
+
+- Copy the ALA row and paste in your preferred editor
+- Edit with your node components
+- Copy/paste again here
+- Please *Preview* if this table renders correctly prior to save this page
+- Please try to maintain the same concise format so later an utility can generate a matrix of component versions
