@@ -1,6 +1,6 @@
 *Last update 10-May-2019*
 
-*Do no edit this first table, is auto-generated using [this other page Node Components](https://github.com/AtlasOfLivingAustralia/documentation/wiki/LA-Nodes-and-Components).*
+*Do no edit this first table, is auto-generated using [this other page](https://github.com/AtlasOfLivingAustralia/documentation/wiki/LA-Nodes-and-Components).*
 
 <!--tstart-->
 | Node Name                                       | Collectory                           | Biocache                              | Biocache Service                           | Species                       | Species Service                  | Species Lists                 | Regions                         | Images                          | Spatial                                    | CAS                           | Sightings                          | Alerts                         | Volunteer                         | Add components here |
