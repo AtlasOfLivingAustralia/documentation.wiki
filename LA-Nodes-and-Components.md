@@ -8,7 +8,7 @@ This can useful for:
 - just informational purposes,
 - testing when trying to help other nodes
 - collect data stats 
-- and finally, auto-generate an equivalent matrix with up-to-date running [component versions](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Components-versioning) (thanks to the [Grails Build Info plugin](https://grails.org/plugin/build-info)).
+- and finally, auto-generate an equivalent matrix with up-to-date [LA nodes current component versions](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Components-versioning) (thanks to the [Grails Build Info plugin](https://grails.org/plugin/build-info)).
 
 Please, add & update your node components (try to use an alphabetical order):
 
