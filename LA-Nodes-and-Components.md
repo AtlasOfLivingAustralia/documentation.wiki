@@ -8,14 +8,13 @@ This can useful for:
 - just informational purposes,
 - testing when trying to help other nodes
 - collect data stats 
-- and finally, auto-generate an equivalent matrix with up-to-date running component versions (thanks to the [Grails Build Info plugin](https://grails.org/plugin/build-info)).
+- and finally, auto-generate an equivalent matrix with up-to-date running [component versions](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Components-versioning) (thanks to the [Grails Build Info plugin](https://grails.org/plugin/build-info)).
 
 Please, add & update your node components (try to use an alphabetical order):
 
 ## Nodes and components
 
 <!--tstart-->
-
 | Node Name                                       | Collectory                           | Biocache                              | Biocache Service                           | Species                       | Species Service                  | Species Lists                 | Regions                         | Images                          | Spatial                                    | CAS                           | Sightings                          | Alerts                         | Volunteer                         | *Add components here* |
 | -                                               | -                                    | -                                     | -                                          | -                             | -                                | -                             | -                               | -                               | -                                          | -                             | -                                  | -                              | -                                 | -                   |
 | [Atlas of Living Australia](https://ala.org.au) | [✓](https://collections.ala.org.au)  | [✓](https://biocache.ala.org.au)      | [✓](https://biocache.ala.org.au/ws)        | [✓](https://bie.ala.org.au)   | [✓](https://bie.ala.org.au/ws)   | [✓](https://lists.ala.org.au) | [✓](https://regions.ala.org.au) | [✓](https://images.ala.org.au)  | [✓](https://spatial.ala.org.au)            | [✓](https://auth.ala.org.au/cas/)  | [✓](https://sightings.ala.org.au/) | [✓](https://alerts.ala.org.au) | [✓](https://volunteer.ala.org.au) |                     |
