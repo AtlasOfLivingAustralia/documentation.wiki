@@ -40,7 +40,11 @@ Symbol **~** means "Work in progress".
 - Please *Preview* if this table renders correctly prior to save this page
 - Please try to maintain the same concise format so later an utility can generate a matrix of component versions
 
-## Use these urls & services
+## Related
+
+* [LA nodes current component versions](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Components-versioning)
+
+## Use these services urls
 
 You can get this table in raw format with:
 
