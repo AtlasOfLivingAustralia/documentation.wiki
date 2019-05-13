@@ -283,6 +283,12 @@ So there you can detect things like if some field like the `collectionUid_p` is 
 
 ### Solr
 
+#### Accessing solr from the outside
+
+For administration tasks of `solr`, tunnel through the firewall using SSH by running `ssh -Nf -L 8983:127.0.0.1:8983 solrnode.yourdomain.org` 
+
+and then visiting `http://localhost:8983/solr` in a browser
+
 #### Solr test queries
 
 The `solr` web interface allows to query via a form. This is a good way to test for some indexing of `biocache` or `bie` problem.
