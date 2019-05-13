@@ -4,15 +4,15 @@
 
 This page is a matrix of LA main components running in each LA node.
 
-This can useful for:
+This can be useful for:
 - just informational purposes,
-- testing when trying to help other nodes
-- collect data stats 
+- testing when trying to help other nodes,
+- collect data stats,
 - and finally, auto-generate an equivalent matrix with up-to-date [LA nodes current component versions](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Components-versioning) (thanks to the [Grails Build Info plugin](https://grails.org/plugin/build-info)).
 
 Please, add & update your node components (try to use an alphabetical order):
 
-## Nodes and components
+## Nodes and Components
 
 <!--tstart-->
 | Node Name                                       | Collectory                           | Biocache                              | Biocache Service                           | Species                       | Species Service                  | Species Lists                 | Regions                         | Images                          | Spatial                                    | CAS                           | Sightings                          | Alerts                         | Volunteer                         | *Add components here* |
