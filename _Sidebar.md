@@ -6,6 +6,8 @@
     * [[Workshop exercises|Workshop-exercises]]  
 * [[Infrastructure Requirements]]
 * Portals in production
+
+    * [[LA Nodes and Components|LA-Nodes-and-Components]]
     * [[Atlas of Living Australia|ALA-production-environment]]  
     * [[BioAtlas Sweden|BioAtlas-Sweden-production-environment]]
     * [[Canadensys|Canadensys-production-environment]]
