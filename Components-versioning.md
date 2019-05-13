@@ -22,7 +22,7 @@
 
 ## Local Customisations
 
-Local customisations to take into account in upgrades etc that can affect you:
+Local customisations to take into account in upgrades that can affect you:
 
 - GBIF.ES uses a patched version of `biocache-service` `v2.1.16` because of [this bug](https://github.com/AtlasOfLivingAustralia/biocache-service/issues/368) just reverting the referenced commit.
 
