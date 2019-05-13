@@ -25,6 +25,7 @@
     * [Cassandra does not start?](#cassandra-does-not-start)
     * [Cassandra test queries](#cassandra-test-queries)
   * [Solr](#solr)
+    * [Accessing solr from the outside](#accessing-solr-from-the-outside)
     * [Solr test queries](#solr-test-queries)
   * [APIs](#apis)
 * [Other resources:](#other-resources)
