@@ -8,7 +8,7 @@ This can be useful for:
 - just informational purposes,
 - testing when trying to help other nodes,
 - collect data stats,
-- and finally, auto-generate an equivalent matrix with up-to-date [LA nodes current component versions](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Components-versioning) (thanks to the [Grails Build Info plugin](https://grails.org/plugin/build-info)).
+- and finally, auto-generate an equivalent matrix with up-to-date [LA nodes current component versions](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Components-versioning) (thanks to the [Grails Build Info plugin](https://grails.org/plugin/build-info) and meta tags).
 
 Please, add & update your node components (try to use an alphabetical order):
 
@@ -21,7 +21,7 @@ Please, add & update your node components (try to use an alphabetical order):
 | [Atlas of Living Costa Rica](http://www.crbio.cr/) | [✓](http://datos.crbio.cr/collectory/) | [✓](http://datos.crbio.cr/generic-hub/) | [✓](http://datos.crbio.cr/biocache-service) |
 | [BioAtlas Sweden](https://bioatlas.se/)         | [✓](https://bioatlas.se/collectory/) | [✓](https://bioatlas.se/generic-hub/) | [✓](https://bioatlas.se/biocache-service/) |                               |                                  |                               |                                 | [✓](https://bioatlas.se/images) |                                            | [✓](https://auth.bioatlas.se/cas/) |                                    |                                |                                   |                     |
 | [Canadensys](http://canadensys.net) | [✓](http://collections.canadensys.net) | [✓](http://explorer.canadensys.net) | [✓](http://explorer-ws.canadensys.net) |  |  |  |  | [✓](http://images.canadensys.net) |
-| [Elurikkus - Estonia](https://elurikkus.ee/en) | [✓](https://elurikkus.ee/en/collections/) | [✓](https://elurikkus.ee/generic-hub/) | [✓](https://elurikkus.ee/biocache-service/) | [✓](https://elurikkus.ee/bie-hub/) | [✓](https://elurikkus.ee/bie-index/) | [✓](https://elurikkus.ee/lists/) | [✓](https://elurikkus.ee/regions/) |
+| [Elurikkus - Estonia](https://elurikkus.ee/en) | [✓](https://elurikkus.ee/collectory/) | [✓](https://elurikkus.ee/generic-hub/) | [✓](https://elurikkus.ee/biocache-service/) | [✓](https://elurikkus.ee/bie-hub/) | [✓](https://elurikkus.ee/bie-index/) | [✓](https://elurikkus.ee/lists/) | [✓](https://elurikkus.ee/regions/) |
 | [GBIF Argentina](http://datos.sndb.mincyt.gob.ar/) | [✓](http://datos.sndb.mincyt.gob.ar/collectory/) | [✓](http://datos.sndb.mincyt.gob.ar/ala-hub/) | [✓](http://datos.sndb.mincyt.gob.ar/biocache-service) |  |  |  |  | [✓](http://datos.sndb.mincyt.gob.ar/ala-images) |
 | [GBIF France](http://portail.gbif.fr/) | [✓](http://metadonnees.gbif.fr/) | [✓](http://recherche.gbif.fr/) | [✓](http://recherche-ws.gbif.fr) |  |  |  |  |  | [✓](http://spatial.gbif.fr/) |
 | [GBIF Portugal](http://dados.gbif.pt/) | [✓](http://metadados.gbif.pt/collectory/) | [✓](http://dados.gbif.pt/generic-hub) |
