@@ -39,6 +39,7 @@ Symbol **~** means "Work in progress".
 - Copy/paste again here
 - Please *Preview* if this table renders correctly prior to save this page
 - Please try to maintain the same concise format so later an utility can generate a matrix of component versions
+- you can use [this script](https://gist.github.com/vjrj/772c5149d1e07d91041b260851401ef3) to generate a row just typing your node urls in order (First your node name + main url)
 
 ## Related
 
