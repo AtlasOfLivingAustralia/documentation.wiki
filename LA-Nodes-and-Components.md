@@ -27,7 +27,8 @@ Please, add & update your node components (try to use an alphabetical order):
 | [GBIF Portugal](http://dados.gbif.pt/) | [✓](http://metadados.gbif.pt/collectory/) | [✓](http://dados.gbif.pt/generic-hub) |
 | [GBIF Spain](https://gbif.es)                   | [✓](https://colecciones.gbif.es)     | [✓](https://registros.gbif.es)        | [✓](https://registros-ws.gbif.es)          | [✓](https://especies.gbif.es) | [✓](https://especies-ws.gbif.es) | [✓](https://listas.gbif.es)   | [✓](https://regiones.gbif.es)   | [✓](https://imagenes.gbif.es)   | [~](https://geo-ws.gbif.es/layers-service) | [✓](https://auth.gbif.es/cas/)     | | | | [✓](https://logger.gbif.es) | | |  [✓](https://auth.gbif.es/userdetails/) | 
 | [NBN Atlas](https://nbnatlas.org/) | [✓](https://registry.nbnatlas.org/) | [✓](https://records.nbnatlas.org/) | [✓](https://records-ws.nbnatlas.org/) | [✓](https://species.nbnatlas.org/) | [✓](https://species.nbnatlas.org/) | [✓](https://lists.nbnatlas.org) | [✓](https://regions.nbnatlas.org/) | [✓](https://images.nbnatlas.org/) | [✓](https://spatial.nbnatlas.org/) | [✓](https://auth.nbnatlas.org/cas/) |  | [✓](https://alerts.nbnatlas.org/) | | [✓](https://logger.nbnatlas.org/)| | | [✓](https://auth.nbnatlas.org/userdetails/) |
-| *Add your node here* |                                                                       
+| [Atlas of Living CONAP/Guatemala](http://snidbgtbio.conap.gob.gt/) | [✓](http://snidbgtbio.conap.gob.gt/collectory/) | [✓](http://snidbgtbio.conap.gob.gt/ala-hub/#tab_simpleSearch) | [✓](http://snidbgtbio.conap.gob.gt/biocache-service/) |  |  | [✓](http://snidbgtbio.conap.gob.gt/specieslists/public/speciesLists) |
+| *Add your node here* |                                                                                       
 <!--tends-->
 
 Symbol **~** means "Work in progress".
