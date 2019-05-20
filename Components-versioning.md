@@ -1,5 +1,3 @@
-*Last update 20-May-2019*
-
 *Do no edit this first table, is auto-generated using [this other page](https://github.com/AtlasOfLivingAustralia/documentation/wiki/LA-Nodes-and-Components) and [this script](https://gist.github.com/vjrj/f366238d9262acd9d49233fab9913c12).*
 
 <!--tstart-->
