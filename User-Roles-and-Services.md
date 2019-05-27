@@ -13,14 +13,14 @@ Feel free to edit this table.
 | ROLE_APPD_USER         | APPD user. *It's seems that [this role is not used](https://github.com/search?q=org%3AAtlasOfLivingAustralia+ROLE_APPD_USER&type=Code) on public code* |
 | ROLE_AVH_ADMIN         | *It's seems that [this role is not used](https://github.com/search?q=org%3AAtlasOfLivingAustralia+ROLE_AVH_ADMIN&type=Code) on public code*            |
 | ROLE_AVH_CLUB          | *It's seems that [this role is not used](https://github.com/search?q=org%3AAtlasOfLivingAustralia+ROLE_AVH_CLUB&type=Code) on public code*             |
-| ROLE_COLLECTION_ADMIN  | Admin role for the Collectory service                                                                                                                 |
-| ROLE_COLLECTION_EDITOR | Editor role for the Collectory service                                                                                                                |
+| ROLE_COLLECTION_ADMIN  | Admin role for the Collectory service¹                                                                                                                 |
+| ROLE_COLLECTION_EDITOR | Editor role for the Collectory service¹                                                                                                                |
 | ROLE_COLLECTORS_ADMIN  | *It's seems that [this role is not used](https://github.com/search?q=org%3AAtlasOfLivingAustralia+ROLE_COLLECTORS_ADMIN&type=Code) on public code*      |
 | ROLE_FC_ADMIN          | Admin role for the Field Capture webapp                                                                                                               |
 | ROLE_FC_OFFICER        | Field Capture officer role                                                                                                                            |
 | ROLE_FC_READ_ONLY      | Provides read only access to all projects in the field capture system.                                                                                |
 | ROLE_IMAGE_ADMIN       | *It's seems that [this role is not used](https://github.com/search?q=org%3AAtlasOfLivingAustralia+ROLE_IMAGE_ADMIN&type=Code) on public code*           |
-| ROLE_SPATIAL_ADMIN     | Admin role for the Spatial service                                                                                                                    |
+| ROLE_SPATIAL_ADMIN     | *It's seems that [this role is only used](https://github.com/search?q=org%3AAtlasOfLivingAustralia+ROLE_SPATIAL_ADMIN&type=Code) on spatial-logger*                                                                                                                    |
 | ROLE_SYSTEM_ADMIN      | System admin role (used nowadays in BIE service)                                                                                                      |
 | ROLE_USER              | Basic role of an authenticated user                                                                                                                   |
 | ROLE_VP_ADMIN          | Admin role for the Volunteer Portal (VP)                                                                                                              |
@@ -28,3 +28,5 @@ Feel free to edit this table.
 | ROLE_VP_VALIDATOR      | Validator role for the Volunteer Portal                                                                                                               |
 
 Note: When this wiki table is completed, would be great to update the table `user_role` with this info so our auth system is better documented without necessity of this page.
+
+¹ It seems it's in [desuse](https://github.com/AtlasOfLivingAustralia/collectory-plugin/blob/d8177b1a85833e60f2f9141dcf945be319be113e/src/groovy/au/org/ala/collectory/ProviderGroup.groovy#L42), removed [here](https://github.com/AtlasOfLivingAustralia/collectory-plugin/commit/997df0029653d2e65161418ec4e9021c4626c975#diff-dd6af270432dcda66117f4a6ed0fb63b), although still present in the [code](https://github.com/AtlasOfLivingAustralia/collectory-plugin/search?q=ROLE_COLLECTION_ADMIN&unscoped_q=ROLE_COLLECTION_ADMIN). In collectory `ADMIN_ROLE` and `EDITOR_ROLE` is now used (although `EDITOR_ROLE` is not created in CAS by default)
