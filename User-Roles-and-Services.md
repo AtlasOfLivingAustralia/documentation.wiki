@@ -10,9 +10,9 @@ Feel free to edit this table.
 | ROLE_ABRS_INSTITUTION  | Institution Role of ABRS                                                                                                                              |
 | ROLE_ADMIN             | Admin role for ALA staff                                                                                                                              |
 | ROLE_API_EDITOR        | Enables a user to update the online web service API                                                                                                   |
-| ROLE_APPD_USER         | APPD user. *It's seems that [this role is not used](https://github.com/search?q=org%3AAtlasOfLivingAustralia+ROLE_APPD_USER &type=Code) on public code* |
-| ROLE_AVH_ADMIN         | *It's seems that [this role is not used](https://github.com/search?q=org%3AAtlasOfLivingAustralia+ROLE_AVH_ADMIN &type=Code) on public code*            |
-| ROLE_AVH_CLUB          | *It's seems that [this role is not used](https://github.com/search?q=org%3AAtlasOfLivingAustralia+ROLE_AVH_CLUB &type=Code) on public code*             |
+| ROLE_APPD_USER         | APPD user. *It's seems that [this role is not used](https://github.com/search?q=org%3AAtlasOfLivingAustralia+ROLE_APPD_USER&type=Code) on public code* |
+| ROLE_AVH_ADMIN         | *It's seems that [this role is not used](https://github.com/search?q=org%3AAtlasOfLivingAustralia+ROLE_AVH_ADMIN&type=Code) on public code*            |
+| ROLE_AVH_CLUB          | *It's seems that [this role is not used](https://github.com/search?q=org%3AAtlasOfLivingAustralia+ROLE_AVH_CLUB&type=Code) on public code*             |
 | ROLE_COLLECTION_ADMIN  | Admin role for the Collectory service                                                                                                                 |
 | ROLE_COLLECTION_EDITOR | Editor role for the Collectory service                                                                                                                |
 | ROLE_COLLECTORS_ADMIN  | *It's seems that [this role is not used](https://github.com/search?q=org%3AAtlasOfLivingAustralia+ROLE_COLLECTORS_ADMIN&type=Code) on public code*      |
