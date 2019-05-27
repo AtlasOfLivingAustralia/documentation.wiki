@@ -4,27 +4,27 @@ The list of user roles are in https://yourauth.example.com/userdetails/admin/rol
 
 Feel free to edit this table.
 
-| Role name              | Description                                                            |
-|------------------------|------------------------------------------------------------------------|
-| ROLE_ABRS_ADMIN        |                                                                        |
-| ROLE_ABRS_INSTITUTION  |                                                                        |
-| ROLE_ADMIN             | Admin role for ALA staff                                               |
-| ROLE_API_EDITOR        | Enables a user to update the online web service API                    |
-| ROLE_APPD_USER         | APPD user                                                              |
-| ROLE_AVH_ADMIN         |                                                                        |
-| ROLE_AVH_CLUB          |                                                                        |
-| ROLE_COLLECTION_ADMIN  |                                                                        |
-| ROLE_COLLECTION_EDITOR |                                                                        |
-| ROLE_COLLECTORS_ADMIN  | To-confirm: It's seems that [this role is not used](https://github.com/search?q=org%3AAtlasOfLivingAustralia+ROLE_COLLECTORS_ADMIN&type=Code). Can be deleted?                                                                       |
-| ROLE_FC_ADMIN          | Admin role for the Field Capture webapp                                |
-| ROLE_FC_OFFICER        | Field Capture officer role                                             |
-| ROLE_FC_READ_ONLY      | Provides read only access to all projects in the field capture system. |
-| ROLE_IMAGE_ADMIN       |                                                                        |
-| ROLE_SPATIAL_ADMIN     |                                                                        |
-| ROLE_SYSTEM_ADMIN      |                                                                        |
-| ROLE_USER              |                                                                        |
-| ROLE_VP_ADMIN          |                                                                        |
-| ROLE_VP_TEST_ADMIN     | The admin role for BVP Test server                                     |
-| ROLE_VP_VALIDATOR      |                                                                        |
+| Role name              | Description                                                                                                                                           |
+|------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------|
+| ROLE_ABRS_ADMIN        | Admin role of Australian Biological Resources Study (ABRS) Survey of Australian Taxonomic Workforce                                                   |
+| ROLE_ABRS_INSTITUTION  | Institution Role of ABRS                                                                                                                              |
+| ROLE_ADMIN             | Admin role for ALA staff                                                                                                                              |
+| ROLE_API_EDITOR        | Enables a user to update the online web service API                                                                                                   |
+| ROLE_APPD_USER         | APPD user. *It's seems that [this role is not used](https://github.com/search?q=org%3AAtlasOfLivingAustralia+ROLE_APPD_USER &type=Code) on public code* |
+| ROLE_AVH_ADMIN         | *It's seems that [this role is not used](https://github.com/search?q=org%3AAtlasOfLivingAustralia+ROLE_AVH_ADMIN &type=Code) on public code*            |
+| ROLE_AVH_CLUB          | *It's seems that [this role is not used](https://github.com/search?q=org%3AAtlasOfLivingAustralia+ROLE_AVH_CLUB &type=Code) on public code*             |
+| ROLE_COLLECTION_ADMIN  | Admin role for the Collectory service                                                                                                                 |
+| ROLE_COLLECTION_EDITOR | Editor role for the Collectory service                                                                                                                |
+| ROLE_COLLECTORS_ADMIN  | *It's seems that [this role is not used](https://github.com/search?q=org%3AAtlasOfLivingAustralia+ROLE_COLLECTORS_ADMIN&type=Code) on public code*      |
+| ROLE_FC_ADMIN          | Admin role for the Field Capture webapp                                                                                                               |
+| ROLE_FC_OFFICER        | Field Capture officer role                                                                                                                            |
+| ROLE_FC_READ_ONLY      | Provides read only access to all projects in the field capture system.                                                                                |
+| ROLE_IMAGE_ADMIN       | *It's seems that [this role is not used](https://github.com/search?q=org%3AAtlasOfLivingAustralia+ROLE_IMAGE_ADMIN&type=Code) on public code*           |
+| ROLE_SPATIAL_ADMIN     | Admin role for the Spatial service                                                                                                                    |
+| ROLE_SYSTEM_ADMIN      | System admin role (used nowadays in BIE service)                                                                                                      |
+| ROLE_USER              | Basic role of an authenticated user                                                                                                                   |
+| ROLE_VP_ADMIN          | Admin role for the Volunteer Portal (VP)                                                                                                              |
+| ROLE_VP_TEST_ADMIN     | The admin role for BVP Test server                                                                                                                    |
+| ROLE_VP_VALIDATOR      | Validator role for the Volunteer Portal                                                                                                               |
 
 Note: When this wiki table is completed, would be great to update the table `user_role` with this info so our auth system is better documented without necessity of this page.
