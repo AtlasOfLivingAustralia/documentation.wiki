@@ -15,7 +15,7 @@ Feel free to edit this table.
 | ROLE_AVH_CLUB          |                                                                        |
 | ROLE_COLLECTION_ADMIN  |                                                                        |
 | ROLE_COLLECTION_EDITOR |                                                                        |
-| ROLE_COLLECTORS_ADMIN  |                                                                        |
+| ROLE_COLLECTORS_ADMIN  | To-confirm: It's seems that [this role is not used](https://github.com/search?q=org%3AAtlasOfLivingAustralia+ROLE_COLLECTORS_ADMIN&type=Code). Can be deleted?                                                                       |
 | ROLE_FC_ADMIN          | Admin role for the Field Capture webapp                                |
 | ROLE_FC_OFFICER        | Field Capture officer role                                             |
 | ROLE_FC_READ_ONLY      | Provides read only access to all projects in the field capture system. |
