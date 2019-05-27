@@ -1,0 +1,32 @@
+Some info about deleting data
+
+## Removing records of some resource from cassandra & solr
+
+Imagine that you want to remove the occurrences of some new `dr0` you have created for later ingestion. Easy:
+
+```
+biocache delete-records -dr dr0
+```
+
+## Images bulk deletion
+
+`biocache-store` `delete-records` task doesn't delete media in the image service. Furthermore `ingest` task, only re-process images that don't exist in the image service. So, sometimes you need to delete images of some resource.
+
+For this, authenticated via `CAS` and with Admin role you can do advanced searches (for instance images with height == 0 of some data resource) and select all of them and later delete it.
+
+![Advanced search of images](/AtlasOfLivingAustralia/documentation/wiki/img/images-advanced-search.png)
+
+So, the general procedure is, first select images, then go on `selected images` near the trolley (top right).
+On this new page you have a button "Admin Functions", then use "Deleted images".
+
+![Removing selected images](/AtlasOfLivingAustralia/documentation/wiki/img/removing-images.png)
+
+## How can delete all data from a demo site?
+
+Depending on the use of your demo you'll need to at least:
+
+1) For your `collectory` service, stop `tomcat` and `mysql`, and clear `mysql` database `collectory`
+2) Stop `solr` & clear `solr` index under `/data`
+3) Stop `cassandra` and clear `cassandra` database (see [this task](https://github.com/AtlasOfLivingAustralia/ala-install/blob/d610dceee1b85ea494fa66c83af63d0025fdc23a/ansible/roles/cassandra3/tasks/main.yml#L103) in cassandra ansible role)
+
+Other databases and services to check (image service, species list service, spatial, ...).
