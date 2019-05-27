@@ -12,7 +12,7 @@ biocache delete-records -dr dr0
 
 `biocache-store` `delete-records` task doesn't delete media in the image service. Furthermore `ingest` task, only re-process images that don't exist in the image service. So, sometimes you need to delete images of some resource.
 
-For this, authenticated via `CAS` and with Admin role you can do advanced searches (for instance images with height == 0 of some data resource) and select all of them and later delete it.
+For this, authenticated via `CAS` and with Admin role you can do advanced searches (for instance images with zero height of some data resource) and select all of them and later delete it.
 
 ![Advanced search of images](/AtlasOfLivingAustralia/documentation/wiki/img/images-advanced-search.png)
 
@@ -23,7 +23,7 @@ On this new page you have a button "Admin Functions", then use "Deleted images".
 
 ## How can delete all data from a demo site?
 
-Depending on the use of your demo you'll need to at least:
+Depending on the use you did of your demo you'll need to at least:
 
 1) For your `collectory` service, stop `tomcat` and `mysql`, and clear `mysql` database `collectory`
 2) Stop `solr` & clear `solr` index under `/data`
