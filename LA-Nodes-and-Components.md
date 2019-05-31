@@ -15,8 +15,24 @@ Please, add & update your node components (try to use an alphabetical order):
 ## Nodes and Components
 
 <!--tstart-->
-| Node Name                                       | Collectory                           | Biocache                              | Biocache Service                           | Species                       | Species Service                  | Species Lists                 | Regions                         | Images                          | Spatial                                    | CAS                           | Sightings                          | Alerts                         | Volunteer                         | Logger | Sandbox | Dashboard | UserDetails | Biocollect | *Add components here* |
-| -                                               | -                                    | -                                     | -                                          | -                             | -                                | -                             | -                               | -                               | -                                          | -                             | -                                  | -                              | -                                 | -      | -       | -         | -           | -          | -                   |
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
+|:-:| - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+|   |   |   | B |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
+|   |   |   | I |   | S |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
+|   |   |   | O |   | P |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
+|   |   |   | C |   | E |   |   |   |   |   |   |   |   |   |   |   |   |   | A |
+|   |   |   | A |   | C | S |   |   |   |   |   |   |   |   |   |   |   |   | D |
+|   |   |   | C |   | I | P |   |   |   |   |   |   |   |   |   |   | U |   | D |
+|   | C |   | H |   | E | E |   |   |   |   |   |   |   |   |   |   | S |   |   |
+|   | O |   | E |   | S | C |   |   |   |   | S |   | V |   |   | D | E | B | M |
+|   | L | B |   |   |   | I |   |   |   |   | I |   | O |   |   | A | R | I | O |
+|   | L | I | S | S | S | E | R |   | S |   | G |   | L |   | S | S | D | C | R |
+|   | E | O | E | P | E | S | E | I | P |   | H | A | U | L | A | H | E | O | E |
+|   | C | C | R | E | R |   | G | M | A |   | T | L | N | O | N | B | T | L |   |
+| N | T | A | V | C | V | L | I | A | T |   | I | E | T | G | D | O | A | L | H |
+| O | O | C | I | I | I | I | O | G | I | C | N | R | E | G | B | A | I | E | E |
+| D | R | H | C | E | C | S | N | E | A | A | G | T | E | E | O | R | L | C | R |
+| E | Y | E | E | S | E | T | S | S | L | S | S | S | R | R | X | D | S | T | E |
 | [Atlas of Living Australia](https://ala.org.au) | [✓](https://collections.ala.org.au)  | [✓](https://biocache.ala.org.au)      | [✓](https://biocache.ala.org.au/ws)        | [✓](https://bie.ala.org.au)   | [✓](https://bie.ala.org.au/ws)   | [✓](https://lists.ala.org.au) | [✓](https://regions.ala.org.au) | [✓](https://images.ala.org.au)  | [✓](https://spatial.ala.org.au)            | [✓](https://auth.ala.org.au/cas/)  | [✓](https://sightings.ala.org.au/) | [✓](https://alerts.ala.org.au) | [✓](https://volunteer.ala.org.au)| [✓](https://logger.ala.org.au) | [✓](https://sandbox.ala.org.au) | [✓](https://dashboard.ala.org.au)  | [✓](https://auth.ala.org.au/userdetails) | [✓](https://www.ala.org.au/biocollect/) |        |
 | [Atlas of Living Costa Rica](http://www.crbio.cr/) | [✓](http://datos.crbio.cr/collectory/) | [✓](http://datos.crbio.cr/generic-hub/) | [✓](http://datos.crbio.cr/biocache-service) |
 | [BioAtlas Sweden](https://bioatlas.se/)         | [✓](https://bioatlas.se/collectory/) | [✓](https://bioatlas.se/generic-hub/) | [✓](https://bioatlas.se/biocache-service/) |                               |                                  |                               |                                 | [✓](https://bioatlas.se/images) |                                            | [✓](https://auth.bioatlas.se/cas/) |                                    |                                |                                   |                     |
@@ -27,8 +43,23 @@ Please, add & update your node components (try to use an alphabetical order):
 | [GBIF Portugal](http://dados.gbif.pt/) | [✓](http://metadados.gbif.pt/collectory/) | [✓](http://dados.gbif.pt/generic-hub) |
 | [GBIF Spain](https://gbif.es)                   | [✓](https://colecciones.gbif.es)     | [✓](https://registros.gbif.es)        | [✓](https://registros-ws.gbif.es)          | [✓](https://especies.gbif.es) | [✓](https://especies-ws.gbif.es) | [✓](https://listas.gbif.es)   | [✓](https://regiones.gbif.es)   | [✓](https://imagenes.gbif.es)   | [~](https://geo-ws.gbif.es/layers-service) | [✓](https://auth.gbif.es/cas/)     | | | | [✓](https://logger.gbif.es) | | |  [✓](https://auth.gbif.es/userdetails/) | 
 | [NBN Atlas](https://nbnatlas.org/) | [✓](https://registry.nbnatlas.org/) | [✓](https://records.nbnatlas.org/) | [✓](https://records-ws.nbnatlas.org/) | [✓](https://species.nbnatlas.org/) | [✓](https://species-ws.nbnatlas.org/) | [✓](https://lists.nbnatlas.org) | [✓](https://regions.nbnatlas.org/) | [✓](https://images.nbnatlas.org/) | [✓](https://spatial.nbnatlas.org/) | [✓](https://auth.nbnatlas.org/cas/) |  | [✓](https://alerts.nbnatlas.org/) | | [✓](https://logger.nbnatlas.org/)| | | [✓](https://auth.nbnatlas.org/userdetails/) |
-| [SNIBgt - Sistema Nacional de Información sobre Diversidad Biológica de Guatemala](http://snidbgtbio.conap.gob.gt/) | [✓](http://snidbgtbio.conap.gob.gt/collectory/) | [✓](http://snidbgtbio.conap.gob.gt/ala-hub/) | [✓](http://snidbgtbio.conap.gob.gt/biocache-service/) |  |  | [✓](http://snidbgtbio.conap.gob.gt/specieslists/) | | [✓](http://snidbgtbio.conap.gob.gt/images/) |
-| *Add your node here* |                                                                                        
+| [SNIBgt - Sistema Nacional de Información sobre Diversidad Biológica de Guatemala](http://snidbgtbio.conap.gob.gt/) | [✓](http://snidbgtbio.conap.gob.gt/collectory/) | [✓](http://snidbgtbio.conap.gob.gt/ala-hub/) | [✓](http://snidbgtbio.conap.gob.gt/biocache-service/) |  |  | [✓](http://snidbgtbio.conap.gob.gt/specieslists/) | | [✓](http://snidbgtbio.conap.gob.gt/images/) |                                                                                       
+| N | C | B | B | S | S | S | R | I | S | C | S | A | V | L | S | D | U | B | A |
+| O | O | I | I | P | P | P | E | M | P | A | I | L | O | O | A | A | S | I | D |
+| D | L | O | O | E | E | E | G | A | A | S | G | E | L | G | N | S | E | O | D |
+| E | L | C | C | C | C | C | I | G | T |   | H | R | U | G | D | H | R | C |   |
+|   | E | A | A | I | I | I | O | E | I |   | T | T | N | E | B | B | D | O | M |
+|   | C | C | C | E | E | E | N | S | A |   | I | S | T | R | O | O | E | L | O |
+|   | T | H | H | S | S | S | S |   | L |   | N |   | E |   | X | A | T | L | R |
+|   | O | E | E |   |   |   |   |   |   |   | G |   | E |   |   | R | A | E | E |
+|   | R |   |   |   | S | L |   |   |   |   | S |   | R |   |   | D | I | C |   |
+|   | Y |   | S |   | E | I |   |   |   |   |   |   |   |   |   |   | L | T | H |
+|   |   |   | E |   | R | S |   |   |   |   |   |   |   |   |   |   | S |   | E |
+|   |   |   | R |   | V | T |   |   |   |   |   |   |   |   |   |   |   |   | R |
+|   |   |   | V |   | I |   |   |   |   |   |   |   |   |   |   |   |   |   | E |
+|   |   |   | I |   | C |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
+|   |   |   | C |   | E |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
+|   |   |   | E |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
 <!--tends-->
 
 Symbol **~** means "Work in progress".
