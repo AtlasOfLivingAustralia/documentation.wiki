@@ -82,6 +82,6 @@ Symbol **~** means "Work in progress".
 You can get this table in raw format with:
 
 ```
-curl -s -o - https://raw.githubusercontent.com/wiki/AtlasOfLivingAustralia/documentation/LA-Nodes-and-Components.md | egrep -v "Add your node|Node Name|\| -|^$" | awk '/tstart/{flag=1;next}/tends/{flag=0}flag'
+curl -s -o - https://raw.githubusercontent.com/wiki/AtlasOfLivingAustralia/documentation/LA-Nodes-and-Components.md | egrep -v "Add your node|Node Name|\| -|^$" | awk '/tstart/{flag=1;next}/tends/{flag=0}flag' | grep "\["
 ```
 please link here your derivative works (stats, graphs, etc).
