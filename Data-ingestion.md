@@ -1,3 +1,17 @@
+##  Table of Contents
+
+<!--ts-->
+* [Ingest of resources](#ingest-of-resources)
+  * [Dataset](#dataset)
+    * [In case of a small dataresource ( &lt; 50 000 records)](#in-case-of-a-small-dataresource---50-000-records)
+    * [In case of a big dataresource ( &gt; 50 000 records and &lt; 8 millions)](#in-case-of-a-big-dataresource---50-000-records-and--8-millions)
+    * [In case of a really big dataresource ( DwC-A size &gt; 1 Go)](#in-case-of-a-really-big-dataresource--dwc-a-size--1-go)
+  * [All of your resources](#all-of-your-resources)
+* [Use &amp; good pratices of Biocache](#use--good-pratices-of-biocache)
+* [Command for spatial module](#command-for-spatial-module)
+* [Checks after ingestions](#checks-after-ingestions)
+<!--te-->
+
 @Todo : to be completed ?
 
 ## Ingest of resources
@@ -6,22 +20,22 @@
 
 ***
 
-#### In case of a small dataresource ( < 50 000 records) 
+#### In case of a small dataresource ( < 50 000 records)
 
 1 Connect to the server where your biocache tool is hosted
 
-2 Connect to biocache 
+2 Connect to biocache
 
 	$ sudo biocache
 
-3 Run the following command line: 
+3 Run the following command line:
 
 	$ ingest –dr <dataresource_id>
 
 You can also run directly on the terminal
 
 	$ sudo biocache ingest -dr <dataresource_id>
-	
+
 __Important :__ you will not have logs if you don’t specify the out file.
 
 ***
@@ -30,20 +44,20 @@ __Important :__ you will not have logs if you don’t specify the out file.
 
 1 Connect to the server where your biocache tool is hosted
 
-2 Connect to biocache : 
+2 Connect to biocache :
 
 	$ sudo biocache
 
-3 Run the following command lines: 
+3 Run the following command lines:
 
 	$ load <dataResource_id>
 	$ process -dr <dataResource_id>
-	$ sample -dr <dataResource_id> 
+	$ sample -dr <dataResource_id>
 	$ index -dr <dataResource_id>
 
-You can also run directly on the terminal, the command lines above with 
+You can also run directly on the terminal, the command lines above with
 
-	$ sudo biocache 
+	$ sudo biocache
 
 ***
 
@@ -53,16 +67,16 @@ You can also run directly on the terminal, the command lines above with
 
  2 Copy the real DwC-Archive instead of the modified one on the `/collectory/upload/` folder
 
- 3 Then run the load, process and index commands : 
+ 3 Then run the load, process and index commands :
 
 	$ load <dataResource_id>
 	$ process -dr <dataResource_id>
-	$ sample -dr <dataResource_id> 
+	$ sample -dr <dataResource_id>
 	$ index -dr <dataResource_id>
- 
+
  We need to do step 1 because the ZipFile library used by the biocache-store can’t open a file bigger than 1 GO
 
- You need to have a server with at least the size of your DwC-Archive in RAM. 
+ You need to have a server with at least the size of your DwC-Archive in RAM.
 
 
 ### All of your resources
@@ -79,14 +93,28 @@ You can run three different command lines directly on the terminal (as sudo user
 
 With the `-t` option, you will give the number of CPU you want to use for the processus.
 
-With the `-ps` option, you will give the number of occurrences per pages on SOLR. 
+With the `-ps` option, you will give the number of occurrences per pages on SOLR.
 
 ## Use & good pratices of Biocache
-		
+
 @Todo : Tips and good pratices to add
 
 @Todo : Tips : You don't need to enter on biocache environnment to execute biocache command line (flag by institution/ALA production)
-	
+
 ## Command for spatial module
 
 @Todo : Instruction to add
+
+## Checks after ingestions
+
+Some manual checks you can be performed after an occurrences data resource ingestion to check if the data was ingested correctly:
+- Check that the dr collections shows a similar number or occurrences in the collectory and in your source (IPT, DwCA). To check this you can do it:
+  - Via your biocache-hub interface via web search
+  - Via your biocache-ws API with calls like: https://biocache-ws.ala.org.au/ws/occurrences/search?q=data_resource_uid:drNUMBER
+  - Via a direct Solr search doing a similar query.
+If your collection it's empty probably your data resource is not [correctly mapped](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Data-mappings) to a institution and/or collection
+
+Other checks:
+- If you data resource has multimedia, you can search your image service using `dataResourceUid` criteria. Sample:
+![](img/images-of-some-resource.png)
+- Search in your spatial services if your occurrences where processed also correctly in the spatial service
