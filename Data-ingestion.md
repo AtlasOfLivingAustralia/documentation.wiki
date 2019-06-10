@@ -109,9 +109,10 @@ With the `-ps` option, you will give the number of occurrences per pages on SOLR
 
 Some manual checks you can be performed after an occurrences data resource ingestion to check if the data was ingested correctly:
 - Check that the dr collections shows a similar number or occurrences in the collectory and in your source (IPT, DwCA). To check this you can do it:
-  - Via your biocache-hub interface via web search
+  - Via your biocache-hub web search
   - Via your biocache-ws API with calls like: https://biocache-ws.ala.org.au/ws/occurrences/search?q=data_resource_uid:drNUMBER
-  - Via a direct Solr search doing a similar query.
+  - Via a direct Solr index search with a similar query.
+
 If your collection it's empty probably your data resource is not [correctly mapped](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Data-mappings) to a institution and/or collection
 
 Other checks:
