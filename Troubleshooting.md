@@ -321,7 +321,7 @@ See [the API wiki page](https://github.com/AtlasOfLivingAustralia/documentation/
 
 ### Ingestion
 
-#### You get a `error in Key 1` or similar
+#### You get a `Exception in thread "main" java.lang.Exception: Unable to load resourceUid, a primary key value was missing on record 1` or similar
 
 Your resource connection parameters are not configured correctly, check if the `DwCtermsthatuniquely
 identifyarecord` is configured correctly:
