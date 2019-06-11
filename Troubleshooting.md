@@ -28,6 +28,7 @@
     * [Accessing solr from the outside](#accessing-solr-from-the-outside)
     * [Solr test queries](#solr-test-queries)
   * [APIs](#apis)
+  * [Ingestion](#ingestion)
 * [Other resources:](#other-resources)
 
 <!--te-->
@@ -317,6 +318,15 @@ More info: https://github.com/javasoze/clue/
 If you do some queries in `cassandra` and `solr` and you don't see nothing strange, you can do the same tests via the API, to detect if the API works as expected or not.
 
 See [the API wiki page](https://github.com/AtlasOfLivingAustralia/documentation/wiki/ALA-API) for more info.
+
+### Ingestion
+
+#### You get a `error in Key 1` or similar
+
+Your resource connection parameters are not configured correctly, check if the `DwCtermsthatuniquely
+identifyarecord` is configured correctly:
+
+![](/AtlasOfLivingAustralia/documentation/wiki/img/dr-connection-parameters.png)
 
 ## Other resources:
 
