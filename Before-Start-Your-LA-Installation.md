@@ -2,6 +2,8 @@
 
 You need some user that `ansible` will use to access to your server, by default `ubuntu`. It's recommended to use some passwordless `ssh` strategy (via `ssh-agent` or `ssh` keys without passwords).
 
+### sudo
+
 This user 'ubuntu' should have `sudo` passwordless permissions in your servers. Something like:
 
 ```
@@ -10,7 +12,11 @@ This user 'ubuntu' should have `sudo` passwordless permissions in your servers. 
 ubuntu ALL=(ALL) NOPASSWD:ALL
 ```
 
+### testing
+
 You can check your access from your launch server with something like `ssh ubuntu@yourServer sudo ls /etc`.
+
+### .ssh/config
 
 You can configure `.ssh/config` to easy access to your server and subdomains. An example from "Wakanda" node:
 
