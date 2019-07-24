@@ -7,7 +7,7 @@
 * [Before asking](#before-asking)
 * [When asking](#when-asking)
 * [After asking](#after-asking)
-* [Strategies for improve our documentation with responses and shared knowledge](#strategies-for-improve-our-documentation-with-responses-and-shared-knowledge)
+* [Possible strategies for improve our documentation with responses and shared knowledge](#possible-strategies-for-improve-our-documentation-with-responses-and-shared-knowledge)
 * [Further readings](#further-readings)
 <!--te-->
 
