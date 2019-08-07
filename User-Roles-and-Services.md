@@ -1,4 +1,4 @@
-## Current Roles
+## Roles
 
 This is a list of users roles in ALA CAS-5 auth system.
 
