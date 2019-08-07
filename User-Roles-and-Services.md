@@ -1,3 +1,5 @@
+## Current Roles
+
 This is a list of users roles in ALA CAS-5 auth system.
 
 The list of user roles are in https://yourauth.example.com/userdetails/admin/role/list and is created via this [init sql script](https://github.com/AtlasOfLivingAustralia/ala-cas-5/blob/06e0875e22ea07399ca318a0490edd344cb7d602/src/main/resources/db/migration/V1__init.sql#L160).
@@ -27,9 +29,24 @@ Feel free to edit this table.
 | ROLE_VP_TEST_ADMIN     | The admin role for BVP Test server                                                                                                                    |
 | ROLE_VP_VALIDATOR      | Validator role for the Volunteer Portal                                                                                                               |
 
-After first install of CAS you should register, and later add your user_role as ADMIN manually
-INSERT INTO `emmet`.`user_role` (`user_id`, `role_id`) VALUES('your_number', 'ROLE_ADMIN');
-
 Note: When this wiki table is completed, would be great to update the table `user_role` with this info so our auth system is better documented without necessity of this page.
+
+## First ROLE_ADMIN user after installing CAS
+
+After first install of CAS you should register in:
+https://auth.example.com/userdetails/registration/createAccount
+look up your `userid` in mysql `emmet` table:
+
+```SELECT * `emmet`.`users`;```
+
+and later add your `user_id` as `ROLE_ADMIN` manually:
+
+```INSERT INTO `emmet`.`user_role` (`user_id`, `role_id`) VALUES('put_here_your_user_id', 'ROLE_ADMIN');```
+
+Later you can administer other users & roles via:
+https://auth.example.com/userdetails/admin
+
+
+***
 
 ¹ It seems they are in [disuse](https://github.com/AtlasOfLivingAustralia/collectory-plugin/blob/d8177b1a85833e60f2f9141dcf945be319be113e/src/groovy/au/org/ala/collectory/ProviderGroup.groovy#L42), removed [here](https://github.com/AtlasOfLivingAustralia/collectory-plugin/commit/997df0029653d2e65161418ec4e9021c4626c975#diff-dd6af270432dcda66117f4a6ed0fb63b), although still present in the [code](https://github.com/AtlasOfLivingAustralia/collectory-plugin/search?q=ROLE_COLLECTION_ADMIN&unscoped_q=ROLE_COLLECTION_ADMIN). In `collectory` service the `ROLE_ADMIN` and `ROLE_EDITOR` are now used (although `ROLE_EDITOR` is not created in `CAS` by default)
