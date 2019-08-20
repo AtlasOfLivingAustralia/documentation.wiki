@@ -29,7 +29,8 @@ You cannot put here and arbitrary string key, because needs to be of some size, 
 ## Restart of services after first run
 
 The `cas` service, at first run, will create its `emmet` `mysql` database.
-
+`userdetails` will not start correctly til cas don't start correctly and create that `emmet` database.
+￼
 Check the status of the different services:
 
 ```bash
