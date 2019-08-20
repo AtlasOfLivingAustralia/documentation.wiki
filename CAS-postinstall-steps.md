@@ -40,7 +40,7 @@ service apikey status
 service cas-management status
 ```
 
-Many times, after the first deployment and with `cas` service correctly running, you need to restart the three last services:
+Many times, after the first deployment and with `cas` service correctly running (with the generated keys configured), you need to restart the three last services:
 
 ```bash
 service userdetails restart
