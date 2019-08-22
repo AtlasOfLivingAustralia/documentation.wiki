@@ -42,10 +42,13 @@ You cannot put here and arbitrary string key, because needs to be of some size, 
 
 ## Restart of services after first run
 
-The `cas` service, at first run, will create its `emmet` `mysql` database.
-`userdetails` will not start correctly til cas don't start correctly and create that `emmet` database.
+The `cas` service, at first run, will create its `emmet` `mysql` database. `userdetails` also depends on that database and will not start correctly til cas don't start correctly and create that `emmet` database.
+
+```
+org.springframework.jdbc.BadSqlGrammarException: Hibernate operation: could not extract ResultSet; bad SQL grammar [n/a]; nested exception is com.mysql.jdbc.exceptions.jdbc4.MySQLSyntaxErrorException: Table 'emmet.role' doesn't exist
+```
 ￼
-Check the status of the different services:
+Because of this, check the status and logs of the different services:
 
 ```bash
 service cas status
@@ -54,7 +57,7 @@ service apikey status
 service cas-management status
 ```
 
-Many times, after the first deployment and with `cas` service correctly running (with the generated keys configured), you need to restart the three last services:
+Many times, after the first deployment and with `cas` service correctly running (with the generated keys configured), you need to restart the three last services, and then, `userdetails` can use the `emmet` recently created database:
 
 ```bash
 service userdetails restart
@@ -65,7 +68,6 @@ service cas-management restart
 Check again their status to verify that are running correctly.
 
 If something fails, check the [logs](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Logs-location) for hints.
-
 
 ## First user creation
 
