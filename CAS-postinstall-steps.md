@@ -47,7 +47,6 @@ The `cas` service, at first run, will create its `emmet` `mysql` database. `user
 ```
 org.springframework.jdbc.BadSqlGrammarException: Hibernate operation: could not extract ResultSet; bad SQL grammar [n/a]; nested exception is com.mysql.jdbc.exceptions.jdbc4.MySQLSyntaxErrorException: Table 'emmet.role' doesn't exist
 ```
-￼
 Because of this, check the status and logs of the different services:
 
 ```bash
