@@ -38,7 +38,10 @@ Sample logs:
 
 See also: https://apereo.github.io/cas/5.0.x/installation/Configuring-SSO-Session-Cookie.html
 
+
 You cannot put here and arbitrary string key, because needs to be of some size, etc (better autogenerate leaving this empty in your inventory, and later get them from the logs, and re-run `ansible`.
+
+Also you can create it manually via [this tool](https://github.com/mitreid-connect/json-web-key-generator) if you want to automatize the process. [Here](https://gist.github.com/jtgasper3/7d8589ab936416ac0295) a snippet of how to do it.
 
 ## Restart of services after first run
 
