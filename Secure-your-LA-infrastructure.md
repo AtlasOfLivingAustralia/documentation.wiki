@@ -16,6 +16,59 @@ If you don't need a complicated firewall configuration you can use this [ansible
 
 Use `fail2ban` for prevent brute force in those services (http/s and ssh authentication). If you use wordpress in your node, also there is a good [fail2ban wordpress plugin](https://es.wordpress.org/plugins/wp-fail2ban/) that integrates well with `fail2ban`.
 
+### ssh port redirection
+
+When you need to access to `solr` admin interface (or similarly to `mongo` `mysql` or `postgresql` ports) from your computer, you can temporally use ssh port redirection with something like:
+
+`ssh -L 8983:127.0.0.1:8983 ubuntu@your-solr-server -N -f` 
+- `-L` means: my port `8983` is equals to `127.0.0.1:8983` in my remote `solr` server
+- `-N -f` brings this port redirection to the background
+
+but this redirection is only maintained while that ssh connection is running, so is quite temporally. If you like this way to connect to your servers admin ports, you can also use other tools like `autossh` or [sshuttle](https://sshuttle.readthedocs.io/en/stable/).
+
+### solr admin with apache
+
+If you need something more permanent you can configure some `vhost` with basic auth like:
+```
+<IfModule mod_ssl.c>
+<VirtualHost *:443>
+ServerName index.example.org
+ServerAdmin sysadmins@example.org
+DocumentRoot /srv/index.example.org/www/
+<Directory />
+Require all granted
+</Directory>
+<Directory /srv/index.example.org/www/>
+Options Indexes FollowSymLinks MultiViews
+AllowOverride None
+Order allow,deny
+Allow from all
+</Directory>
+<Location />
+  AuthType Basic
+  AuthName "Authentication Required"
+  AuthUserFile /etc/apache2/passwdfile
+  <RequireAny>
+    Require env noauth
+    Require env REDIRECT_noauth
+    Require valid-user
+  </RequireAny>
+</Location>
+ErrorLog ${APACHE_LOG_DIR}/error.log
+LogLevel warn
+CustomLog ${APACHE_LOG_DIR}/access.log combined
+ProxyRequests Off
+ProxyPreserveHost On
+ProxyVia full
+ProxyPass / http://YOUR_INTERNAL_SOLR_SERVER:8983/
+  Include /etc/letsencrypt/options-ssl-apache.conf
+  SSLCertificateFile /etc/letsencrypt/live/index.example.org/cert.pem
+  SSLCertificateKeyFile /etc/letsencrypt/live/index.example.org/privkey.pem
+SSLCertificateChainFile /etc/letsencrypt/live/index.example.org/chain.pem
+</VirtualHost>
+</IfModule>
+```
+
 ## Other resources
 
 - [Basic Auth in your LA node without CAS](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Basic-Auth-in-your-LA-node-without-CAS)
