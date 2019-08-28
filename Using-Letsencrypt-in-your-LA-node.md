@@ -72,6 +72,8 @@ certbot certificates
 Here some sample of how to configure your certs in your ALA inventories:
 
 ```
+[all:vars]
+ssl=true
 ssl_cert_file=fullchain.pem
 ssl_key_file=privkey.pem
 
