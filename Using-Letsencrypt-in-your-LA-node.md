@@ -42,7 +42,7 @@ This will request a certificate for each subdomain. Later you can configure the 
 
 ## certbot manual installation
 
-If you prefer to do this manually, you have to install `certbot`, request your certs, configure the certs in your inventories, and rerun `ansible`.
+If you prefer to do this manually, you have to install `certbot`, request your certificates, configure the certificates in your inventories, and rerun `ansible`.
 
 ### certbot installation
 
@@ -50,10 +50,10 @@ Follow [certbot installation instructions for ubuntu](https://certbot.eff.org/le
 
 ### certbot certifications request
 
-You can request your certs with something like:
+You can request your certificates with something like:
 
 ```
-certbot --nginx --expand --cert-name example.org -d core.example.org -d bie.example.org -d biocache-ws.example.org -d biocache.example.org -d collectory.example.org -d images.example.org
+certbot --nginx --cert-name example.org -d core.example.org -d bie.example.org -d biocache-ws.example.org -d biocache.example.org -d collectory.example.org -d images.example.org
 ```
 
 If you want to add a new subdomain to an existing certificate:
