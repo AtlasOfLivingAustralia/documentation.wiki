@@ -47,3 +47,12 @@ apt install ala-image
 # You can check the service with:
 service ala-image status
 ```
+
+## Testing Removing
+```
+apt remove ala-image ala-collectory
+```
+
+## Usage in docker images
+
+TODO: Add info of how to preseed db data, etc
