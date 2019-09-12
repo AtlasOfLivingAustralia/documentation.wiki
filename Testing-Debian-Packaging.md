@@ -25,17 +25,19 @@ $ apt update
 
 ## Testing ala-collectory service
 
-After configuring the previous demo repository you can:
+After configuring the previous demo repository you can in ubuntu xenial:
 
 ```
 apt install ala-collectory
-# You can test this in xenial (using same bionic ala.list for now) and
-# in bionic adding xenial repos as ala-install does (for tomcat7 dependency).
 dpkg -L ala-collectory # to see the package contents.
 # You should tune /etc/default/tomcat7 memory opts as ansible does
 ```
 
+In bionic you should add xenial repositories as ala-install does (for install tomcat7 and similar dependencies).
+
 ## Testing ala-image service
+
+For instance for ubuntu xenial:
 
 ```
 # Add postgresql repos
