@@ -1,17 +1,21 @@
-This page is a describing the testing of Debian packages in ALA.
+This page describes the testing of Debian packaging system of ALA modules.
 
 ## ALA Debianizer
 
-We are using this template system for genetate Debian Living Atlases software packages:
+We are using this template system for help in the generation of Debian Living Atlases debian packages:
 
 - https://github.com/living-atlases/living-atlases-debianizer
 
 ## Testing branchs
 
+We have published some work-in-progress ALA modules `debianized`:
+
 - https://github.com/living-atlases/ala-collectory/tree/debian-package/debian
 - https://github.com/living-atlases/image-service/tree/debian-package/debian
 
 ## Using demo repository
+
+The above modules are build and tested via this demo repo (generated via `aptly`), and for now, dummy gpg key:
 
 ```
 $ echo "deb https://demo.gbif.es/repo bionic main" > /etc/apt/sources.list.d/ala.list
@@ -21,7 +25,7 @@ $ apt update
 
 ## Testing ala-collectory service
 
-After configuring the demo repository you can:
+After configuring the previous demo repository you can:
 
 ```
 apt install ala-collectory
