@@ -39,7 +39,7 @@ dpkg -L ala-collectory # to see the package contents.
 
 ```
 # Add postgresql repos
-echo "deb http://apt.postgresql.org/pub/repos/apt/ xenial-pgdg main" /etc/apt/sources.list.d/postgresql.list 
+echo "deb http://apt.postgresql.org/pub/repos/apt/ xenial-pgdg main" > /etc/apt/sources.list.d/postgresql.list 
 apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 7FCC7D46ACCC4CF8
 apt install ala-image
 # You can check the service with:
