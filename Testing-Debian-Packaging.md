@@ -18,9 +18,9 @@ We have published some work-in-progress ALA modules `debianized`:
 The above modules are build and tested via this demo repo (generated via `aptly`), and for now, dummy gpg key:
 
 ```
-$ echo "deb https://demo.gbif.es/repo bionic main" > /etc/apt/sources.list.d/ala.list
-$ apt-key adv --keyserver keyserver.ubuntu.com --recv-keys F697D8D2ADB9E24A
-$ apt update
+echo "deb https://demo.gbif.es/repo bionic main" > /etc/apt/sources.list.d/ala.list
+apt-key adv --keyserver keyserver.ubuntu.com --recv-keys F697D8D2ADB9E24A
+apt update
 ```
 
 ## Testing ala-collectory service
