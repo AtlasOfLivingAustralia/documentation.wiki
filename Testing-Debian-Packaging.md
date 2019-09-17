@@ -56,3 +56,25 @@ apt remove ala-image ala-collectory
 ## Usage in docker images
 
 TODO: Add info of how to preseed db data, etc
+
+## Create your own apt repository
+
+We used `aptly` for our testing repository but there are some [other repository management alternatives](https://wiki.debian.org/DebianRepository/Setup).
+
+We used [this tutorial](https://www.aptly.info/tutorial/repo/) for that configuring `aptly` but without using S3, just a simple vhost configuration in our webserver.
+
+So we do something like this to publish new packages:
+```
+aptly repo add unstable ala-image_1.0.6-7_all.deb`
+aptly snapshot create unstable-ai1067 from repo unstable
+aptly publish switch bionic unstable-ai1067
+```
+
+### gpg key generation for package signing
+
+You will need a gpg key to sign that packages. Before generating it add to your: `.gnupg/gpg.conf`:
+```
+personal-digest-preferences SHA256
+cert-digest-algo SHA256
+```
+so you'll generate a [gpg key compatible with apt](https://blog.hboeck.de/archives/751-How-to-create-a-PGPGPG-key-free-of-SHA-1.html).
