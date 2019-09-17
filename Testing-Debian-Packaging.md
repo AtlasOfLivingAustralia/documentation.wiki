@@ -63,7 +63,7 @@ ENV DEBIAN_FRONTEND noninteractive
 ENV DB_MYSQL_ROOT_PASS somemysqlpassw
 ENV DB_COL_USER collectory
 ENV DB_COL_PASS somepass
-
+(...)
 RUN  echo "ala-collectory ala-collectory/mysql/admin-pass password $DB_MYSQL_ROOT_PASS" | debconf-set-selections && \
      echo "ala-collectory ala-collectory/mysql/app-pass password $DB_COL_PASS" | debconf-set-selections && \
      echo "ala-collectory ala-collectory/db/app-user string $DB_COL_USER" | debconf-set-selections && \
@@ -71,7 +71,7 @@ RUN  echo "ala-collectory ala-collectory/mysql/admin-pass password $DB_MYSQL_ROO
      echo "ala-collectory ala-collectory/dbconfig-upgrade boolean true" | debconf-set-selections
 ``` 
 
-To check the values debian debconf database about a package and preseed it in Docker or in other installer, install the package manually in a test server and get the previous values with:
+To check these values in debian debconf database about some package like `ala-collectory` (for instance, to preseed it in Docker or to verify it) install that package in a test server or in a image and get the previous values with:
 ```
 debconf-get-selections | grep ala-collectory
 ```
