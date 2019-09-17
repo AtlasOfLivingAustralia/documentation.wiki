@@ -55,7 +55,28 @@ apt remove ala-image ala-collectory
 
 ## Usage in docker images
 
-TODO: Add info of how to preseed db data, etc
+You can preseed this package with something similar to (if this package uses mysql):
+
+```bash
+
+ENV DEBIAN_FRONTEND noninteractive
+ENV DB_MYSQL_ROOT_PASS somemysqlpassw
+ENV DB_COL_USER collectory
+ENV DB_COL_PASS somepass
+
+RUN  echo "ala-collectory ala-collectory/mysql/admin-pass password $DB_MYSQL_ROOT_PASS" | debconf-set-selections && \
+     echo "ala-collectory ala-collectory/mysql/app-pass password $DB_COL_PASS" | debconf-set-selections && \
+     echo "ala-collectory ala-collectory/db/app-user string $DB_COL_USER" | debconf-set-selections && \
+     echo "ala-collectory ala-collectory/dbconfig-install boolean true" | debconf-set-selections && \
+     echo "ala-collectory ala-collectory/dbconfig-upgrade boolean true" | debconf-set-selections
+``` 
+
+To check the values debian debconf database about a package and preseed it in Docker or in other installer, install the package manually in a test server and get the previous values with:
+```
+debconf-get-selections | grep ala-collectory
+```
+
+Other possibility (not tested by us), is to install  [dbconfig-no-thanks](https://packages.debian.org/sid/dbconfig-no-thanks) instead of asking for db user and passwords. 
 
 ## Create your own apt repository
 
