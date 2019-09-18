@@ -33,11 +33,11 @@ dpkg -L ala-collectory # to see the package contents.
 # You should tune /etc/default/tomcat7 memory opts as ansible does
 ```
 
-In bionic you should add xenial repositories as ala-install does (for install tomcat7 and similar dependencies).
+In ubuntu/bionic you should add xenial repositories as ala-install does (for install `tomcat7` and similar dependencies).
 
 ## Testing ala-image service
 
-For instance for ubuntu xenial:
+For instance for ubuntu/xenial:
 
 ```
 # Add postgresql repos
@@ -55,7 +55,7 @@ apt remove ala-image ala-collectory
 
 ## Usage in docker images
 
-You can preseed this package with something similar to (if this package uses mysql):
+You can [preseed](https://wiki.debian.org/DebianInstaller/Preseed) this package with something similar to (if this package uses mysql):
 
 ```bash
 
@@ -76,7 +76,7 @@ To check these values in debian debconf database about some package like `ala-co
 debconf-get-selections | grep ala-collectory
 ```
 
-Other possibility (not tested by us), is to install  [dbconfig-no-thanks](https://packages.debian.org/sid/dbconfig-no-thanks) instead of asking for db user and passwords. 
+Other possibility (not yet tested by us), is to install  [dbconfig-no-thanks](https://packages.debian.org/sid/dbconfig-no-thanks) instead of asking for db user and passwords. 
 
 ## Create your own apt repository
 
@@ -85,6 +85,7 @@ We used `aptly` for our testing repository but there are some [other repository 
 We used [this tutorial](https://www.aptly.info/tutorial/repo/) for that configuring `aptly` but without using S3, just a simple vhost configuration in our webserver.
 
 So we do something like this to publish new packages:
+
 ```
 aptly repo add unstable ala-image_1.0.6-7_all.deb`
 aptly snapshot create unstable-ai1067 from repo unstable
