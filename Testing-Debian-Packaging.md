@@ -52,6 +52,9 @@ service ala-image status
 ```
 apt remove ala-image ala-collectory
 ```
+## Ansible integration
+
+One approach is to use this [debconf module](https://docs.ansible.com/ansible/latest/modules/debconf_module.html) to configure each package configuration variables, but probably this [issue](https://github.com/ansible/ansible/issues/29352) should be interesting also for us.
 
 ## Usage in docker images
 
