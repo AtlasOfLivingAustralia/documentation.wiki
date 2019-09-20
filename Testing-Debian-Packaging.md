@@ -90,7 +90,7 @@ We used [this tutorial](https://www.aptly.info/tutorial/repo/) for that configur
 So we do something like this to publish new packages:
 
 ```
-aptly repo add unstable ala-image_1.0.6-7_all.deb`
+aptly repo add unstable ala-image_1.0.6-7_all.deb
 aptly snapshot create unstable-ai1067 from repo unstable
 aptly publish switch bionic unstable-ai1067
 ```
