@@ -48,6 +48,10 @@ If not, you will have to configure your [/etc/hosts](https://en.wikipedia.org/wi
 88.99.95.59   tanbif.or.tz collectory.tanbif.or.tz records.tanbif.or.tz biocache.tanbif.or.tz images.tanbif.or.tz lists.tanbif.or.tz regions.tanbif.or.tz spatial.tanbif.or.tz auth.tanbif.or.tz 
 ```
 
+### Cassandra hostname
+
+Verify that the cassandra VM hostname match the hostname you will selected for biocache-db in your ansible inventory to prevent [cassandra start failures](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Troubleshooting#cassandra-does-not-start).
+
 ## Sorl limits
 
 Edit your future solr server and set in `/etc/security/limits.conf` some correct limits like:
