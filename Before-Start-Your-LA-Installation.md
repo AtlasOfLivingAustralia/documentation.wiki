@@ -1,8 +1,10 @@
-## Default user (ubuntu)
+## Access to your Servers
+
+### Default user (ubuntu)
 
 You need some user that `ansible` will use to access to your server, by default `ubuntu`. It's recommended to use some passwordless `ssh` strategy (via `ssh-agent` or `ssh` keys without passwords).
 
-### sudo
+#### sudo
 
 This user 'ubuntu' should have `sudo` passwordless permissions in your servers. Something like:
 
@@ -12,11 +14,11 @@ This user 'ubuntu' should have `sudo` passwordless permissions in your servers. 
 ubuntu ALL=(ALL) NOPASSWD:ALL
 ```
 
-### testing
+#### testing
 
 You can check your access from your launch server with something like `ssh ubuntu@yourServer sudo ls /etc`.
 
-### .ssh/config
+#### .ssh/config
 
 You can configure `.ssh/config` to easy access to your server and subdomains. An example from "Wakanda" node:
 
@@ -35,3 +37,24 @@ HostName 10.20.20.117
 IdentityFile ~/.ssh/datos-gbif.pem
 user ubuntu
 ```
+
+### hosts & hostsnames
+
+If you using real DNS domains and/or subdomains check that your VMs has correct hostnames, and can are reachable between them.
+
+If not, you will have to configure your [/etc/hosts](https://en.wikipedia.org/wiki/Hosts_(file)) in your local machine, and in your test VMs with the test hostname and address, like:
+
+```
+88.99.95.59   tanbif.or.tz collectory.tanbif.or.tz records.tanbif.or.tz biocache.tanbif.or.tz images.tanbif.or.tz lists.tanbif.or.tz regions.tanbif.or.tz spatial.tanbif.or.tz auth.tanbif.or.tz 
+```
+
+## Sorl limits
+
+Edit your future solr server and set in `/etc/security/limits.conf` some correct limits like:
+```
+solr hard nofile 65535
+solr soft nofile 65535
+solr hard nproc 65535
+solr soft nproc 65535
+```
+
