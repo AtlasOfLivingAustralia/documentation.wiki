@@ -48,6 +48,14 @@ apt install ala-image
 service ala-image status
 ```
 
+## Testing ala-cas-5 package
+
+```
+apt install ala-cas-5
+# You can check the service with:
+service ala-cas-5 status
+```
+
 ## Testing Removing
 ```
 apt remove ala-image ala-collectory
