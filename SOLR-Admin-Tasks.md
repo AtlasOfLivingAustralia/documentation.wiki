@@ -67,7 +67,7 @@ biocache index-local-node -t 4 -max -1
 
 ## Manual copy
 
-The previous generated index need to manually copied into SOLR.
+The previous generated index need to manually copied into a remote SOLR (in this example).
 
 ```
 rsync --delete -aH --rsync-path "sudo rsync" /data/solr/merged_0/ 172.16.16.200:/data/solr/data/biocache-reindex-2/data/index/
