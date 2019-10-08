@@ -75,7 +75,8 @@ ssh 172.16.16.200 "sudo chown -R solr:solr /data/solr/data/biocache-reindex-2/da
 ```
 ## Swapping cores
 
-When your data is ready (for instance after a BIE or with the previous biocache-cli local indexing), you can swap the cores to put the core in production:
+When your data is copied, you can "Reload" the core to read the new index, you can do some queries in the SOLR UI to see it's all ok, and when ready, you can swap the cores to put the core in production:
 
 ![swap-cores](/AtlasOfLivingAustralia/documentation/wiki/img/swap-cores.png)
 
+This core swapping is also useful to put in production the BIE Offline after a reindex.
