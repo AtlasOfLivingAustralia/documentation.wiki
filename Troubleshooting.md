@@ -293,6 +293,14 @@ For administration tasks of `solr`, tunnel through the firewall using SSH by run
 
 and then visiting `http://localhost:8983/solr` in a browser
 
+#### Solr Suggester error: Suggester was not build
+
+Access to your server with an url like
+https://index.example.org/solr/bie/suggest?suggest.build=true
+Test it:
+https://index.gbif.es/solr/bie/suggest?suggest.q=whatever
+More info, for instance [here](https://horizontalintegration.blog/2015/07/20/configuring-solr-to-provide-search-suggestions/).
+
 #### Solr test queries
 
 The `solr` web interface allows to query via a form. This is a good way to test for some indexing of `biocache` or `bie` problem.
