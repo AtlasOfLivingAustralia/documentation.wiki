@@ -296,9 +296,9 @@ and then visiting `http://localhost:8983/solr` in a browser
 #### Solr Suggester error: Suggester was not build
 
 Access to your server with an url like
-https://index.example.org/solr/bie/suggest?suggest.build=true
-Test it:
-https://index.gbif.es/solr/bie/suggest?suggest.q=whatever
+- https://index.example.org/solr/bie/suggest?suggest.build=true
+Test it with:
+- https://index.gbif.es/solr/bie/suggest?suggest.q=whatever
 More info, for instance [here](https://horizontalintegration.blog/2015/07/20/configuring-solr-to-provide-search-suggestions/).
 
 #### Solr test queries
