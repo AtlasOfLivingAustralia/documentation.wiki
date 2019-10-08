@@ -19,6 +19,9 @@ Later you can add the core via the SOLR UI interface:
 
 Now we'll do a copy of the index on the filesystem.
 
+
+### Steps before reindexing
+
 Remove previous reindex:
 ```
 rm -rf /data/solr/solr-create/biocache/data0*
@@ -26,8 +29,20 @@ rm -rf /data/solr/solr-create/biocache/data1*
 rm -rf /data/solr/merged_*
 ```
 
+FIXME: Should `biocache-config.properties` point to the new process during the local reindex? like following the previous created core:
 ```
+solr.home=http://index.gbif.es:8983/solr/biocache-reindex-2
+```
+
+FIXME: Any other additional manual step with schemas, etc?
+
+### Reindex
+
+No we can start the reindex:
+```
+#
 # biocache index-local-node options:
+#
 # -t threads
 # -ms, mergesegments, The number of output segments. No merge output is produced when 0. 
 # -wc, writercount, The number of index writers. 
@@ -46,7 +61,7 @@ biocache index-local-node -t 4 -max 1000
 # With more options, sample from: https://github.com/AtlasOfLivingAustralia/biocache-store/issues/329
 biocache index-local-node -t 8 -pt 8 -wc 2 -wt 2 -r 1024 -ps 500 -pb 500 -wb 500 -ws 100000000 -max 50000
 
-# or ull reindex
+# or a Full reindex
 biocache index-local-node -t 4 -max -1
 ```
 
