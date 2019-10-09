@@ -88,7 +88,7 @@ ssh 172.16.16.200 "sudo chown -R solr:solr /data/solr/data/biocache-reindex-2/da
 ## Swapping cores
 
 When your data is copied, you can "Reload" the core to read the new index, 
-![core-reload](/AtlasOfLivingAustralia/documentation/wiki/img/core-load.png)
+![core-reload](/AtlasOfLivingAustralia/documentation/wiki/img/core-reload.png)
 you can do some queries in the SOLR UI to see it's all ok, and when ready, you can swap the cores to put the core in production:
 
 ![swap-cores](/AtlasOfLivingAustralia/documentation/wiki/img/swap-cores.png)
