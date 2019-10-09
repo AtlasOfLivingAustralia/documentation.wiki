@@ -20,11 +20,11 @@
 @Todo : - Actuals versions of the tools (Cassandra, SoLR, etc..)
 @Todo : - How to upgrade them
 
-## Local Customisations
+## Local Customizations
 
-Local customisations to take into account in upgrades that can affect you:
+Local customizations to take into account in upgrades that can affect you:
 
-- GBIF.ES uses a patched version of `biocache-service` `v2.1.16` because of [this bug](https://github.com/AtlasOfLivingAustralia/biocache-service/issues/368) just reverting the referenced commit.
+- Add here 
 
 ## Components versions tested in ala-install demo
 
