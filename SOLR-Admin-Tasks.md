@@ -24,21 +24,33 @@ Now we'll do a copy of the index on the filesystem.
 
 Remove previous reindex:
 ```
+echo 'Removing old directories first.'
+
+# We do several rm to prevent "Argument list too long" 
 rm -rf /data/solr/solr-create/biocache/data0*
 rm -rf /data/solr/solr-create/biocache/data1*
+rm -rf /data/solr/solr-create/biocache/data*
 rm -rf /data/solr/merged_*
+
+echo 'Removing old config so indexing fetches current config from SOLR Cloud'
+
+# This is important when adding new fields, like layers, etc
+# https://github.com/AtlasOfLivingAustralia/biocache-store/issues/315
+rm -rf /data/solr/biocache/conf
+
+# Deleting a similar directory to check where it is being corrupted
+rm -rf /data/solr/solr-create/biocache/conf
 ```
 
 FIXME: Should `biocache-config.properties` point to the new process during the local reindex? like following the previous created core:
 ```
-solr.home=http://index.gbif.es:8983/solr/biocache-reindex-2
+solr.home=http://index.gbif.es:8983/solr/biocache
+# solr.home=http://index.gbif.es:8983/solr/biocache-reindex-2
 ```
-
-FIXME: Any other additional manual step with schemas, etc?
-
 ### Reindex
 
-No we can start the reindex:
+Now we can start the reindex:
+
 ```
 #
 # biocache index-local-node options:
