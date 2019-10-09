@@ -42,7 +42,7 @@ rm -rf /data/solr/biocache/conf
 rm -rf /data/solr/solr-create/biocache/conf
 ```
 
-FIXME: Should `biocache-config.properties` point to the new process during the local reindex? like following the previous created core:
+FIXME: Should `biocache-config.properties` point to the new core or the previous one during the local reindex?:
 ```
 solr.home=http://index.gbif.es:8983/solr/biocache
 # solr.home=http://index.gbif.es:8983/solr/biocache-reindex-2
