@@ -1,4 +1,4 @@
-## Creating a new SOLR core (in this example for biocache)
+## Creating a new SOLR core
 
 Do some command line steps:
 
