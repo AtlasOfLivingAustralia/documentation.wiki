@@ -1,4 +1,4 @@
-## Creating a new SOLR core 
+## Creating a new SOLR core (in this example for biocache)
 
 Do some command line steps:
 
@@ -20,13 +20,13 @@ Later you can add the core via the SOLR UI interface:
 Now we'll do a copy of the index on the filesystem.
 
 
-### Steps before reindexing
+### Steps before re-indexing
 
-Remove previous reindex:
+Remove previous re-index:
 ```
 echo 'Removing old directories first.'
 
-# We do several rm to prevent "Argument list too long" 
+# We do several rm (to prevent "Argument list too long")
 rm -rf /data/solr/solr-create/biocache/data0*
 rm -rf /data/solr/solr-create/biocache/data1*
 rm -rf /data/solr/solr-create/biocache/data*
@@ -47,9 +47,9 @@ FIXME: Should `biocache-config.properties` point to the new core or the previous
 solr.home=http://index.gbif.es:8983/solr/biocache
 # solr.home=http://index.gbif.es:8983/solr/biocache-reindex-2
 ```
-### Reindex
+### Re-index
 
-Now we can start the reindex:
+Now we can start the re-index:
 
 ```
 #
@@ -73,18 +73,27 @@ biocache index-local-node -t 4 -max 1000
 # With more options, sample from: https://github.com/AtlasOfLivingAustralia/biocache-store/issues/329
 biocache index-local-node -t 8 -pt 8 -wc 2 -wt 2 -r 1024 -ps 500 -pb 500 -wb 500 -ws 100000000 -max 50000
 
-# or a Full reindex
+# or a Full re-index
 biocache index-local-node -t 4 -max -1
 ```
 
 ## Manual copy
 
-The previous generated index need to manually copied into a remote SOLR (in this example).
+The previous generated index needs to be manually copied into a remote SOLR (in this example).
 
 ```
 rsync --delete -aH --rsync-path "sudo rsync" /data/solr/merged_0/ 172.16.16.200:/data/solr/data/biocache-reindex-2/data/index/
 ssh 172.16.16.200 "sudo chown -R solr:solr /data/solr/data/biocache-reindex-2/data/index/"
 ```
+
+...or into local SOLR:
+
+```
+sudo cp -r /data/solr/merged_0/ /data/solr/data/biocache-reindex-2/data/index/
+```
+
+When complete you should see files with names like '_13l.cfe', '_13l.cfs', '_13l.si' in /data/solr/data/biocache-reindex-2/data/index.
+
 ## Swapping cores
 
 When your data is copied, you can "Reload" the core to read the new index, 
