@@ -89,7 +89,7 @@ ssh 172.16.16.200 "sudo chown -R solr:solr /data/solr/data/biocache-reindex-2/da
 ...or into local SOLR:
 
 ```
-sudo cp -r /data/solr/merged_0/ /data/solr/data/biocache-reindex-2/data/index/
+sudo cp -r /data/solr/merged_0/* /data/solr/data/biocache-reindex-2/data/index/
 ```
 
 When complete you should see files with names like '_13l.cfe', '_13l.cfs', '_13l.si' in /data/solr/data/biocache-reindex-2/data/index.
