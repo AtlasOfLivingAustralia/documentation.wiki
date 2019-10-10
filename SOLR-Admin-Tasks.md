@@ -98,8 +98,17 @@ When complete you should see files with names like '_13l.cfe', '_13l.cfs', '_13l
 
 When your data is copied, you can "Reload" the core to read the new index, 
 ![core-reload](/AtlasOfLivingAustralia/documentation/wiki/img/core-reload.png)
+
+See the difference of number of docs:
+
+![core-reloaded](/AtlasOfLivingAustralia/documentation/wiki/img/core-reloaded.png)
+
 you can do some queries in the SOLR UI to see it's all ok, and when ready, you can swap the cores to put the core in production:
 
 ![swap-cores](/AtlasOfLivingAustralia/documentation/wiki/img/swap-cores.png)
+
+After swapping now biocache queries will use your new index:
+
+![core-swapped](/AtlasOfLivingAustralia/documentation/wiki/img/core-swaped.png)
 
 This core swapping is also useful to put in production the BIE Offline after a reindex.
