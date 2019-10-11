@@ -7,7 +7,7 @@
     * [Paris CESP Workshop April 2019]
 * Getting Started
     * [[Infrastructure Requirements]]
-    * [[A-Quick-Start-Guide]]
+    * [[LA-Quick-Start-Guide]]
 
 * Portals in production
 
