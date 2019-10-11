@@ -2,7 +2,7 @@
 
 This document tries to explain a quick way to start deploying and using a new Living Atlas (LA) platform.
 
-_As you can see this is a work in progress page_.
+_As you can see this is a work in progress page. Pages marked with ⚒ needs some extra effort_
 
 ## Before install
 
@@ -22,11 +22,15 @@ These sessions help newcomers to have an overview of the LA modules.
 
 The recommended way to install LA is using our [ansible ala-install repository](https://github.com/AtlasOfLivingAustralia/ala-install).
 
-As you will need some custom inventories with the information about your portal, [the Living Atlas Ansible Generator](https://github.com/living-atlases/generator-living-atlas) will do this for you simplifying the use of the previous repository.
+As you will need some custom inventories with the information about your portal, [the Living Atlas Ansible Generator](https://github.com/living-atlases/generator-living-atlas) will do this for you simplifying the use of the previous repository. You can install all the recommended LA modules asking some basic questions and running one simple command `./ansiblew --alainstall=../ala-install all --nodryrun`.
 
 If you need just to test some virtual machine with some LA basic modules, the `ala-demo` playbook mentioned in the [ala-install README](https://github.com/AtlasOfLivingAustralia/ala-install) is also a good basic start.
 
 We are reviewing the [use](https://github.com/bioatlas/ala-docker) of [Docker](https://vertigoala.github.io/docs/) & Debian packages for simplify even more all this process.
+
+### Additional recommendation
+
+If you rerun your ansible installation several times, use `--skip-tags nameindex` (`--skip` is you are using the generator) or you will out of disk (and patience) fast.
 
 ## Post-install
 
@@ -38,18 +42,30 @@ The `ala-demo` playbook and the LA ansible generator installs for you some basic
 
 ### Enable CAS and https
 
-To not use the CAS Auth system in your LA modules is like to have a Wordpress without user management, roles, etc, and all the related functionality. Because of that, we recommend to install and use CAS in your platform. Also we recommend to [[enable https|Using-Letsencrypt-in-your-LA-node]] as soon as possible.
+To not use the CAS Auth system in your LA modules is like to have a Wordpress without user management, roles, etc, and all the related functionality. Because of that, we recommend to install and use CAS in your LA platform. Also we recommend to [[enable https|Using-Letsencrypt-in-your-LA-node]] as soon as possible.
+
+If you don't want to enable CAS initially, take some additional steps to [[secure your admin areas|Basic-Auth-in-your-LA-node-without-CAS]].
 
 The LA ansible generator simplifies a lot these tasks. For instance, you can install CAS with some simple command:
 `./ansiblew --alainstall=../ala-install cas --nodryrun` and [[some additional steps|CAS-postinstall-steps]].
 
 ### Backups
 
-It's important to [[start to backup|Backups]] your servers ASAP and to [[keep track of your configuration changes|Troubleshooting#did-we-change-something-recently]], inventories, branding, etc.
+It's important to [[start to backup|Backups]]⚒ your servers ASAP and to [[keep track of your configuration changes|Troubleshooting#did-we-change-something-recently]], inventories, branding, etc.
+
+### Localize the software to your local language/s
+
+We use [crowdin](https://crowdin.com/project/ala-i18n/) to [[translate]]⚒ our LA software. [[You can find additional information in the|ALA-Internationalization-(i18n)]]⚒.
+
+### Secure your LA platform
+
+Your can find in this wiki some basic recommendations to [[secure your LA infrastructure|Secure-your-LA-infrastructure]].
 
 ## Usage
 
-...
+### Data management
+
+TODO
 
 ## Any problem?
 
@@ -57,4 +73,4 @@ Have a look to our [[troubleshooting]] page, and if it's not enough, try to [[se
 
 ### Other useful links
 
-Our sidebar is a good collection of highlighted pages, have a look on them. Furthermore:
+Our sidebar is a good collection of highlighted pages, have a look on them.
