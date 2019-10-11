@@ -4,7 +4,7 @@
     * [[Roadmap|RoadMap]]
     * [[Notes from 2018 TDWG workshop|Notes-from-Living-Atlases-workshop---TDWG-2018]]
     * [[Workshop exercises|Workshop-exercises]]
-    * [Paris 2019 CESP]
+    * [Paris CESP Workshop April 2019]
   
 * [[Infrastructure Requirements]]
 * Portals in production
@@ -71,4 +71,4 @@
 * Guides
     * [[A Guide to Getting Names into the ALA|A-Guide-to-Getting-Names-into-the-ALA]]
 
-[Paris 2019 CESP]: <https://docs.google.com/document/d/1efCVnXV9JxbKG6f-b4BtE_w8iQf-4bElEcRqINh5WfY/edit?usp=sharing>
+[Paris CESP Workshop April 2019]: <https://docs.google.com/document/d/1efCVnXV9JxbKG6f-b4BtE_w8iQf-4bElEcRqINh5WfY/edit?usp=sharing>
