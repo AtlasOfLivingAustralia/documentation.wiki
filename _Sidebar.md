@@ -8,7 +8,8 @@
 * Getting Started
     * [[Infrastructure Requirements]]
     * [[LA-Quick-Start-Guide]]
-
+* Support
+    *[[LA-Netiquette.-Asking-the-smart-way]]
 * Portals in production
 
     * [[LA Nodes and Components|LA-Nodes-and-Components]]
