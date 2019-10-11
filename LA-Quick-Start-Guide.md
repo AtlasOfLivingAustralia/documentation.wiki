@@ -6,11 +6,11 @@ _As you can see this is a work in progress page_.
 
 ## Before install
 
-Before start take into account the LA [infrastructure requirements](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Infrastructure-Requirements).
+Before start take into account the LA [[infrastructure requirements]].
 
 Also it's interesting to study other portals infrastructure to plan yours. See this week sidebar for other portals info.
 
-Take into account some basic and recommended tasks [before start your LA installation](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Before-Start-Your-LA-Installation) to make all this process straightforward.
+Take into account some basic and recommended tasks [[before start your LA installation|Before-Start-Your-LA-Installation]] to make all this process straightforward.
 
 ### Need an initial extra help?
 
@@ -24,17 +24,40 @@ The recommended way to install LA is using our [ansible ala-install repository](
 
 As you will need some custom inventories with the information about your portal, [the Living Atlas Ansible Generator](https://github.com/living-atlases/generator-living-atlas) will do this for you simplifying the use of the previous repository.
 
-We are reviewing use of Docker & Debian packages for simplify even more all this process.
+If you need just to test some virtual machine with some LA basic modules, the `ala-demo` playbook mentioned in the +[ala-install README](https://github.com/AtlasOfLivingAustralia/ala-install) is also a good basic start.
+
+We are reviewing the [use](https://github.com/bioatlas/ala-docker) of [Docker](https://vertigoala.github.io/docs/) & Debian packages for simplify even more all this process.
 
 ## Post-install
 
-Probably one of the first things you wanna do is to brand your LA modules
+### Styling the LA modules
+
+Probably one of the first things you wanna do is to [[style your LA modules|Styling-the-web-app]] with your branding.
+
+The `ala-demo` playbook and the LA ansible generator installs for you some basic branding to start with in `/srv/yourdomain.org/www`. But you can get more information in the previous link.
+
+### Enable CAS and https
+
+We recommend to install CAS and [[enable https|Using-Letsencrypt-in-your-LA-node]] as soon as possible. The LA ansible generator simplifies a lot these tasks. For instance, you can install CAS with some simple command:
+```bash
+./ansiblew --alainstall=../ala-install cas --nodryrun
+```
+and [[some additional steps|CAS-postinstall-steps]].
+
+### Backups
+
+It's important to [[start to backup|Backups]] your servers ASAP and to [[keep track|Troubleshooting#did-we-change-something-recently]] of your configuration changes, inventories, branding, etc.
+
 ...
 
 ## Usage
 
 ...
 
-## Problems?
+## Any problem?
 
-FIXME link to troubleshooting, netiquette, SOLR admin, and other related docs
+Have a look to our [[troubleshooting]] page, and if it's not enough, try to [[search for support|LA-Netiquette.-Asking-the-smart-way]].
+
+### Other useful links
+
+Our sidebar is a good collection of highlighted pages, have a look on them. Furthermore:
