@@ -11,6 +11,7 @@
     * [[LA-Quick-Start-Guide]]
 * Support
     * [[LA-Netiquette.-Asking-the-smart-way]]
+    * [[Troubleshooting]]
 * Portals in production
 
     * [[LA Nodes and Components|LA-Nodes-and-Components]]
