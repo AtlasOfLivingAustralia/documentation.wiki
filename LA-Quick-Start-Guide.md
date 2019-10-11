@@ -55,13 +55,15 @@ It's important to [[start to backup|Backups]]⚒ your servers ASAP and to [[keep
 
 ### Localize the software to your local language/s
 
-We use [crowdin](https://crowdin.com/project/ala-i18n/) to [[translate]]⚒ our LA software. [[You can find additional information in the|ALA-Internationalization-(i18n)]]⚒.
+The LA software is translated in almost twenty languages. We use [crowdin](https://crowdin.com/project/ala-i18n/) to [[translate]]⚒ it. If you need to improve or add new languages, just ask for an invitation to you or your team and join as in crowdin. You can find additional i18n development information in the [[ALA-Internationalization-(i18n)]]⚒ page.
 
 ### Secure your LA platform
 
 Your can find in this wiki some basic recommendations to [[secure your LA infrastructure|Secure-your-LA-infrastructure]].
 
-## Usage
+Take into account that if you don't enable CAS your admin web areas probably are open [[secure your admin areas|Basic-Auth-in-your-LA-node-without-CAS]]. So maybe you should take some additional security step while you deploy your node initially.
+
+## Usage of your LA modules
 
 ### Data management
 
