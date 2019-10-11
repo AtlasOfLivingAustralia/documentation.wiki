@@ -1,3 +1,23 @@
+## Domain or subdomains to use
+
+You have to choose which domain and/or subdomain will use your LA platform, `like https://my-living-atlas.org`, etc, and how will look like your URLs. This depends on if you want to use subdomains:
+
+- `https://collections.my-living-atlas.org`
+- `https://records.my-living-atlas.org`
+- `https://species.my-living-atlas.org`
+- etc
+
+or `/paths` like:
+
+- `https://my-living-atlas.org/collections`
+- `https://my-living-atlas.org/records`
+- `https://my-living-atlas.org/species`
+- etc
+
+To take into account when configuring each module.
+
+We have some test domain (`https://l-a.site`) to testing, demos, etc. If you need to use it for your demo,  just ask. The idea is to use a small subdomain for each national portal demo (`https://es.l-a.site`, `https://tz.l-a.site`).
+
 ## Access to your Servers
 
 ### Default user (ubuntu)
