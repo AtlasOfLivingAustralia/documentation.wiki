@@ -69,3 +69,5 @@
     * [[Setting up Atlas of Living Scotland|Setting-up-Atlas-of-Living-Scotland]]
 * Guides
     * [[A Guide to Getting Names into the ALA|A-Guide-to-Getting-Names-into-the-ALA]]
+
+[Paris_2019_CESP]: <https://docs.google.com/document/d/1efCVnXV9JxbKG6f-b4BtE_w8iQf-4bElEcRqINh5WfY/edit?usp=sharing>
