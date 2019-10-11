@@ -4,6 +4,7 @@
     * [[Roadmap|RoadMap]]
     * [[Notes from 2018 TDWG workshop|Notes-from-Living-Atlases-workshop---TDWG-2018]]
     * [[Workshop exercises|Workshop-exercises]]
+    * [Paris 2019 CESP] [Paris_2019_CESP]
   
 * [[Infrastructure Requirements]]
 * Portals in production
