@@ -2,7 +2,7 @@
 
 ### Default user (ubuntu)
 
-You need some user that `ansible` will use to access to your server, by default `ubuntu`. It's recommended to use some passwordless `ssh` strategy (via `ssh-agent` or `ssh` keys without passwords).
+You need some user that `ansible` will use to access to your server, by default `ubuntu`. It's recommended to use some passwordless `ssh` strategy (`ssh` keys without passwords or better using `ssh-agent`).
 
 #### sudo
 
