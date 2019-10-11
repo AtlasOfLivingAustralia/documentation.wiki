@@ -5,8 +5,10 @@
     * [[Notes from 2018 TDWG workshop|Notes-from-Living-Atlases-workshop---TDWG-2018]]
     * [[Workshop exercises|Workshop-exercises]]
     * [Paris CESP Workshop April 2019]
-  
-* [[Infrastructure Requirements]]
+* Getting Started
+    * [[Infrastructure Requirements]]
+    * [[A-Quick-Start-Guide]]
+
 * Portals in production
 
     * [[LA Nodes and Components|LA-Nodes-and-Components]]
