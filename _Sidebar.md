@@ -7,10 +7,10 @@
     * [Paris CESP Workshop April 2019]
 * Getting Started
     * [[Infrastructure Requirements]]
-    * [[Before-Start-Your-LA-Installation]]
-    * [[LA-Quick-Start-Guide]]
+    * [[Before Start Your LA Installation]]
+    * [[LA Quick Start Guide]]
 * Support
-    * [[LA-Netiquette.-Asking-the-smart-way]]
+    * [[LA Netiquette. Asking the smart way]]
     * [[Troubleshooting]]
 * Portals in production
 
