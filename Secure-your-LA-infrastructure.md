@@ -12,9 +12,7 @@ If you want to restring the internal traffic is more complex. Initially you can 
 
 If you don't need a complicated firewall configuration you can use this [ansible ufw role](https://galaxy.ansible.com/weareinteractive/ufw) to fast configure the `iptables` in your machines.
 
-## Other recommendations
-
-Use `fail2ban` for prevent brute force in those services (http/s and ssh authentication). If you use wordpress in your node, also there is a good [fail2ban wordpress plugin](https://es.wordpress.org/plugins/wp-fail2ban/) that integrates well with `fail2ban`.
+## Protect you SOLR admin interface
 
 ### ssh port redirection
 
@@ -68,6 +66,10 @@ SSLCertificateChainFile /etc/letsencrypt/live/index.example.org/chain.pem
 </VirtualHost>
 </IfModule>
 ```
+
+## Other recommendations
+
+Use `fail2ban` for prevent brute force in those services (http/s and ssh authentication). If you use wordpress in your node, also there is a good [fail2ban wordpress plugin](https://es.wordpress.org/plugins/wp-fail2ban/) that integrates well with `fail2ban`.
 
 ## Other resources
 
