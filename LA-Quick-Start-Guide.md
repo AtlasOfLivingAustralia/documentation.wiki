@@ -34,6 +34,20 @@ If you rerun your ansible installation several times, use `--skip-tags nameindex
 
 ## Post-install
 
+### Secure your LA platform
+
+Your can find in this wiki some basic recommendations to [[secure your LA infrastructure|Secure-your-LA-infrastructure]]. Take special attention to your [[solr admin interface|Secure-your-LA-infrastructure#solr-admin-with-apache]].
+
+Take into account that if you don't enable CAS your admin web areas probably are open [[secure your admin areas|Basic-Auth-in-your-LA-node-without-CAS]]. So maybe you should take some additional security step while you deploy your node initially.
+
+### Verify all basic services are up and running
+
+After a correct full ansible deployment of your modules [[verify that are running correctly|Troubleshooting#basic-service-checks-is-tomcatsolrcassandraapachecasmysqlwhatever-running-correctly]].
+
+Also verify that [[cassandra is running correctly|Troubleshooting#cassandra-test-queries]] and also [[solr doing some basic low-level queries|Troubleshooting#solr-test-queries]]. Take into account the security considerations to access `solr` from the outside mentioned above.
+
+If these basic services are not running correctly, other depending modules will not work or start correctly, like `biocache-service`.
+
 ### Styling the LA modules
 
 Probably one of the first things you wanna do is to [[style your LA modules|Styling-the-web-app]] with your branding.
@@ -56,12 +70,6 @@ It's important to [[start to backup|Backups]]⚒ your servers ASAP and to [[keep
 ### Localize the software to your local language/s
 
 The LA software is translated in almost twenty languages. We use [crowdin](https://crowdin.com/project/ala-i18n/) to [[translate]]⚒ it. If you need to improve or add new languages, just ask for an invitation to you or your team and join as in crowdin. You can find additional i18n development information in the [[ALA-Internationalization-(i18n)]]⚒ page.
-
-### Secure your LA platform
-
-Your can find in this wiki some basic recommendations to [[secure your LA infrastructure|Secure-your-LA-infrastructure]].
-
-Take into account that if you don't enable CAS your admin web areas probably are open [[secure your admin areas|Basic-Auth-in-your-LA-node-without-CAS]]. So maybe you should take some additional security step while you deploy your node initially.
 
 ## Usage of your LA modules
 
