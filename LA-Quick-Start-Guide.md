@@ -8,7 +8,7 @@ _As you can see this is a work in progress page. Pages marked with ⚒ needs som
 
 Before start take into account the LA [[infrastructure requirements]].
 
-Also it's interesting to study other portals infrastructure to plan yours. See this week sidebar for other portals info.
+Also it's interesting to study other portals infrastructure to plan yours. See this wiki sidebar for other portals info.
 
 Take into account some basic and recommended tasks [[before start your LA installation|Before-Start-Your-LA-Installation]] to make all this process straightforward, like to choose [[which domain your LA platform will use|Before-Start-Your-LA-Installation#domain-or-subdomains-to-use]], how to access to your servers, etc.
 
