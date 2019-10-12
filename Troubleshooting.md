@@ -41,7 +41,25 @@ This document tries to document some common problems with LA software and some c
 
 A simple check like `service tomcat7 status` or `service cas status` etc can give you a minimal info about some service and if is running or not.
 
-`journalctl -f -u SOME_SERVICE` can provide you some additional log message if something goes wrong.
+Check the follow services are running in your servers:
+- `nginx` and or `apache2`
+- `tomcat7`
+- `postgres` 
+- `mysql`
+- `solr`
+- `cassandra`
+
+If you are using CAS, verify also these services are up and running correctly:
+- `cas`
+- `userdetails`
+- `cas-management`
+- `akikey`
+
+The new `image-service` > `0.9.2` is also a `systemd` service, so: `service image-service status`.
+
+### Some service isn't running? 
+
+`journalctl -f -u SOME_SERVICE` can provide you some additional log message if something goes wrong. Also you can verify the [[logs|Logs-location]].
 
 ## Basic ports checks, is tomcat/solr/cassandra/apache/cas/mysql/whatever listening correctly?
 
