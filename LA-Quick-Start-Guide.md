@@ -69,7 +69,15 @@ It's important to [[start to backup|Backups]]⚒ your servers ASAP and to [[keep
 
 ### Localize the software to your local language/s
 
-The LA software is translated in almost twenty languages. We use [crowdin](https://crowdin.com/project/ala-i18n/) to [[translate]]⚒ it. If you need to improve or add new languages, just ask for an invitation to you or your team and join as in crowdin. You can find additional i18n development information in the [[ALA-Internationalization-(i18n)]]⚒ page.
+The LA software is translated in almost twenty languages. We use [crowdin](https://crowdin.com/project/ala-i18n/) to [[translate]]⚒ it. If you need to improve or add new languages, just ask for an invitation to you or your team and join as in `crowdin`. You can find additional i18n development information in the [[ALA-Internationalization-(i18n)]]⚒ page.
+
+Probably you will need your region variant (for instance: `es-ar`, `es-ec`, `es-mx`, etc) of some language (Spanish in this example). See a full list [supported languages and codes|https://support.crowdin.com/api/language-codes/]. So please ask us to activate in ` crowdin`.
+
+For instance, in case of German we have:
+- https://crowdin.com/project/ala-i18n/de-LU#
+- https://crowdin.com/project/ala-i18n/de-AT#
+
+This is important also because there are [some references to the national node in the translations](https://github.com/AtlasOfLivingAustralia/bie-plugin/blob/e02b359066123de4b0bd1bfc34a1057e5124034a/grails-app/i18n/messages_es.properties#L2) that you should adapt. We are trying to remove this references from the translations and move them to the configurations.
 
 ## Usage of your LA modules
 
