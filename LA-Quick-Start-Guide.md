@@ -63,7 +63,7 @@ If you don't want to enable CAS initially, take some additional steps to [[secur
 The LA ansible generator simplifies a lot these tasks. For instance, you can install CAS with some simple command:
 `./ansiblew --alainstall=../ala-install cas --nodryrun` and [[some additional steps|CAS-postinstall-steps]].
 
-### Backups
+### Backup of your platform and version control of your configurations
 
 It's important to [[start to backup|Backups]]⚒ your servers ASAP and to [[keep track of your configuration changes|Troubleshooting#did-we-change-something-recently]], inventories, branding, etc.
 
