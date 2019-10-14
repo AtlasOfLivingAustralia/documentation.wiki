@@ -13,4 +13,4 @@ allowProxy:
         server:"spatial.l-a.site;data.auscover.org.au;data.auscover.org.au:80;geoserver.imos.org.au;www.ga.gov.au/gis;geofabric.bom.gov.au"
 ```
 
-2. See [the spatial-hub README.md](https://github.com/AtlasOfLivingAustralia/spatial-hub) for skinning options for the Spatial Portal.
+2. See [the spatial-hub README](https://github.com/AtlasOfLivingAustralia/spatial-hub) for skinning options for the Spatial Portal.
