@@ -32,7 +32,7 @@ If for some reason, you are not yet using your definitive domain, or the DNS it'
 123.123.123.124	collectory.livingatlas.org
 ```
 
-You should do something similar in your servers `/etc/hosts` so `demo` resolves `spatial` and vice-versa.
+You should add this entries also in your`/etc/hosts` of your virtual servers so they can see each other, `demo` resolves `spatial` and vice-versa.
 
 ## Access to your Servers
 
