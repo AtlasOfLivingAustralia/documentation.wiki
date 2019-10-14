@@ -9,13 +9,13 @@ We'll sample and raster data against some [[added layers|Adding-Layers]].
     1. You can do this by connecting with ssh to the livingatlas-demo server you are using and issue command `biocache config | grep -e ".*layers.*url"`
 3. Load a DwCA into the collectory. If you are just testing, please choose a small dataset (<50k records) just for speed, preferably Mammals (as this affects a later step of the documentation with taxonomy).
     1. For IPT users:
-        1. Start here: [http://collectory.l-a.site/admin/](http://collectory.l-a.site/admin/)
+        1. Start here: [http://collections.l-a.site/admin/](http://collections.l-a.site/admin/)
         2. Create a data provider and point at IPT instance by setting website URL to IPT URL e.g. [https://ipt.gbif.es](https://ipt.gbif.es)
         3. Click “Update data resources” button
         4. Note: check the unique fields. Typical values are `catalogNumber` or `occurrenceID`. The default is `catalogNumber`
         5. Find a UID e.g. ´dr123´ to load
     2. For Non-IPT users:
-        1. Start here: [http://collectory.l-a.site/admin/](http://collectory.l-a.site/admin/)
+        1. Start here: [http://collections.l-a.site/admin/](http://collections.l-a.site/admin/)
         2. Create a data resource
         3. Upload your DwCA
         4. Note: check the unique fields. Typical values are `catalogNumber` or `occurrenceID`. The default is `catalogNumber`
