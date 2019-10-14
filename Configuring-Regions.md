@@ -18,9 +18,9 @@ location /geoserver {
         add_header 'Access-Control-Allow-Methods' 'GET, OPTIONS' always;
         add_header 'Access-Control-Allow-Headers' 'Accept,Authorization,Cache-Control,Content-Type,DNT,If-Modified-Since,Keep-Alive,Origin,User-Agent,X-Requested-With' always;
 }
-
-      And restart Nginx with `sudo service nginx restart`.
 ```
+
+And restart `nginx` with `sudo service nginx restart`.
 
 2. Configure sensible defaults for the initial maps (the default is scoped to Australia), on the parameter `map.bounds` at `/data/regions/config/regions-config.properties`, e.g.:
 
