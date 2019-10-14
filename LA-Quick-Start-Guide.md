@@ -116,7 +116,7 @@ Imagine that your domain is something like `https://l-a.site` and you are using 
 
 ### Spatial service
 
-Add some [[basic layers|Adding Layers]] in order to use later with your data and other modules (like `regions`).
+We'll add some [[basic layers|Adding Layers]] in order to use them later with your data and other modules (like `regions`).
 
 ### Data management
 
