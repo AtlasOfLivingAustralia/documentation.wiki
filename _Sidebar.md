@@ -13,7 +13,6 @@
     * [[LA Netiquette. Asking the smart way]]
     * [[Troubleshooting]]
 * Portals in production
-
     * [[LA Nodes and Components|LA-Nodes-and-Components]]
     * [[Atlas of Living Australia|ALA-production-environment]]  
     * [[BioAtlas Sweden|BioAtlas-Sweden-production-environment]]
@@ -37,9 +36,7 @@
     * [[ALA API|ALA-API]]
     * [[ALA4R|ALA4R]]
     * [[Image Service|Image-service]]
-    * [[ALA AUTH with CAS-2|ALA-AUTH-with-CAS-2]]
 * Demonstration portal
-    * [[First steps|First-steps]]
     * [[Requirements|Requirements]]
     * [[Installation|Installation]]
 * Data management in ALA Architecture
@@ -51,6 +48,7 @@
     * [[Step 3 : Data ingestion|Data-ingestion]]
     * [[GBIF-ALA correlation|GBIF-ALA-correlation]]
     * [[Name indexer|Name-indexer]]
+    * [[A Guide to Getting Names into the ALA|A-Guide-to-Getting-Names-into-the-ALA]]
 * DataHub
     * [[Presentation|Presentation]]    
 * Customization
@@ -73,7 +71,5 @@
     * [[Good practices|Good-practices]]
 * Study case
     * [[Setting up Atlas of Living Scotland|Setting-up-Atlas-of-Living-Scotland]]
-* Guides
-    * [[A Guide to Getting Names into the ALA|A-Guide-to-Getting-Names-into-the-ALA]]
 
 [Paris CESP Workshop April 2019]: <https://docs.google.com/document/d/1efCVnXV9JxbKG6f-b4BtE_w8iQf-4bElEcRqINh5WfY/edit?usp=sharing>
