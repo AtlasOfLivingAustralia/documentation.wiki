@@ -2,7 +2,7 @@
 
 This document tries to explain a quick way to start deploying and using a new Living Atlas (LA) platform.
 
-_As you can see this is a work in progress page. Pages marked with ⚒ needs some extra effort_
+_As you can see this is a work in progress page. Also, pages marked with ⚒ needs some extra effort_
 
 ## Before install
 
