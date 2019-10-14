@@ -130,6 +130,10 @@ You can later [[tune your Biocache UI|Configuring-Biocache-UI]] to add some new 
 
 Next you can expose in a [[menu of the regions service|Configuring-Regions]] the sampled polygon layers.
 
+### Configure the Spatial Portal
+
+In a similar way you configure Biocache UI you can [[configure the Spatial Portal|Configuring-the-Spatial-Portal]] with your menus, etc.
+
 ## Any problem?
 
 Have a look to our [[troubleshooting]] page, and if it's not enough, try to [[search for support|LA-Netiquette.-Asking-the-smart-way]].
