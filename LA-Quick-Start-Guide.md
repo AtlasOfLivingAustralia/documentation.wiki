@@ -120,8 +120,7 @@ We'll add some [[basic layers|Adding Layers]] in order to use them later with yo
 
 ### Data management
 
-TODO
-
+You can [[sample and index|Sample-And-Index]] data against the layers created in the previous step.
 
 ## Any problem?
 
