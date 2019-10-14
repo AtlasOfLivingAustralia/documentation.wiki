@@ -132,7 +132,7 @@ Next you can expose in a [[menu of the regions service|Configuring-Regions]] the
 
 ### Configure the Spatial Portal
 
-In a similar way you configure Biocache UI you can [[configure the Spatial Portal|Configuring-the-Spatial-Portal]] with your menus, etc.
+In a similar way you [[configured Biocache UI|Configuring-Biocache-UI]] you can [[configure the Spatial Portal|Configuring-the-Spatial-Portal]] with your menus, skin, etc.
 
 ## Any problem?
 
