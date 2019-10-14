@@ -9,13 +9,13 @@ We'll sample and raster data against some [[added layers|Adding-Layers]].
     1. You can do this by connecting with ssh to the livingatlas-demo server you are using and issue command `biocache config | grep -e ".*layers.*url"`
 3. Load a DwCA into the collectory. If you are just testing, please choose a small dataset (<50k records) just for speed, preferably Mammals (as this affects a later step of the documentation with taxonomy).
     1. For IPT users:
-        1. Start here: [http://demo.l-a.site/collectory/admin/](http://demo.l-a.site/collectory/admin/)
+        1. Start here: [http://collectory.l-a.site/admin/](http://collectory.l-a.site/admin/)
         2. Create a data provider and point at IPT instance by setting website URL to IPT URL e.g. [https://ipt.gbif.es](https://ipt.gbif.es)
         3. Click “Update data resources” button
         4. Note: check the unique fields. Typical values are `catalogNumber` or `occurrenceID`. The default is `catalogNumber`
         5. Find a UID e.g. ´dr123´ to load
     2. For Non-IPT users:
-        1. Start here: [http://demo.l-a.site/collectory/admin/](http://demo.l-a.site/collectory/admin/)
+        1. Start here: [http://collectory.l-a.site/admin/](http://collectory.l-a.site/admin/)
         2. Create a data resource
         3. Upload your DwCA
         4. Note: check the unique fields. Typical values are `catalogNumber` or `occurrenceID`. The default is `catalogNumber`
@@ -28,9 +28,9 @@ We'll sample and raster data against some [[added layers|Adding-Layers]].
 6. Sampling - Use the command `biocache sample -dr dr123`
 7. Indexing - Use the command `biocache index -dr dr123`
 8. Test the indexing was successful by:
-    1. Viewing the SOLR admin console: [http://demo.l-a.site:8983](http://demo.l-a.site:8983) See [[solr admin interface|Secure-your-LA-infrastructure#protect-you-solr-admin-interface]] to tips to access this.
+    1. Viewing the SOLR admin console: [http://index.l-a.site:8983](http://index.l-a.site:8983) See [[solr admin interface|Secure-your-LA-infrastructure#protect-you-solr-admin-interface]] to tips to access this.
     2. View the results in biocache services
-        1. [http://demo.l-a.site/biocache-service/occurrences/search?q=*:*](http://demo.l-a.site/biocache-service/occurrences/search?q=*:*)
+        1. [http://biocache.l-a.site/occurrences/search?q=*:*](http://biocache.l-a.site/occurrences/search?q=*:*)
     3. Test with an Area Report in the Spatial Portal
         1. Search for Gazetteer Polygon e.g. “Queensland”
         2. Tools > Area Report - and follow wizard
