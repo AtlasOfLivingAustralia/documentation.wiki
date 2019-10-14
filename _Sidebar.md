@@ -38,7 +38,7 @@
     * [[Image Service|Image-service]]
 * Demonstration portal
     * [[Requirements|Requirements]]
-    * [[Installation|Installation]]
+    * [[Installation of ala-demo|Installation-of-ala-demo]]
 * Data management in ALA Architecture
     * [[Resume|Resume]]
     * [[Vocabulary in ALA|Vocabulary-ALA]]
