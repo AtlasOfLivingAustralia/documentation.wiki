@@ -36,7 +36,7 @@ If you rerun your ansible installation several times, use `--skip-tags nameindex
 
 ### Secure your LA platform
 
-Your can find in this wiki some basic recommendations to [[secure your LA infrastructure|Secure-your-LA-infrastructure]]. Take special attention to your [[solr admin interface|Secure-your-LA-infrastructure#solr-admin-with-apache]].
+Your can find in this wiki some basic recommendations to [[secure your LA infrastructure|Secure-your-LA-infrastructure]]. Take special attention to your [[solr admin interface|Secure-your-LA-infrastructure#protect-you-solr-admin-interface]].
 
 Take into account that if you don't enable CAS your admin web areas probably are open [[secure your admin areas|Basic-Auth-in-your-LA-node-without-CAS]]. So maybe you should take some additional security step while you deploy your node initially.
 
@@ -53,6 +53,11 @@ If these basic services are not running correctly, other depending modules will 
 Probably one of the first things you wanna do is to [[style your LA modules|Styling-the-web-app]] with your branding.
 
 The `ala-demo` playbook and the LA ansible generator installs for you some basic branding to start with in `/srv/yourdomain.org/www`. But you can get more information in the previous link.
+
+### Logger basic configuration
+
+You should whitelist your IPs in the logger admin interface to allow correct log recollection from that IPs.
+This is done in "Admin > Remote Addresses", that is `/admin/remoteAddress` URL.
 
 ### Enable CAS and https
 
@@ -81,6 +86,33 @@ This is important also because there are [some references to the national node i
 
 ## Usage of your LA modules
 
+### Urls of your LA node
+
+Imagine that your domain is something like `https://l-a.site` and you are using `subdomains.l-a.site` for each LA module. Depending on the modules you configured these are the main urls for that modules:
+
+- Collections: `https://collections.l-a.site`
+- Collections administration: `https://collections.l-a.site/admin`
+- Biocache (occurrences): `https://biocache.l-a.site`
+- Biocache administration: `https://biocache.l-a.site/admin`
+- Biocache webservice: `https://biocache-ws.l-a.site`
+- Species: `https://species.l-a.site`
+- Species webservice: `https://species-ws.l-a.site`
+- Species webservice administration: `https://species-ws.l-a.site/admin`
+- SOLR non-public web interface: `http://index.l-a.site:8983` See [[solr admin interface|Secure-your-LA-infrastructure#protect-you-solr-admin-interface]] to tips to access this.
+- CAS Auth system: `https://auth.l-a.site/cas`
+- User details: `https://auth.l-a.site/userdetails`
+- User details administration: `https://auth.l-a.site/userdetails/admin`
+- Apikey management: `https://auth.l-a.site/apikey/`
+- CAS management administration: `https://auth.l-a.site/cas-management/`
+- Logger: `https://logger.l-a.site/`
+- Logger administration: `https://logger.l-a.site/admin`
+- Species list: `https://lists.l-a.site`
+- Species list administration: `https://lists.l-a.site/admin`
+- Regions: `https://regions.l-a.site`
+- Regions administration: `https://regions.l-a.site/alaAdmin`
+- Spatial: `https://spatial.l-a.site`
+- Spatial Webservice: `https://spatial.l-a.site/ws`
+- Spatial Geoserver: `https://spatial.l-a.site/geoserver/`
 
 ### Spatial service
 
