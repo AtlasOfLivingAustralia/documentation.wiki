@@ -10,7 +10,7 @@ Before start take into account the LA [[infrastructure requirements]].
 
 Also it's interesting to study other portals infrastructure to plan yours. See this wiki sidebar for other portals info.
 
-Take into account some basic and recommended tasks [[before start your LA installation|Before-Start-Your-LA-Installation]] to make all this process straightforward, like to choose [[which domain your LA platform will use|Before-Start-Your-LA-Installation#domain-or-subdomains-to-use]], how to access to your servers, etc.
+Take into account some basic and recommended tasks [[before start your LA installation|Before-Start-Your-LA-Installation]] to make all this process straightforward, like to choose [[which domain your LA platform will use|Before-Start-Your-LA-Installation#domain-or-subdomains-to-use]], configure your DNS (or not), how to access to your servers, etc.
 
 ### Need an initial extra help?
 
@@ -81,9 +81,15 @@ This is important also because there are [some references to the national node i
 
 ## Usage of your LA modules
 
+
+### Spatial service
+
+Add some [[basic layers|Adding Layers]] in order to use later with your data and other modules (like `regions`).
+
 ### Data management
 
 TODO
+
 
 ## Any problem?
 
