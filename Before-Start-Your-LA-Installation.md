@@ -18,7 +18,11 @@ To take into account when configuring each module.
 
 We have some test domain (`https://l-a.site`) to testing, demos, etc. If you need to use it for your demo,  just ask. The idea is to use a small subdomain for each national portal demo (`https://es.l-a.site`, `https://tz.l-a.site`).
 
-## Not using a real or definitive domain
+## DNS
+
+Configure your DNS for your domain and subdomains and your new servers IPS or:
+
+## Not using a real or definitive domain?
 
 If for some reason, you are not yet using your definitive domain, or the DNS it's not configured well, you can configure you [Host file](https://en.wikipedia.org/wiki/Hosts_(file)) instead. For instance, add entries in `/etc/hosts` on your computer for your servers:
 
