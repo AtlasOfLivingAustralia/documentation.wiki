@@ -1,8 +1,24 @@
 ## Intro
 
+_As you can see this is a work in progress page. Also, pages marked with ⚒ needs some extra effort_
+
 This document tries to explain a quick way to start deploying and using a new Living Atlas (LA) platform.
 
-_As you can see this is a work in progress page. Also, pages marked with ⚒ needs some extra effort_
+The LA is basically a great big data cube.
+
+The LA uses names as a way of indexing this cube so that users can structure data according to taxonomy (e.g.: I only want records from the family `Cassidini`). This is done with the (`BIE`) module and name matching indexes with your own taxonomies.
+
+The `biocache` holds occurrence records – this animal/plant was seen here, at this time, by this person, what, where, when and who. The information in the `biocache` is indexed by a `solr` index, which allows people to search the `biocache` for things they are interested in.
+
+The name matching index contains a taxonomy suitable for `processing`. The supplied information in every occurrence record in the `biocache` is matched against the name matching index and the occurrence record is annotated with things like the matched name, higher taxonomy, quality of match etc. The link between the name matching index and the `biocache` is the `taxonID` or `guid`, which gives a unique identifier for each species, suitable for indexing in `solr`.
+
+The `BIE` holds organising information – this species, this dataset, this locality, this region, this webpage. A person can search the `BIE` as a first entry point into the LA and get back a number of references to things that might be of interest. In particular, the `BIE` holds species and taxonomy information. It also holds references to, more or less, anything that can be used to search the `biocache`.
+
+The `collectory` holds metadata about the datasets, data providers, collections and institutions the provide data to the `biocache`. The metadata particularly holds a description, URLs, contact information and licencing and copyright information. As well as datasets, it can also hold metadata about things like webpages, lists of species, etc.
+
+The basic use of a LA platform is that a user goes to the `BIE` and types in a name. The `BIE` will search for the name and give the user a set of options. The user can then click on the link that is closest to what they want. If that link is a species (or genus etc.) page then the user can ask to be shown all the records in the `biocache` which match the `taxonID`.
+
+But a user can search occurrences by institutions, collections, sub-collections, regions, species lists, spatial queries, etc.
 
 ## Before install
 
@@ -133,6 +149,10 @@ Next you can expose in a [[menu of the regions service|Configuring-Regions]] the
 ### Configure the Spatial Portal
 
 In a similar way you [[configured Biocache UI|Configuring-Biocache-UI]] you can [[configure the Spatial Portal|Configuring-the-Spatial-Portal]] with your menus, skin, etc.
+
+### Build a name index
+
+In the [[Guide to Getting Names into the ALA|A-Guide-to-Getting-Names-into-the-ALA]] your will get a detailed information about name indexing. And [here](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Name-indexer) a more simple example.
 
 ## Any problem?
 
