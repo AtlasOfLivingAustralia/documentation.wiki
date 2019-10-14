@@ -1,8 +1,10 @@
-## Intro
+## Introduction
 
 _As you can see this is a work in progress page. Also, pages marked with ⚒ needs some extra effort_
 
 This document tries to explain a quick way to start deploying and using a new Living Atlas (LA) platform.
+
+## Basic introduction to LA
 
 The LA is basically a great big data cube.
 
