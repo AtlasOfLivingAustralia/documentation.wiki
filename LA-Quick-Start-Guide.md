@@ -122,6 +122,10 @@ We'll add some [[basic layers|Adding Layers]] in order to use them later with yo
 
 You can [[sample and index|Sample-And-Index]] data against the layers created in the previous step.
 
+### Configure your Biocache UI
+
+You can later [[tune your Biocache UI|Configuring-Biocache-UI]] to add some new menus, charts, etc.
+
 ## Any problem?
 
 Have a look to our [[troubleshooting]] page, and if it's not enough, try to [[search for support|LA-Netiquette.-Asking-the-smart-way]].
