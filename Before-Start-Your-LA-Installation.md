@@ -27,9 +27,9 @@ Configure your DNS for your domain and subdomains and your new servers IPS or:
 If for some reason, you are not yet using your definitive domain, or the DNS it's not configured well, you can configure you [Host file](https://en.wikipedia.org/wiki/Hosts_(file)) instead. For instance, add entries in `/etc/hosts` on your computer for your servers:
 
 ```
-123.123.123.123	spatial.livingatlas.org
-123.123.123.124	demo.livingatlas.org
-123.123.123.124	collectory.livingatlas.org
+123.123.123.123	l-a.site
+123.123.123.124	spatial.l-a.site
+123.123.123.125	collectory.l-a.site
 ```
 
 You should add this entries also in your`/etc/hosts` of your virtual servers so they can see each other, `demo` resolves `spatial` and vice-versa.
@@ -56,21 +56,15 @@ You can check your access from your launch server with something like `ssh ubunt
 
 #### .ssh/config
 
-You can configure `.ssh/config` to easy access to your server and subdomains. An example from "Wakanda" node:
+You can configure `.ssh/config` to easy access to your server and subdomains. An example from some "l-a.site" domain:
 
 ```
-Host bie.living-atlas.wk        biocache-ws.living-atlas.wk        biocache.living-atlas.wk   collectory.living-atlas.wk core.living-atlas.wk    images.living-atlas.wk     lists.living-atlas.wk      logger.living-atlas.wk     regions.living-atlas.wk    solr.living-atlas.wk
-IdentityFile ~/.ssh/biodivatlas_nopass
+Host l-a.site bie.l-a.site biocache-ws.l-a.site biocache.l-a.site collectory.l-a.site images.l-a.sitei lists.l-a.site logger.l-a.site regions.l-a.site index.l-a.site
+IdentityFile ~/.ssh/some_key
 user ubuntu
 
-Host spatial.living-atlas.wk auth.living-atlas.wk
-IdentityFile ~/.ssh/biodivatlas_nopass
-user ubuntu
-
-Host la-demo-1.gbif.wk 
-HostName 10.20.20.117
-#ProxyJump ubuntu@camaleon.gbif.wk:22
-IdentityFile ~/.ssh/datos-gbif.pem
+Host spatial.l-a.site auth.l-a.site
+IdentityFile ~/.ssh/some_key
 user ubuntu
 ```
 
@@ -81,7 +75,7 @@ If you using real DNS domains and/or subdomains check that your VMs has correct 
 If not, you will have to configure your [/etc/hosts](https://en.wikipedia.org/wiki/Hosts_(file)) in your local machine, and in your test VMs with the test hostname and address, like:
 
 ```
-88.99.95.59   tanbif.or.tz collectory.tanbif.or.tz records.tanbif.or.tz biocache.tanbif.or.tz images.tanbif.or.tz lists.tanbif.or.tz regions.tanbif.or.tz spatial.tanbif.or.tz auth.tanbif.or.tz 
+123.123.123.123   tanbif.or.tz collectory.tanbif.or.tz records.tanbif.or.tz biocache.tanbif.or.tz images.tanbif.or.tz lists.tanbif.or.tz regions.tanbif.or.tz spatial.tanbif.or.tz auth.tanbif.or.tz 
 ```
 
 ### Cassandra hostname
