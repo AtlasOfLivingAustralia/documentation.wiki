@@ -13,7 +13,8 @@
     * [[LA Netiquette. Asking the smart way]]
     * [[Troubleshooting]]
 * Portals in production
-    * [[LA Nodes and Components|LA-Nodes-and-Components]]
+    * [[LA Nodes and Modules|LA-Nodes-and-Components]]
+    * [[LA Nodes and Versions|Components-Versioning]]
     * [[Atlas of Living Australia|ALA-production-environment]]  
     * [[BioAtlas Sweden|BioAtlas-Sweden-production-environment]]
     * [[Canadensys|Canadensys-production-environment]]
