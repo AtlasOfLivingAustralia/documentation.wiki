@@ -56,6 +56,14 @@ apt install ala-cas-5
 service ala-cas-5 status
 ```
 
+## Testing ala-i18n package
+
+A new package following [this proposal](https://github.com/living-atlases/ala-i18n).
+```
+apt install ala-i18n
+dpkg -L ala-i18n
+```
+
 ## Testing Removing
 ```
 apt remove ala-image ala-collectory
