@@ -54,9 +54,9 @@ ubuntu ALL=(ALL) NOPASSWD:ALL
 
 You can check your access from your launch server with something like `ssh ubuntu@yourServer sudo ls /etc`.
 
-#### .ssh/config
+#### ~/.ssh/config
 
-You can configure `.ssh/config` to easy access to your server and subdomains. An example from some "l-a.site" domain:
+You can configure `~/.ssh/config` to easy access to your server and subdomains. An example from some "l-a.site" domain:
 
 ```
 Host l-a.site bie.l-a.site biocache-ws.l-a.site biocache.l-a.site collectory.l-a.site images.l-a.sitei lists.l-a.site logger.l-a.site regions.l-a.site index.l-a.site
