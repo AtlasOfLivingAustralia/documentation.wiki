@@ -82,7 +82,7 @@ If not, you will have to configure your [/etc/hosts](https://en.wikipedia.org/wi
 
 Verify that the cassandra VM hostname match the hostname you will selected for biocache-db in your ansible inventory to prevent [cassandra start failures](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Troubleshooting#cassandra-does-not-start).
 
-## Sorl limits
+## Solr limits
 
 Edit your future solr server and set in `/etc/security/limits.conf` some correct limits like:
 ```
