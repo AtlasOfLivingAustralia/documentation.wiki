@@ -92,3 +92,6 @@ solr hard nproc 65535
 solr soft nproc 65535
 ```
 
+## Cassandra optimizations
+
+Also if you are deploying a production site, take into account these [other limits and production tips for cassandra](https://docs.datastax.com/en/dse/5.1/dse-admin/datastax_enterprise/config/configRecommendedSettings.html).
