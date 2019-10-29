@@ -121,7 +121,7 @@ and we set the record consumers
 
 ## Testing
 
-Your can check if some institution and collection well mapped:
+Your can check if some institution and collection well mapped (*):
 
 `https://collections.ala.org.au/ws/lookup/inst/<institutionCode>/coll/<collectionCode>`
 
@@ -129,9 +129,13 @@ For instance:
 
 https://colecciones.gbif.es/lookup/inst/IEOCA/coll/IEO
 
-And via the ws, in our example (can be CAS protected, but find the similar URL for your dr):
+And via the ws check the `linkedRecordConsumers`, in our example:
 
 https://colecciones.gbif.es/ws/dataResource/dr684
+
+And `recordsProviderMapping` in:
+
+https://colecciones.gbif.es/ws/collection/co245
 
 ```json
 {
@@ -160,3 +164,5 @@ https://colecciones.gbif.es/ws/dataResource/dr684
 ```
 
 Also [this simple non-official util](https://gist.github.com/vjrj/c8edfc91145907e9e54f68009c4ec5d7) helps to check data mappings in the collectory.
+
+(*) **Note**: If you use chrome, check [this extension](https://github.com/callumlocke/json-formatter) or similar to visualize well `json` pages. Firefox do this well out of the box.
