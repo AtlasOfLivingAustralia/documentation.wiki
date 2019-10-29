@@ -1,3 +1,28 @@
+* [Introduction](#introduction)
+* [Basic introduction to LA](#basic-introduction-to-la)
+* [Before install](#before-install)
+   * [Need an initial extra help?](#need-an-initial-extra-help)
+* [Install](#install)
+   * [Additional recommendation](#additional-recommendation)
+* [Post-install](#post-install)
+   * [Secure your LA platform](#secure-your-la-platform)
+   * [Verify all basic services are up and running](#verify-all-basic-services-are-up-and-running)
+   * [Styling the LA modules](#styling-the-la-modules)
+   * [Logger basic configuration](#logger-basic-configuration)
+   * [Enable CAS and https](#enable-cas-and-https)
+   * [Backup of your platform and version control of your configurations](#backup-of-your-platform-and-version-control-of-your-configurations)
+   * [Localize the software to your local language/s](#localize-the-software-to-your-local-languages)
+* [Usage of your LA modules](#usage-of-your-la-modules)
+   * [Urls of your LA node](#urls-of-your-la-node)
+   * [Spatial service](#spatial-service)
+   * [Data management](#data-management)
+   * [Configure your Biocache UI](#configure-your-biocache-ui)
+   * [Configure your Regions](#configure-your-regions)
+   * [Configure the Spatial Portal](#configure-the-spatial-portal)
+   * [Build a name index](#build-a-name-index)
+* [Any problem?](#any-problem)
+   * [Other useful links](#other-useful-links)
+
 ## Introduction
 
 _As you can see this is a work in progress page. Also, pages marked with ⚒ needs some extra effort_
