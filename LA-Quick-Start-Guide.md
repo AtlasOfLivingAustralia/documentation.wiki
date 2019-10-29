@@ -138,7 +138,8 @@ We'll add some [[basic layers|Adding Layers]] in order to use them later with yo
 
 ### Data management
 
-You can [[sample and index|Sample-And-Index]] data against the layers created in the previous step.
+You can [[sample and index|Sample-And-Index]] data against the layers created in the previous step. And [map your dataResource occurrences](
+https://github.com/AtlasOfLivingAustralia/documentation/wiki/Data-mappings) to their collectory institutions and collections.
 
 ### Configure your Biocache UI
 
