@@ -84,6 +84,7 @@ Don’t forget to go back to the dataResource page to fill in the record consume
 ## Example
 
 Lets use this dataResource as example:
+
 https://colecciones.gbif.es/public/show/dr684
 
 Getting the codes:
@@ -98,15 +99,19 @@ IEO
 ```
 
 So in:
+
 https://colecciones.gbif.es/providerCode/list?offset=0&max=100
+
 we look for `IEOCA` and `IEO` if they don't exist we create it.
 
 Now the provider map:
+
 https://colecciones.gbif.es/providerMap/list?sort=id&max=100&offset=0&order=desc
 
 ![provider map](/AtlasOfLivingAustralia/documentation/wiki/img/providerMap.png)
 
 Later we go to the collectory data resource, in our example:
+
 https://colecciones.gbif.es/dataResource/show/dr684
 
 and we set the record consumers
@@ -121,6 +126,7 @@ Your can check if some institution and collection well mapped:
 `https://collections.ala.org.au/ws/lookup/inst/<institutionCode>/coll/<collectionCode>`
 
 For instance:
+
 https://colecciones.gbif.es/lookup/inst/IEOCA/coll/IEO
 
 And via the ws, in our example (can be CAS protected, but find the similar URL for your dr):
@@ -139,7 +145,6 @@ https://colecciones.gbif.es/ws/dataResource/dr684
   "uri": "https://colecciones.gbif.es/ws/institution/in105",
   "uid": "in105"
 },
-(...)
 "linkedRecordConsumers": [
 {
   "name": "Colección de fauna marina del Centro Oceanográfico de Canarias",
