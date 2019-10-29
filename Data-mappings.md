@@ -119,7 +119,7 @@ and we set the record consumers
 ![record consumers](/AtlasOfLivingAustralia/documentation/wiki/img/recordConsumers.png)
 
 
-## Tesing
+## Testing
 
 Your can check if some institution and collection well mapped:
 
