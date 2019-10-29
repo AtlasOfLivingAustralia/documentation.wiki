@@ -1,6 +1,6 @@
 ## Introduction
 
-Do you find that some institution and/or collection in you collectory don't have the correct occurrencies records associated after an igestion? We try to explain here how to map institution and collections codes in our DwC-A occurrences files to institutions and collections in a collectory service, so correct records number are associated to them in that service.
+Do you find that some institution and/or collection in you collectory don't have the correct occurrences records associated after an ingestion? We try to explain here how to map institution and collections codes in our DwC-A occurrences files to institutions and collections in a collectory service, so correct records number are associated to them in that service.
 
 For this we have to map the `institutionCode` and `collectionCode` values in our DwC-A dataset, with a equivalent institutions and collections via ther acronyms.
 
@@ -28,16 +28,16 @@ __IMPORTANT :__ works with resources having a number of occurrences lower than t
 export INST_IDX=3
 export COLL_IDX=4
 echo "Institution codes:"
-cat occurrence.txt | tail -n +2 | awk -F"^I" -v a="$INST_IDX" '{print $a}' | sort | uniq
+cat occurrence.txt | tail -n +2 | awk -F"	" -v a="$INST_IDX" '{print $a}' | sort | uniq
 echo "Collection codes:"
-cat occurrence.txt | tail -n +2 | awk -F"^I" -v a="$COLL_IDX" '{print $a}' | sort | uniq
+cat occurrence.txt | tail -n +2 | awk -F"	" -v a="$COLL_IDX" '{print $a}' | sort | uniq
 ```
 
-The `-F` indicates the field separator so can be a tab (introduced in `bash` with `Ctlr-v + TAB`) a comma or whatever field separartor you are using.
+The `-F` indicates the field separator so can be a `TAB` (introduced in `bash` with `Ctlr-v + TAB`) a comma or whatever field separator you are using.
 
 ### Option 3: looking the logs during indexing
 
-If you have [logger warns](https://github.com/AtlasOfLivingAustralia/biocache-store/blob/e4e18e8897d815941c4ea2c0da9dd9d4c9ce880a/src/main/scala/au/org/ala/biocache/load/DwCALoader.scala#L357) enabled you can see the codes during a first reindexation, with lines like:
+If you have [logger warns](https://github.com/AtlasOfLivingAustralia/biocache-store/blob/e4e18e8897d815941c4ea2c0da9dd9d4c9ce880a/src/main/scala/au/org/ala/biocache/load/DwCALoader.scala#L357) enabled you can see the codes during a first re-index, with lines like:
 ```
 INFO : [DataLoader] - The current institution codes for the data resource
 
@@ -49,9 +49,9 @@ And you can use this codes in the collectory (see below) and do later a reindex.
 
 ## STEP 2: Creating the mapping (if does not exist yet)
 
-Now you know the `institutionCode`s and `collectionCode`s we have to map it in our collectory.
+Now you know the several `institutionCode` and `collectionCode` we have to map them in our collectory.
 
-If the specific providerCodes do not exist, enter them using “Manage provider code” page :
+If the specific provider codes do not exist, enter them using “Manage provider code” page:
 
 `https://URL_to_your_LA_portal/providerCode/list`
 
@@ -59,7 +59,7 @@ To don't have to use the pagination you can type something like:
 
 `https://URL_to_your_LA_portal/providerCode/list?offset=0&max=100`
 
-Create the provider map between the data resource, the institution and/or the collection in the following page :
+Create the provider map between the data resource, the institution and/or the collection in the following page:
 
 `https://URL_to_your_LA_portal/providerMap/list`
 
@@ -67,9 +67,9 @@ Same here, you can get a bigger list with:
 
 `https://URL_to_your_LA_portal/providerMap/list?sort=id&max=100&offset=0&order=asc`
 
-## Create the institution and/or collection (if does not exist), and set up the record consumers
+## Create the institution and/or collection (if does not exist), and set up the record consumers in the dataResource
 
-Fill in the metadata for the newly created dataresource.
+Fill in the metadata for the newly created dataResource.
 
 If the dataResource is a link to a collection :
 - if it doesn’t exist :  create the collection page.
@@ -91,9 +91,9 @@ Getting the codes:
 ```
 $ export INST_IDX=5
 $ export COLL_IDX=6
-$ cat occurrence.txt | tail -n +2 | awk -F"  " -v a="$INST_IDX" '{print $a}' | sort | uniq
+$ cat occurrence.txt | tail -n +2 | awk -F"	" -v a="$INST_IDX" '{print $a}' | sort | uniq
 IEOCA
-$ cat occurrence.txt | tail -n +2 | awk -F"  " -v a="$COLL_IDX" '{print $a}' | sort | uniq
+$ cat occurrence.txt | tail -n +2 | awk -F"	" -v a="$COLL_IDX" '{print $a}' | sort | uniq
 IEO
 ```
 
@@ -114,7 +114,7 @@ and we set the record consumers
 ![record consumers](/AtlasOfLivingAustralia/documentation/wiki/img/recordConsumers.png)
 
 
-## Verifications
+## Tesing
 
 Your can check if some institution and collection well mapped:
 
@@ -123,7 +123,7 @@ Your can check if some institution and collection well mapped:
 For instance:
 https://colecciones.gbif.es/lookup/inst/IEOCA/coll/IEO
 
-And via the ws, in our example:
+And via the ws, in our example (can be CAS protected, but find the similar URL for your dr):
 
 https://colecciones.gbif.es/ws/dataResource/dr684
 
