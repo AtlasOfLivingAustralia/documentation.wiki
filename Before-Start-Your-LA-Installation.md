@@ -22,14 +22,15 @@ We have some test domain (`https://l-a.site`) to testing, demos, etc. If you nee
 
 Configure your DNS for your domain and subdomains and your new servers IPS or:
 
-## Not using a real or definitive domain?
+## Faking DNS
 
-If for some reason, you are not yet using your definitive domain, or the DNS it's not configured well, you can configure you [Host file](https://en.wikipedia.org/wiki/Hosts_(file)) instead. For instance, add entries in `/etc/hosts` on your computer for your servers:
+If for some reason, you are not yet using your definitive domain, or the DNS it's not configured well, or you want to use some real production DNS but in a test machine, you can configure your [Host file](https://en.wikipedia.org/wiki/Hosts_(file)) instead. For instance, add entries in `/etc/hosts` on your computer for your servers:
 
 ```
 123.123.123.123	l-a.site
 123.123.123.124	spatial.l-a.site
 123.123.123.125	collectory.l-a.site
+123.123.123.126	data.canadensys.net
 ```
 
 You should add this entries also in your`/etc/hosts` of your virtual servers so they can see each other, `demo` resolves `spatial` and vice-versa.
