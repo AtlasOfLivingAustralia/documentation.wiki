@@ -22,7 +22,7 @@ We have some test domain (`https://l-a.site`) to testing, demos, etc. If you nee
 
 Configure your DNS for your domain and subdomains and your new servers IPS or:
 
-## Faking DNS
+## Fake DNS calls
 
 If for some reason, you are not yet using your definitive domain, or the DNS it's not configured well, or you want to use some real production DNS but in a test machine, you can configure your [Host file](https://en.wikipedia.org/wiki/Hosts_(file)) instead. For instance, add entries in `/etc/hosts` on your computer for your servers:
 
