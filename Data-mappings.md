@@ -67,7 +67,7 @@ Same here, you can get a bigger list with:
 
 `https://URL_to_your_LA_portal/providerMap/list?sort=id&max=100&offset=0&order=asc`
 
-## Create the institution and/or collection (if does not exist), and set up the record consumers in the dataResource
+## STEP 3: Create the institution and/or collection (if does not exist), and set up the record consumers in the dataResource
 
 Fill in the metadata for the newly created dataResource.
 
