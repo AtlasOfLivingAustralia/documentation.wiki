@@ -53,7 +53,11 @@ ubuntu ALL=(ALL) NOPASSWD:ALL
 
 #### testing
 
-You can check your access from your launch server with something like `ssh ubuntu@yourServer sudo ls /etc`.
+You can check your access from your launch server with something like:
+
+```
+ssh ubuntu@yourServer sudo ls /etc
+```
 
 #### ~/.ssh/config
 
