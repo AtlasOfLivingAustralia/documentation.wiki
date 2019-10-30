@@ -10,7 +10,7 @@ So first of all we need to know these code values.
 
 There are several ways to obtain them:
 
-### Option 1: using a spreadsheet (_solution use on GBIF France portal_)
+### Option 1: Using a spreadsheet (_solution use on GBIF France portal_)
 
 - Download the DwC-A in local
 - Open the resource file using Excel
@@ -20,7 +20,7 @@ There are several ways to obtain them:
 
 __IMPORTANT :__ works with resources having a number of occurrences lower than the maximum number of lines in Excel (around 1 million)
 
-### Option 2: using the command line
+### Option 2: Using the command line
 
 ```
 # Imagine that the institutionCode is in the 3rd column and collectionCode in the 4th
@@ -35,7 +35,7 @@ cat occurrence.txt | tail -n +2 | awk -F"	" -v a="$COLL_IDX" '{print $a}' | sort
 
 The `-F` indicates the field separator so can be a `TAB` (introduced in `bash` with `Ctlr-v + TAB`) a comma or whatever field separator you are using.
 
-### Option 3: looking the logs during indexing
+### Option 3: Looking the logs during indexing
 
 If you have [logger warns](https://github.com/AtlasOfLivingAustralia/biocache-store/blob/e4e18e8897d815941c4ea2c0da9dd9d4c9ce880a/src/main/scala/au/org/ala/biocache/load/DwCALoader.scala#L357) enabled you can see the codes during a first re-index, with lines like:
 ```
