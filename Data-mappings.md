@@ -56,11 +56,11 @@ INFO : [DataLoader] - The current collection codes for the data resource
 
 - Create LA Institutions that correspond to the institutionCode Provider Values found in STEP 1 above.
 
-https://collectory.URL_to_your_LA_portal/institution/list
+`https://collectory.URL_to_your_LA_portal/institution/list`
 
 - Create LA Collections that correspond to the collectionCode Providers values found in STEP 1 above.
 
-https://collectory.URL_to_your_LA_portal/collection/list
+`https://collectory.URL_to_your_LA_portal/collection/list`
 
 ## STEP 3: Add Provider Codes and Map Provider Codes in your LA Collectory
 
@@ -102,11 +102,11 @@ You should see a list of available LA Institutions. Drag Institution(s) into the
 
 ## STEP 5: Re-process and re-index in biocache
 
-biocache process -dr drXXX
-biocache index -dr drXXX
+`biocache process -dr drXXX`
+`biocache index -dr drXXX`
 
 Or
-biocache ingest -dr drXXX
+`biocache ingest -dr drXXX`
 
 
 ## Example
