@@ -1,22 +1,29 @@
 ## Introduction
 
-Do you find that some institution and/or collection in you collectory don't have the correct occurrences records associated after an ingestion? We try to explain here how to map institution and collections codes in our DwC-A occurrences files to institutions and collections in a collectory service, so correct records number are associated to them in that service.
+Data mappings link Institutions and/or Collections in your LA Collectory with DwC-A institutionCode and collectionCode values in Occurrence records so that Data Resources are linked with their respective LA entities when ingested by biocache. We explain here how to map institutionCode and collectionCode in our DwC-A occurrences files to Institutions and Collections in the LA Collectory service, so that records and counts are associated with them in the Collectory service.
 
-For this we have to map the `institutionCode` and `collectionCode` values in our DwC-A dataset, with a equivalent institutions and collections via ther acronyms.
+To form these links we map `institutionCode` and `collectionCode` acronym values in our DwC-A dataset with their equivalent Collections and Institutions in the LA Collectory.
 
-## STEP 1: Looking for the provider codes (institution/collections codes)
+NOTE: Here, we refer to Institutions and Collections collectively as ‘Providers’, which are not the same as and should not be confused with LA ‘dataProviders’.
 
-So first of all we need to know these code values.
+Overview:
+#1 Create LA Provider Codes from Provider values in incoming DwC-A datasets
+#2 Create target LA Providers (Institutions and Collections having UIDs in your LA)
+#3 Map incoming Provider Codes to target LA Providers using LA Provider Maps
+#4 Flag target LA Providers as Record Consumers in LA Data Resources
+#5 Process/Index LA Data Resource in biocache
 
-There are several ways to obtain them:
+## STEP 1: Find DwC-A Provider Values (institutionCode and collectionCode) in occurrence datatset
+
+To create the Provider Map below, we first need to know what Provider values are in the incoming datasets. These values do not necessarily map to values in the LA Collectory, and biocache doesn't automatically detect them even if they are the same.
+
+There are several ways to obtain a list of acronyms to be added as LA Provider Codes:
 
 ### Option 1: Using a spreadsheet (_solution use on GBIF France portal_)
 
-- Download the DwC-A in local
-- Open the resource file using Excel
-- Add filters to the file
-- Go to `institutionCode` and `collectionCode`
-- Click on the column name for knowing the different codes used by this dataset
+- Download occurrence DwC-A to a local file
+- Open the file using Excel
+- Get unique values from columns `institutionCode` and `collectionCode`
 
 __IMPORTANT :__ works with resources having a number of occurrences lower than the maximum number of lines in Excel (around 1 million)
 
@@ -28,14 +35,14 @@ __IMPORTANT :__ works with resources having a number of occurrences lower than t
 export INST_IDX=3
 export COLL_IDX=4
 echo "Institution codes:"
-cat occurrence.txt | tail -n +2 | awk -F"	" -v a="$INST_IDX" '{print $a}' | sort | uniq
+cat occurrence.txt | tail -n +2 | awk -F"    " -v a="$INST_IDX" '{print $a}' | sort | uniq
 echo "Collection codes:"
-cat occurrence.txt | tail -n +2 | awk -F"	" -v a="$COLL_IDX" '{print $a}' | sort | uniq
+cat occurrence.txt | tail -n +2 | awk -F"    " -v a="$COLL_IDX" '{print $a}' | sort | uniq
 ```
 
 The `-F` indicates the field separator so can be a `TAB` (introduced in `bash` with `Ctlr-v + TAB`) a comma or whatever field separator you are using.
 
-### Option 3: Looking the logs during indexing
+### Option 3: Looking at logs during biocache indexing
 
 If you have [logger warns](https://github.com/AtlasOfLivingAustralia/biocache-store/blob/e4e18e8897d815941c4ea2c0da9dd9d4c9ce880a/src/main/scala/au/org/ala/biocache/load/DwCALoader.scala#L357) enabled you can see the codes during a first re-index, with lines like:
 ```
@@ -44,42 +51,60 @@ INFO : [DataLoader] - The current institution codes for the data resource
 INFO : [DataLoader] - The current collection codes for the data resource
 ```
 
-And you can use this codes in the collectory (see below) and do later a reindex.
+
+## STEP 2: Create Institutions and/or Collections (if they do not exist)
+
+- Create LA Institutions that correspond to the institutionCode Provider Values found in STEP 1 above.
+
+- Create LA Collections that correspond to the collectionCode Providers values found in STEP 1 above.
 
 
-## STEP 2: Creating the mapping (if does not exist yet)
+## STEP 3: Add Provider Codes and Map Provider Codes in your LA Collectory
 
-Now you know the several `institutionCode` and `collectionCode` we have to map them in our collectory.
+Using the list of institutionCodes and collectionCodes found in STEP 1 above, we create those tokens as Provider Codes and map them with Provider Maps to entities having UIDs in our LA Collectory.
 
-If the specific provider codes do not exist, enter them using “Manage provider code” page:
+If the provider codes do not exist, enter them using “Manage provider codes” page:
 
-`https://URL_to_your_LA_portal/providerCode/list`
+`https://collectory.URL_to_your_LA_portal/providerCode/list`
 
-To don't have to use the pagination you can type something like:
+To avoid pagination and get a longer list, you can type something like:
 
-`https://URL_to_your_LA_portal/providerCode/list?offset=0&max=100`
+`https://collectory.URL_to_your_LA_portal/providerCode/list?offset=0&max=100`
 
-Create the provider map between the data resource, the institution and/or the collection in the following page:
+Using Provider Codes created above, show a list and create/update provider maps between LA Provider Codes and LA Institutions and/or Collections on the following pages:
 
-`https://URL_to_your_LA_portal/providerMap/list`
+`https://collectory.URL_to_your_LA_portal/providerMap/list`
 
-Same here, you can get a bigger list with:
+You can also get a longer list with:
 
-`https://URL_to_your_LA_portal/providerMap/list?sort=id&max=100&offset=0&order=asc`
+`https://collectory.URL_to_your_LA_portal/providerMap/list?sort=id&max=100&offset=0&order=asc`
 
-## STEP 3: Create the institution and/or collection (if does not exist), and set up the record consumers in the dataResource
 
-Fill in the metadata for the newly created dataResource.
+## STEP 4: Add Record Consumers for Data Resources
 
-If the dataResource is a link to a collection :
-- if it doesn’t exist :  create the collection page.
-- if it does exist : add the collection to the record consumer of this dataResource
+If you haven’t already (and before ingesting with biocache) create an LA Data Resource for the incoming dataset and configure it to enable Provider Map linking of data.
+
+If the dataResource is linked to a collection:
+
+- https://collectory.URL_to_your_LA/dataResource/editConsumers/drXXX?source=co
+
+You should see a list of available LA Collections. Drag Collection(s) into the ‘Record Consumers’ box. Update and verify.
 
 Link the dataResource to an institution :
-- if it doesn’t exist : create the institution page by filling in the metadata.
-- if it exists : add the institution to the record consumer of this dataResource.
 
-Don’t forget to go back to the dataResource page to fill in the record consumers if the collection or/and institution doesn’t exist.
+- https://collectory.URL_to_your_LA/dataResource/editConsumers/drXXX?source=in
+
+You should see a list of available LA Institutions. Drag Institution(s) into the ‘Record Consumers’ box. Update and verify.
+
+
+## STEP 5: Re-process and re-index in biocache
+
+biocache process -dr drXXX
+biocache index -dr drXXX
+
+Or
+biocache ingest -dr drXXX
+
 
 ## Example
 
@@ -92,9 +117,9 @@ Getting the codes:
 ```
 $ export INST_IDX=5
 $ export COLL_IDX=6
-$ cat occurrence.txt | tail -n +2 | awk -F"	" -v a="$INST_IDX" '{print $a}' | sort | uniq
+$ cat occurrence.txt | tail -n +2 | awk -F"    " -v a="$INST_IDX" '{print $a}' | sort | uniq
 IEOCA
-$ cat occurrence.txt | tail -n +2 | awk -F"	" -v a="$COLL_IDX" '{print $a}' | sort | uniq
+$ cat occurrence.txt | tail -n +2 | awk -F"    " -v a="$COLL_IDX" '{print $a}' | sort | uniq
 IEO
 ```
 
@@ -166,3 +191,5 @@ https://colecciones.gbif.es/ws/collection/co245
 Also [this simple non-official util](https://gist.github.com/vjrj/c8edfc91145907e9e54f68009c4ec5d7) helps to check data mappings in the collectory.
 
 (*) **Note**: If you use chrome, check [this extension](https://github.com/callumlocke/json-formatter) or similar to visualize well `json` pages. Firefox do this well out of the box.
+
+
