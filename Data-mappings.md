@@ -56,11 +56,11 @@ INFO : [DataLoader] - The current collection codes for the data resource
 
 - Create LA Institutions that correspond to the institutionCode Provider Values found in STEP 1 above.
 
-https://collectory.vtatlasoflife.org/institution/list
+https://collectory.URL_to_your_LA_portal/institution/list
 
 - Create LA Collections that correspond to the collectionCode Providers values found in STEP 1 above.
 
-https://collectory.vtatlasoflife.org/collection/list
+https://collectory.URL_to_your_LA_portal/collection/list
 
 ## STEP 3: Add Provider Codes and Map Provider Codes in your LA Collectory
 
