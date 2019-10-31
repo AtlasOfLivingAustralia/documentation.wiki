@@ -7,11 +7,11 @@ To form these links we map `institutionCode` and `collectionCode` acronym values
 NOTE: Here, we refer to Institutions and Collections collectively as ‘Providers’, which are not the same as and should not be confused with LA ‘dataProviders’.
 
 Overview:
-#1 Create LA Provider Codes from Provider values in incoming DwC-A datasets
-#2 Create target LA Providers (Institutions and Collections having UIDs in your LA)
-#3 Map incoming Provider Codes to target LA Providers using LA Provider Maps
-#4 Flag target LA Providers as Record Consumers in LA Data Resources
-#5 Process/Index LA Data Resource in biocache
+1. Create LA Provider Codes from Provider values in incoming DwC-A datasets
+2. Create target LA Providers (Institutions and Collections having UIDs in your LA)
+3. Map incoming Provider Codes to target LA Providers using LA Provider Maps
+4. Flag target LA Providers as Record Consumers in LA Data Resources
+5. Process/Index LA Data Resource in biocache
 
 ## STEP 1: Find DwC-A Provider Values (institutionCode and collectionCode) in occurrence datatset
 
