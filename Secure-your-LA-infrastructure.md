@@ -1,10 +1,10 @@
 *Draft*
 
-## Basic mesures
+## Basic measures
 
 ### Firewall
 
-Allow basic input traffic 22/80/443 (tcp) from the outside. Restrict external access to `solr` web interface (port `8983`) but allow access to port `8983` from your servers IPs that uses `solr`.
+Allow basic input traffic 22/80/443 (tcp) from the outside. Restrict external access to `solr` web interface (port `8983`) but allow access to port `8983` from your server's IPs that uses `solr`.
 
 If you want to restring the internal traffic is more complex. Initially you can open all ports between your VMs and internal IP address as a start while you discover which ports use each services and adapt it to your infrastructure.
 
