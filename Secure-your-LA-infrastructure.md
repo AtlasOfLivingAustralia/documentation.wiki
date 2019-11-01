@@ -16,13 +16,13 @@ If you don't need a complicated firewall configuration you can use this [ansible
 
 ### ssh port redirection
 
-When you need to access to `solr` admin interface (or similarly to `mongo` `mysql` or `postgresql` ports) from your computer, you can temporally use ssh port redirection with something like:
+When you need to access to `solr` admin interface (or similarly to `mongo` `mysql` or `postgresql` ports) from your computer, you can temporarily use ssh port redirection with something like:
 
 `ssh -L 8983:127.0.0.1:8983 ubuntu@your-solr-server -N -f` 
 - `-L` means: my port `8983` is equals to `127.0.0.1:8983` in my remote `solr` server
 - `-N -f` brings this port redirection to the background
 
-but this redirection is only maintained while that ssh connection is running, so is quite temporally. If you like this way to connect to your servers admin ports, you can also use other tools like `autossh` or [sshuttle](https://sshuttle.readthedocs.io/en/stable/).
+but this redirection is only maintained while that ssh connection is running, so it's temporary. (For many use-cases, this is adequate - you create an SSH tunnel for the brief duration of your SOLR administration tasks, then shut it down.) If you like this way to connect to your server's admin ports, you can also use other tools like `autossh` or [sshuttle](https://sshuttle.readthedocs.io/en/stable/).
 
 ### solr admin with apache
 
