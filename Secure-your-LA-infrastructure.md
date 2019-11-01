@@ -10,13 +10,13 @@ If you want to restring the internal traffic is more complex. Initially you can 
 
 ### ufw
 
-If you don't need a complicated firewall configuration you can use this [ansible ufw role](https://galaxy.ansible.com/weareinteractive/ufw) to fast configure the `iptables` in your machines.
+If you don't need a complicated firewall configuration you can use this [ansible ufw role](https://galaxy.ansible.com/weareinteractive/ufw) to quickly configure the `iptables` in your machines.
 
 ## Protect you SOLR admin interface
 
 ### ssh port redirection
 
-When you need to access to `solr` admin interface (or similarly to `mongo` `mysql` or `postgresql` ports) from your computer, you can temporarily use ssh port redirection with something like:
+When you need to access to the `solr` admin interface (or similarly to `mongo` `mysql` or `postgresql` ports) from your computer, you can temporarily use ssh port redirection with something like:
 
 `ssh -L 8983:127.0.0.1:8983 ubuntu@your-solr-server -N -f` 
 - `-L` means: my port `8983` is equals to `127.0.0.1:8983` in my remote `solr` server
@@ -26,7 +26,7 @@ but this redirection is only maintained while that ssh connection is running, so
 
 ### solr admin with apache
 
-If you need something more permanent you can configure some `vhost` with basic auth like:
+If you need something more permanent you can configure a `vhost` with basic auth like:
 ```
 <IfModule mod_ssl.c>
 <VirtualHost *:443>
@@ -69,7 +69,7 @@ SSLCertificateChainFile /etc/letsencrypt/live/index.example.org/chain.pem
 
 ## Other recommendations
 
-Use `fail2ban` for prevent brute force in those services (http/s and ssh authentication). If you use wordpress in your node, also there is a good [fail2ban wordpress plugin](https://es.wordpress.org/plugins/wp-fail2ban/) that integrates well with `fail2ban`.
+Use `fail2ban` for prevent brute force in those services (http/s and ssh authentication). If you use wordpress in your node, there is also a good [fail2ban wordpress plugin](https://es.wordpress.org/plugins/wp-fail2ban/) that integrates well with `fail2ban`.
 
 ## Other resources
 
