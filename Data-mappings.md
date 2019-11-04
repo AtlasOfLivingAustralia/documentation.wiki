@@ -1,6 +1,6 @@
 ## Introduction
 
-Data mappings link Institutions and/or Collections in your LA Collectory with DwC-A institutionCode and collectionCode values in Occurrence records so that Data Resources are linked with their respective LA entities when ingested by biocache. We explain here how to map institutionCode and collectionCode in our DwC-A occurrences files to Institutions and Collections in the LA Collectory service, so that records and counts are associated with them in the Collectory service.
+Data mappings link Institutions and/or Collections in your LA Collectory with DwC-A `institutionCode` and `collectionCode` values in Occurrence records so that Data Resources are linked with their respective LA entities when ingested by biocache. We explain here how to map `institutionCode` and `collectionCode` in our DwC-A occurrences files to Institutions and Collections in the LA Collectory service, so that records and counts are associated with them in the Collectory service.
 
 To form these links we map `institutionCode` and `collectionCode` acronym values in our DwC-A dataset with their equivalent Collections and Institutions in the LA Collectory.
 
@@ -11,9 +11,9 @@ Overview:
 2. Create target LA Providers (Institutions and Collections having UIDs in your LA)
 3. Map incoming Provider Codes to target LA Providers using LA Provider Maps
 4. Flag target LA Providers as Record Consumers in LA Data Resources
-5. Process/Index LA Data Resource in biocache
+5. Process/Index LA Data Resource in biocache store
 
-## STEP 1: Find DwC-A Provider Values (institutionCode and collectionCode) in occurrence datatset
+## STEP 1: Find DwC-A Provider Values (institutionCode and collectionCode) in occurrence dataset
 
 To create the Provider Map below, we first need to know what Provider values are in the incoming datasets. These values do not necessarily map to values in the LA Collectory, and biocache doesn't automatically detect them even if they are the same.
 
@@ -102,8 +102,10 @@ You should see a list of available LA Institutions. Drag Institution(s) into the
 
 ## STEP 5: Re-process and re-index in biocache
 
-`biocache process -dr drXXX`
-`biocache index -dr drXXX`
+```
+biocache process -dr drXXX
+biocache index -dr drXXX
+```
 
 Or
 `biocache ingest -dr drXXX`
