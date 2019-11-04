@@ -35,9 +35,9 @@ __IMPORTANT :__ works with resources having a number of occurrences lower than t
 export INST_IDX=3
 export COLL_IDX=4
 echo "Institution codes:"
-cat occurrence.txt | tail -n +2 | awk -F"    " -v a="$INST_IDX" '{print $a}' | sort | uniq
+cat occurrence.txt | tail -n +2 | awk -F"	" -v a="$INST_IDX" '{print $a}' | sort | uniq
 echo "Collection codes:"
-cat occurrence.txt | tail -n +2 | awk -F"    " -v a="$COLL_IDX" '{print $a}' | sort | uniq
+cat occurrence.txt | tail -n +2 | awk -F"	" -v a="$COLL_IDX" '{print $a}' | sort | uniq
 ```
 
 The `-F` indicates the field separator so can be a `TAB` (introduced in `bash` with `Ctlr-v + TAB`) a comma or whatever field separator you are using.
@@ -122,9 +122,9 @@ Getting the codes:
 ```
 $ export INST_IDX=5
 $ export COLL_IDX=6
-$ cat occurrence.txt | tail -n +2 | awk -F"    " -v a="$INST_IDX" '{print $a}' | sort | uniq
+$ cat occurrence.txt | tail -n +2 | awk -F"	" -v a="$INST_IDX" '{print $a}' | sort | uniq
 IEOCA
-$ cat occurrence.txt | tail -n +2 | awk -F"    " -v a="$COLL_IDX" '{print $a}' | sort | uniq
+$ cat occurrence.txt | tail -n +2 | awk -F"	" -v a="$COLL_IDX" '{print $a}' | sort | uniq
 IEO
 ```
 
@@ -196,5 +196,3 @@ https://colecciones.gbif.es/ws/collection/co245
 Also [this simple non-official util](https://gist.github.com/vjrj/c8edfc91145907e9e54f68009c4ec5d7) helps to check data mappings in the collectory.
 
 (*) **Note**: If you use chrome, check [this extension](https://github.com/callumlocke/json-formatter) or similar to visualize well `json` pages. Firefox do this well out of the box.
-
-
