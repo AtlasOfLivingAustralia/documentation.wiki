@@ -34,12 +34,14 @@ In this page we document how to:
 
 ## Load a grid file into spatial service
 
-Examples can be downloaded from: [http://www.worldclim.org/current](http://www.worldclim.org/current). Look for the BioClim layers. You can get an example of grid layers [here](https://drive.google.com/open?id=1Slquk2wAR_tc0_xq4Mb9YtjzzSWH0Pnh). If you are only testing, use a 10 minute grid (smaller). Note: the zips from this website will fail. Uploads require a zip with a single set of `HDR`, `BIL`, `PRJ` and `bil.aux.xml` files).
+Examples can be downloaded from: [http://www.worldclim.org/current](http://www.worldclim.org/current). Look for the BioClim layers. You can get an example of grid layers [here](https://drive.google.com/open?id=1Slquk2wAR_tc0_xq4Mb9YtjzzSWH0Pnh). If you are only testing, use a 10 minute grid (smaller). *Note*: the zips from this website will fail. Uploads require a zip with a single set of `HDR`, `BIL`, `PRJ` and `bil.aux.xml` files).
 
-But you can for example download the [http://biogeo.ucdavis.edu/data/climate/worldclim/1_4/grid/cur/prec_10m_bil.zip](http://biogeo.ucdavis.edu/data/climate/worldclim/1_4/grid/cur/prec_10m_bil.zip), unzip a single set of `.hdr` and `.bil` files, such as `prec1.hdr` and `prec1.bil` and then zip that up and use that file.
+But you can for example download `1.4` version from [http://worldclim.org/version1](http://worldclim.org/version1) like [http://biogeo.ucdavis.edu/data/climate/worldclim/1_4/grid/cur/prec_10m_bil.zip](http://biogeo.ucdavis.edu/data/climate/worldclim/1_4/grid/cur/prec_10m_bil.zip), unzip and zip again a single set of `.hdr` and `.bil` files, such as `prec1.hdr` and `prec1.bil` and then zip that up and use that file.
+
+For [http://worldclim.org/version2](http://worldclim.org/version2), that is, `GeoTIFF` files, use [gdal_translate](https://gdal.org/programs/gdal_translate.html) before hand: `gdal_translate -of EHdr -ot Float32 wc2.0_bio_10m_01.tif wc2.0_bio_10m_01.bil`.
 
 1. Using a browser go to your: [http://spatial.l-a.site/ws](http://spatial.l-a.site/ws) for the admin screen
-2. Upload grid file (must contain `HDR`, `BIL` and `PRJ` files) in zip file using the “Manage layer uploads”. For `GeoTIFF` files, use `gdal_translate` before hand: `gdal_translate -of EHdr -ot Float32 wc2.0_bio_10m_01.tif wc2.0_bio_10m_01.bil`
+2. Upload grid file (must contain `HDR`, `BIL` and `PRJ` files) in zip file using the “Manage layer uploads”. 
 3. Create the “Layer” using the UI
 4. Create a “Field” associated with this layer using the UI
 5. Monitor progress of Field generation using the “Tasks”  UI
