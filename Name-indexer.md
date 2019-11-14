@@ -1,6 +1,6 @@
-Name indexing happens during the "processing" phase of ingestion. If a customised/national checklist is required, a new name index can be created.
+Name indexing happens during the "processing" phase of ingestion. If a customised/national checklist is required, a new name index can be created. Details of the required structure are [here](https://github.com/AtlasOfLivingAustralia/bie-index#basic-example-metaxml).
 
-## Playbook nameindexer-standalone.yml
+## Using the playbook nameindexer-standalone.yml
 
 Assuming you have an instance of ALA portal running, when you need to use your own name index, or update the existing name index, you want to run it separately so it doesn't potentially break the running service.
 
@@ -33,7 +33,9 @@ Observe the target folder before we do name indexing:
 
 It should have only 'sources' as a directory.
 
-Now, to create a name index:
+`scp` your zipped custom DwCA in to the directory `/data/lucene/sources`, and expand the zip.
+
+Now, to create a name index, for instance:
 
     $ sudo nameindexer -dwca /data/lucene/sources/dwca-col-mammals
 
@@ -59,23 +61,33 @@ And you should see:
 
 That means you've got a working index.
 
-After running the command above, `$ ls /data/lucene`, you'll see two new directories:
+## Using your new nameindexer
+
+After regenerating the name index, in your `/data/lucene` directory, you'll see two new directories:
 
     namematching
     nmload-tmp
 
-To use the new name index, you can zip these two directories and unzip and replace the same one on your production site. The next step would be to update the occurrence Solr index to use this new name index.
+To use the new name index, you can zip these two directories and unzip and replace the same one on your production site in the VMs that use nameindex (that is, `bie-index`, `biocache-cli`, `specieslists`, `sandbox`, `biocache-service`).
 
-If only a few datasets with a rather small number (< ~5m) of record, you would simply run:
+## Reindexing your data with the new name index
 
-    biocache ingest -dr [druid]
+The next step would be to update the occurrence `solr` index to use this new name index.
+
+You can test the `biocache` by processing a single record using `biocache process-single <Record UUID>`.
+
+Later you can re-process your data in the biocache with `biocache process -dr [druid]` and re-index your data to see the changes `biocache index -dr [druid]`. But probably you will need a [full reindex](https://github.com/AtlasOfLivingAustralia/documentation/wiki/A-Guide-to-Getting-Names-into-the-ALA#step-5-reprocess-and-reindex-the-biocache) of your data.
 
 ## Supported checklist formats
 
-@Todo : Text to add (mayby images as well)
+@Todo : Text to add (maybe images as well)
 
 ## About homonyms
 
 The name indexing by default looks for `/data/lucene/sources/IRMNG_DWC_HOMONYMS` to analyse homonyms. If you have alternative homonyms to detect against, run `nameindexer` with `-irmng` flag and point to your own extracted homonym DwC-A.
 
 To avoid obvious homonym indexing error, you can provide taxonomy hints in the Collectory-hub when you edit the metadata of data resources by providing a taxonomy hint. The URL would be `/collectory/dataResource/edit/[druid]?page=%2Fshared%2FeditTaxonomyHints`. (Replace [druid] with your own.)
+
+## About using the GBIF Backbone
+
+In you want to use the [GBIF Backbone Taxonomy](https://www.gbif.org/es/dataset/d7dddbf4-2cf0-4f39-9b2a-bb099caae36c), you have to take into account that right now ALA nameindex uses a mandatory [`scientificName` without `scientificNameAuthorship`](https://github.com/AtlasOfLivingAustralia/bie-index#darwin-core-archive-format-of-taxonomic-information) and an optional `nameComplete`, not like the GBIF backbone that uses a [full scientificName](https://dwc.tdwg.org/terms/#dwc:scientificName) following Darwin Core. Right now (Nov-2019) if you want to use the GBIF Backbone Taxonomy and avoid the duplication of authors in BIE (and other related issues), you can, for instance adapt the backbone using [this gist](https://gist.github.com/vjrj/60b68a68af76bfaa6cd54c1a787d88b7) to remove the `author` from the `scientificName`.
