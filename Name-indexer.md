@@ -91,3 +91,7 @@ To avoid obvious homonym indexing error, you can provide taxonomy hints in the C
 ## About using the GBIF Backbone
 
 In you want to use the [GBIF Backbone Taxonomy](https://www.gbif.org/es/dataset/d7dddbf4-2cf0-4f39-9b2a-bb099caae36c), you have to take into account that right now ALA nameindex uses a mandatory [`scientificName` without `scientificNameAuthorship`](https://github.com/AtlasOfLivingAustralia/bie-index#darwin-core-archive-format-of-taxonomic-information) and an optional `nameComplete`, not like the GBIF backbone that uses a [full scientificName](https://dwc.tdwg.org/terms/#dwc:scientificName) following Darwin Core. Right now (Nov-2019) if you want to use the GBIF Backbone Taxonomy and avoid the duplication of authors in BIE (and other related issues), you can, for instance adapt the backbone using [this gist](https://gist.github.com/vjrj/60b68a68af76bfaa6cd54c1a787d88b7) to remove the `author` from the `scientificName`.
+
+## More information
+
+For more name indexing information read and follow [[the Guide to Getting Names into ALA|A-Guide-to-Getting-Names-into-the-ALA]].
