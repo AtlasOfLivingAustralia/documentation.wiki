@@ -182,6 +182,10 @@ In a similar way you [[configured Biocache UI|Configuring-Biocache-UI]], you can
 
 In the [[Guide to Getting Names into the ALA|A-Guide-to-Getting-Names-into-the-ALA]] your will get a detailed information about name indexing. And [here](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Name-indexer) a more simple example.
 
+### Configure some Species pages and species level traits
+
+As a last step for a basic LA usage you can [[configure some Species pages and species level traits|Species-pages-and-species-level-traits]].
+
 ## Any problem?
 
 Have a look to our [[troubleshooting]] page, and if it's not enough, try to [[search for support|LA-Netiquette.-Asking-the-smart-way]].
