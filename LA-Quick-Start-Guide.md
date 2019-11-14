@@ -157,9 +157,9 @@ Imagine that your domain is something like `https://l-a.site` and you are using 
 - Spatial Webservice: `https://spatial.l-a.site/ws`
 - Spatial Geoserver: `https://spatial.l-a.site/geoserver/`
 
-### Spatial service
+### Layers of your Spatial service
 
-We'll add some [[basic layers|Adding Layers]] in order to use them later with your data and other modules (like `regions`).
+We'll add some [[basic layers|Adding Layers]] in order to use them later with your data and other modules (like `regions`), and later you can [[configure better your spatial portal|Configuring-the-Spatial-Portal]].
 
 ### Data management
 
@@ -176,7 +176,7 @@ Next you can expose in a [[menu of the regions service|Configuring-Regions]] the
 
 ### Configure the Spatial Portal
 
-In a similar way you [[configured Biocache UI|Configuring-Biocache-UI]] you can [[configure the Spatial Portal|Configuring-the-Spatial-Portal]] with your menus, skin, etc.
+In a similar way you [[configured Biocache UI|Configuring-Biocache-UI]], you can [[configure the Spatial Portal|Configuring-the-Spatial-Portal]] with your menus, skin, etc.
 
 ### Build a name index
 
