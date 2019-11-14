@@ -49,6 +49,8 @@ java -jar ala-name-matching-2.4.7.jar -h
 The resulting name index will be found in `/data/lucene/namematching` Any previous name matching index will be renamed.
 For copying around, it’s usally best to zip up the namematching directory. Say `zip -r namematching.zip namematching`
 
+You can also use the [[nameindexer role|Name-indexer]] to that task.
+
 ## Step 3: Copy the Data to the Server
 
 Do not have any occurrence records being imported or processed while you are doing the next steps.
