@@ -356,6 +356,16 @@ identifyarecord` is configured correctly:
 
 ![](/AtlasOfLivingAustralia/documentation/wiki/img/dr-connection-parameters.png)
 
+### Nameindex and BIE issues
+
+#### "null has been blacklisted" error
+
+If during the generation of a new index you get this message `null has been blacklisted` you probably have some empty value in the `scientificName` column of your `DWCA` file and this [field is mandatory](https://github.com/AtlasOfLivingAustralia/bie-index#darwin-core-archive-format-of-taxonomic-information).
+
+#### Duplicate author names
+
+If you are using a `scientificName` in you DWCA including `scientificNameAuthoship`, you can generate wrong species names in your BIE service with duplicate author names. See [[this section of nameindexer page for more details|Name-indexer#about-using-the-gbif-backbone]].
+
 ## Other resources:
 
 - https://wiki.apache.org/tomcat/FAQ/Troubleshooting_and_Diagnostics
