@@ -93,4 +93,8 @@ The new `biocache` index first needs to be imported into `solr`. Again, choose "
 
 More details and screenshots in [[SOLR Admin tasks page|SOLR-Admin-Tasks]].
 
+## More information
+
+* This [bie-index wiki page](https://github.com/AtlasOfLivingAustralia/bie-index/wiki/Things-to-check-for-a-new-bie-index) about the full reindex tasks is outdated but quite informative about the whole re index process.
+
 TODO: Add info about `subgroups.json`.
