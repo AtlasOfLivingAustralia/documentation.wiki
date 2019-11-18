@@ -95,3 +95,6 @@ In you want to use the [GBIF Backbone Taxonomy](https://www.gbif.org/es/dataset/
 ## More information
 
 For more name indexing information read and follow [[the Guide to Getting Names into ALA|A-Guide-to-Getting-Names-into-the-ALA]].
+
+This [bie-index wiki page](https://github.com/AtlasOfLivingAustralia/bie-index/wiki/Things-to-check-for-a-new-bie-index) about the full reindex tasks is outdated but quite informative about the whole re index process.
+
