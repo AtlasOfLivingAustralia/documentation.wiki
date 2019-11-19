@@ -96,6 +96,14 @@ sudo chown solr:solr /data/solr/data/biocache-reindex-2/data/index
 
 When complete you should see files with names like `_13l.cfe`, `_13l.cfs`, `_13l.si` in `/data/solr/data/biocache-reindex-2/data/index`.
 
+FIXME: There are some missing step here because, because I had to do, something like
+```
+cd /data/solr/data/biocache-reindex-2/conf
+cp ../data/index/conf/schema.xml schema.xml
+rm managed-schema
+```
+with new (layers) fields.
+
 ## Swapping cores
 
 When your data is copied, you can "Reload" the core to read the new index, 
