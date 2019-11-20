@@ -281,6 +281,8 @@ Or after a machine reboot, your `cassandra` does not start.
 
 Many times this is because the machine `hostname` does not match with the cassandra configuration. This is typical if you change the `hostname` of a machine after running `ansible` LA inventories or if you virtualization system does not persist correctly your selected machine hostname (this happens often using `openstack`). Just ensure that `/etc/hosts` and `hostname` has the same name that the one used in your `ansible` `cassandra` inventory.
 
+Sometimes the `service cassandra start` does not work because the service was not shutdown correctly (if for instance the VM get out of disk). Try to use before `service cassandra stop` or `service cassandra restart`.
+
 #### Cassandra test queries
 
 A typical occurrence search looking for some occurrence id looks like:
