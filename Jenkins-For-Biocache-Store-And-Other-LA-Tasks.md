@@ -47,7 +47,14 @@ Some jenkins plugins we recommend to improve it use with `biocache-store` and ot
 
 ## Adding tests to our jobs
 
-You can add some additional tests, for instance, to your ingest jobs [like this one](https://gist.github.com/vjrj/c8edfc91145907e9e54f68009c4ec5d7), so we improve our data processing tasks with extra checks. In this previous example, we verify that our data are [correctly mapped](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Data-mappings) in the collectory.
+You can add some additional tests, for instance, to your ingest jobs so we improve our data processing tasks with extra checks like:
+
+* [Verify that your data](https://gist.github.com/vjrj/c8edfc91145907e9e54f68009c4ec5d7) is [correctly mapped](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Data-mappings) in the collectory.
+* [A basic LA record consumers test](https://gist.github.com/vjrj/ae539c08ee04350a43e2bc2bbe7b5b6b)
+* [Verification of LA data mappings in solr](https://gist.github.com/vjrj/da1ab411404ea631f559920ade60153c) and,
+* [verification of mappings in LA biocache-store after load](https://gist.github.com/vjrj/2b077a2bb786227a517ca03f7e30cf4c)
+
+These are just some unofficial scripts that we use instead of do manual checks, please feel free to improve them, or add more and documment it here.
 
 # Screenshots
 
