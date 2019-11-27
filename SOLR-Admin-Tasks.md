@@ -76,6 +76,7 @@ biocache index-local-node -t 8 -pt 8 -wc 2 -wt 2 -r 1024 -ps 500 -pb 500 -wb 500
 # or a Full re-index
 biocache index-local-node -t 4 -max -1
 ```
+You can find detailed info about [reindex tunning options in the code](https://github.com/AtlasOfLivingAustralia/biocache-store/blob/2a7a4cc0c564292aaa0b60df34cdaae4700d7688/src/main/scala/au/org/ala/biocache/index/IndexRunner.scala#L16).
 
 ## Manual copy
 
