@@ -8,6 +8,18 @@ Allow basic input traffic 22/80/443 (tcp) from the outside. Restrict external ac
 
 If you want to restring the internal traffic is more complex. Initially you can open all ports between your VMs and internal IP address as a start while you discover which ports use each services and adapt it to your infrastructure.
 
+#### Ports to open internally
+
+Depending on your servers and LA software deployment you should open these TCP ports between your VMs:
+
+- 22: ssh
+- 80,443: http/s
+- 8009,8080: tomcat
+- 8983: solr
+- 7000, 7001, 9042, 9160: cassandra
+- 8070, 9000, 9001, 9002: auth (cas, userdetails, etc)
+- 9101: image service (alternative to default 8080)
+
 ### ufw
 
 If you don't need a complicated firewall configuration you can use this [ansible ufw role](https://galaxy.ansible.com/weareinteractive/ufw) to quickly configure the `iptables` in your machines.
@@ -18,7 +30,7 @@ If you don't need a complicated firewall configuration you can use this [ansible
 
 When you need to access to the `solr` admin interface (or similarly to `mongo` `mysql` or `postgresql` ports) from your computer, you can temporarily use ssh port redirection with something like:
 
-`ssh -L 8983:127.0.0.1:8983 ubuntu@your-solr-server -N -f` 
+`ssh -L 8983:127.0.0.1:8983 ubuntu@your-solr-server -N -f`
 - `-L` means: my port `8983` is equals to `127.0.0.1:8983` in my remote `solr` server
 - `-N -f` brings this port redirection to the background
 
