@@ -74,3 +74,7 @@ If something fails, check the [logs](https://github.com/AtlasOfLivingAustralia/d
 ## First user creation
 
 Now you can register your first user, and give it admin permissions, following [these additional steps](https://github.com/AtlasOfLivingAustralia/documentation/wiki/User-Roles-and-Services#first-role_admin-user-after-installing-cas).
+
+## Authorize IPs to access to user details
+
+You have to authorize your IPs in the admin section of `userdetails`, accessing to something like `https://auth.l-a.site/userdetails/admin/authorisedSystem/list`. There should be a list of IP address that can access the web services providing user information. Requests from IP addresses not listed there will get a HTTP 403 Forbidden response.
