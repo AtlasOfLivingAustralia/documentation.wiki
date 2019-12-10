@@ -21,13 +21,12 @@ In case that you are working with just a dataset:
 
 #### In case of a small dataresource ( < 50k records)
 
-1 Connect to the server where your biocache tool is hosted
-
-2 Connect to biocache
+1. Connect to the server where your biocache tool is hosted
+2. Connect to biocache
 ```bash
 $ sudo biocache
 ```
-3 Run the following command line:
+3. Run the following command line:
 ```
 biocache> ingest -dr <dataresource_id>
 ```
