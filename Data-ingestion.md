@@ -2,25 +2,24 @@
 
 <!--ts-->
 * [Ingest of resources](#ingest-of-resources)
-  * [Dataset](#dataset)
-    * [In case of a small dataresource ( &lt; 50 000 records)](#in-case-of-a-small-dataresource---50-000-records)
-    * [In case of a big dataresource ( &gt; 50 000 records and &lt; 8 millions)](#in-case-of-a-big-dataresource---50-000-records-and--8-millions)
+  * [Just  Dataset](#just--dataset)
+    * [In case of a small dataresource ( &lt; 50k records)](#in-case-of-a-small-dataresource---50k-records)
+    * [In case of a big dataresource ( &gt; 50k records and &lt; 8m)](#in-case-of-a-big-dataresource---50k-records-and--8m)
     * [In case of a really big dataresource ( DwC-A size &gt; 1 Go)](#in-case-of-a-really-big-dataresource--dwc-a-size--1-go)
   * [All of your resources](#all-of-your-resources)
 * [Use &amp; good pratices of Biocache](#use--good-pratices-of-biocache)
 * [Command for spatial module](#command-for-spatial-module)
 * [Checks after ingestions](#checks-after-ingestions)
-<!--te-->
 
-@Todo : to be completed ?
+<!--te-->
 
 ## Ingest of resources
 
-### Dataset
+### Just  Dataset
 
 ***
 
-#### In case of a small dataresource ( < 50 000 records)
+#### In case of a small dataresource ( < 50k records)
 
 1 Connect to the server where your biocache tool is hosted
 
@@ -30,9 +29,9 @@
 
 3 Run the following command line:
 
-	$ ingest –dr <dataresource_id>
+    biocache> ingest -dr <dataresource_id>
 
-You can also run directly on the terminal
+You can also run directly on the terminal:
 
 	$ sudo biocache ingest -dr <dataresource_id>
 
@@ -40,20 +39,19 @@ __Important :__ you will not have logs if you don’t specify the out file.
 
 ***
 
-#### In case of a big dataresource ( > 50 000 records and < 8 millions)
+#### In case of a big dataresource ( > 50k records and < 8m)
 
-1 Connect to the server where your biocache tool is hosted
+1. Connect to the server where your biocache tool is hosted
+2. Connect to biocache:
 
-2 Connect to biocache :
+    $ sudo biocache
 
-	$ sudo biocache
+3. Run the following command lines:
 
-3 Run the following command lines:
-
-	$ load <dataResource_id>
-	$ process -dr <dataResource_id>
-	$ sample -dr <dataResource_id>
-	$ index -dr <dataResource_id>
+    biocache> load <dataResource_id>
+    biocache> process -dr <dataResource_id>
+    biocache> sample -dr <dataResource_id>
+    biocache> index -dr <dataResource_id>
 
 You can also run directly on the terminal, the command lines above with
 
@@ -63,21 +61,18 @@ You can also run directly on the terminal, the command lines above with
 
 #### In case of a really big dataresource ( DwC-A size > 1 Go)
 
- 1 Upload a modified DwC-Archive with 15 occurrences in order to create the dataset into the system.
+1. Upload a modified DwC-Archive with 15 occurrences in order to create the dataset into the system.
+2. Copy the real DwC-Archive instead of the modified one on the `/collectory/upload/` folder
+3. Then run the load, process and index commands:
 
- 2 Copy the real DwC-Archive instead of the modified one on the `/collectory/upload/` folder
+    biocache> load <dataResource_id>
+    biocache> process -dr <dataResource_id>
+    biocache> sample -dr <dataResource_id>
+    biocache> index -dr <dataResource_id>
 
- 3 Then run the load, process and index commands :
+We need to do step 1 because the ZipFile library used by the biocache-store can’t open a file bigger than 1 GO
 
-	$ load <dataResource_id>
-	$ process -dr <dataResource_id>
-	$ sample -dr <dataResource_id>
-	$ index -dr <dataResource_id>
-
- We need to do step 1 because the ZipFile library used by the biocache-store can’t open a file bigger than 1 GO
-
- You need to have a server with at least the size of your DwC-Archive in RAM.
-
+You need to have a server with at least the size of your DwC-Archive in RAM.
 
 ### All of your resources
 
@@ -86,6 +81,14 @@ You can run one command line (as sudo user):
 	$ nohup biocache ingest -all > /tmp/load.log &
 
 You can run three different command lines directly on the terminal (as sudo user):
+
+    $ biocache process-local-node
+    $ biocache sample-local-node
+    $ biocache index-local-node
+
+In fact ALA team loads datasets during the week, but they have jenkins jobs for offline indexing that twice a week run processing, sampling and index everything, specially for big datasets (> 100k).
+
+In older versions of biocache:
 
 	$ biocache bulk-processor load -t 7 > data/output_load.log
 	$ biocache bulk-processor process -t 6 > data/output_process.log
