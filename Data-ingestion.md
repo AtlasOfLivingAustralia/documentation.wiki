@@ -37,8 +37,6 @@ $ sudo biocache ingest -dr <dataresource_id>
 ```
 __Important :__ you will not have logs if you don’t specify the out file.
 
-***
-
 #### In case of a big dataresource ( > 50k records and < 8m)
 
 1. Connect to the server where your biocache tool is hosted
@@ -57,7 +55,6 @@ You can also run directly on the terminal, the command lines above with
 ```bash
 $ sudo biocache
 ```
-***
 
 #### In case of a really big dataresource ( DwC-A size > 1 Go)
 
