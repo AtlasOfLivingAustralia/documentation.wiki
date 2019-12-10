@@ -32,6 +32,12 @@ In general we add new jobs to jenkins, with the sidebar "New item"  and as "Free
 
 And as many `biocache-store` tasks needs parameters (like a data resource number) you will need to use a [parameterized build](https://wiki.jenkins.io/display/JENKINS/Parameterized+Build).
 
+### Some ALA jenkins ingestion tasks 
+
+Citing [@djtfmartin](https://github.com/djtfmartin) about ALA tasks workflow:
+
+> ALA doesn't use the ingest for large datasets (...) The way ALA uses it is we load datasets during the week, but we have jenkins jobs that twice a week that run processing, sampling and index everything
+
 ## Recommended plugins
 
 Some jenkins plugins we recommend to improve it use with `biocache-store` and other similar jobs:
