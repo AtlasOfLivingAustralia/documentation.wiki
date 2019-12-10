@@ -97,7 +97,7 @@ With the `-ps` option, you will give the number of occurrences per pages on SOLR
 
 ## Use & good pratices of Biocache
 
-@Todo : Tips and good pratices to add
+You can run these task via [[Jenkins|Jenkins-For-Biocache-Store-And-Other-LA-Tasks|]] so you can store logs of tasks, and share tasks with your team.
 
 @Todo : Tips : You don't need to enter on biocache environnment to execute biocache command line (flag by institution/ALA production)
 
@@ -113,7 +113,9 @@ Some manual checks you can be performed after an occurrences data resource inges
   - Via your biocache-ws API with calls like: https://biocache-ws.ala.org.au/ws/occurrences/search?q=data_resource_uid:drNUMBER
   - Via a direct Solr index search with a similar query.
 
-If your collection it's empty probably your data resource is not [correctly mapped](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Data-mappings) to a institution and/or collection
+If your collection it's empty probably your data resource is not [correctly mapped](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Data-mappings) to a institution and/or collection.
+
+See the [[jenkins page|Jenkins-For-Biocache-Store-And-Other-LA-Tasks#adding-tests-to-our-jobs]] to do this in a more automatized way.
 
 Other checks:
 - If you data resource has multimedia, you can search your image service using `dataResourceUid` criteria. Sample:
