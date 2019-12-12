@@ -104,5 +104,5 @@ A you should test with something like:
 swaks -f support@your.l-a.site --to someexternalaccountin@gmail.com -server localhost
 ```
 
-You should test other domains like @yahoo @hotmail etc and see if emails are send correctly.
+You should test other domains like @yahoo @hotmail etc and see if emails are send and received correctly.
 
