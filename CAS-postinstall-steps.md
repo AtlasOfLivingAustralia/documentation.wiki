@@ -79,8 +79,26 @@ Now you can register your first user, and give it admin permissions, following [
 
 You have to authorize your IPs in the admin section of `userdetails`, accessing to something like `https://auth.l-a.site/userdetails/admin/authorisedSystem/list`. There should be a list of IP address that can access the web services providing user information. Requests from IP addresses not listed there will get a HTTP 403 Forbidden response.
 
-yes i did that because the mails were not delivered
-
 ## Postfix re-configuration
 
-The CAS role install `postfix` but you should do some manual configuration to fit your email provider, domain, etc. `dpkg-reconfigure postfix` can help there. Probably you should follow some `postfix` tutorial to some more advanced configuration (like email authentication). With the default configuration, probably emails, if delivered, will go to the user's spam folder (because is not verified that your auth server can send emails from your domain out of the box).
+The CAS role install `postfix` but you should do some manual configuration to fit your email provider, domain, etc. `dpkg-reconfigure postfix` can help there. 
+
+Probably you should follow some `postfix` tutorial to some more advanced configuration (like email authentication). That is, if you have a `support@your.l-a.site` account in your email provider, you have to `dpkg re-configure` your CAS postfix as relay, and use this support@ account authenticated to your email server. Follow [some tutorial like this one](https://www.lunanode.com/guides/postfix_smtp_secure) or similar.
+
+You have to know this details about your support account (email server ports, etc) prior to configure postfix.
+
+With the default configuration, probably emails, if delivered, will go to the user's spam folder (because is not verified that your server can send emails from your domain out of the box).
+
+### Testing emails send from your server 
+
+Install [swaks](https://www.jetmore.org/john/code/swaks/) to test emails:
+```
+sudo apt install swaks
+``` 
+A you should test with something like:
+``` 
+swaks -f support@your.l-a.site --to someexternalaccountin@gmail.com -server localhost
+```
+
+You should test other domains like @yahoo @hotmail etc and see if emails are send correctly.
+
