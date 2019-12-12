@@ -78,3 +78,9 @@ Now you can register your first user, and give it admin permissions, following [
 ## Authorize IPs to access to user details
 
 You have to authorize your IPs in the admin section of `userdetails`, accessing to something like `https://auth.l-a.site/userdetails/admin/authorisedSystem/list`. There should be a list of IP address that can access the web services providing user information. Requests from IP addresses not listed there will get a HTTP 403 Forbidden response.
+
+yes i did that because the mails were not delivered
+
+## Postfix re-configuration
+
+The CAS role install `postfix` but you should do some manual configuration to fit your email provider, domain, etc. `dpkg-reconfigure postfix` can help there. Probably you should follow some `postfix` tutorial to some more advanced configuration (like email authentication). With the default configuration, probably emails, if delivered, will go to the user's spam folder (because is not verified that your auth server can send emails from your domain out of the box).
