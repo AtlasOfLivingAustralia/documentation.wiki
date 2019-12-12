@@ -9,8 +9,8 @@
    * [Verify all basic services are up and running](#verify-all-basic-services-are-up-and-running)
    * [Styling the LA modules](#styling-the-la-modules)
    * [Logger basic configuration](#logger-basic-configuration)
-   * [Configure properly a mail server](#configure-properly-a-mail-server)
    * [Enable CAS and https](#enable-cas-and-https)
+   * [Configure properly a mail server](#configure-properly-a-mail-server)
    * [Backup of your platform and version control of your configurations](#backup-of-your-platform-and-version-control-of-your-configurations)
    * [Localize the software to your local language/s](#localize-the-software-to-your-local-languages)
 * [Usage of your LA modules](#usage-of-your-la-modules)
@@ -104,18 +104,6 @@ The `ala-demo` playbook and the LA ansible generator installs for you some basic
 You should whitelist your IPs in the logger admin interface to allow correct log recollection from that IPs.
 This is done in "Admin > Remote Addresses", that is `/admin/remoteAddress` URL.
 
-### Configure properly a mail server
-
-In order to send CAS account activation notifications and download emails notifications, you need to setup correctly a mail server for your domain, and also configure some LA modules to use that server.
-
-One option is to configure properly the `postfix` package in CAS and also in the `biocache-service` to relay to emails correctly to your email provider. Take into account ansible variables like:
-```
-email_sender = support@l-a.site
-mail.smtp.host = locahost
-mail.smtp.port = 25
-mail_host = locahost
-```
-
 ### Enable CAS and https
 
 To not use the CAS Auth system in your LA modules is like to have a Wordpress without user management, roles, etc, and all the related functionality. Because of that, we recommend to install and use CAS in your LA platform. Also we recommend to [[enable https|Using-Letsencrypt-in-your-LA-node]] as soon as possible.
@@ -124,6 +112,18 @@ If you don't want to enable CAS initially, take some additional steps to [[secur
 
 The LA ansible generator simplifies a lot these tasks. For instance, you can install CAS with some simple command:
 `./ansiblew --alainstall=../ala-install cas --nodryrun` and [[some additional steps|CAS-postinstall-steps]].
+
+### Configure properly a mail server
+
+In order to send CAS account activation notifications and download emails notifications, you need to setup correctly a mail server for your domain, and also configure some LA modules to use that server.
+
+One option is to [[configure properly the postfix package in CAS|CAS-postinstall-steps#postfix-re-configuration]] and also in the `biocache-service` to relay to emails correctly to your email provider. Take into account ansible variables like:
+```
+email_sender = support@l-a.site
+mail.smtp.host = locahost
+mail.smtp.port = 25
+mail_host = locahost
+```
 
 ### Backup of your platform and version control of your configurations
 
