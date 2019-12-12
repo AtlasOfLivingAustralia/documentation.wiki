@@ -14,7 +14,7 @@ In this page we document how to:
     1. Select a sensible field from the layer
     2. Change the display name. This is how the layer can be found in the spatial portal
     3. Edit the layer and set values for the properties `Classification1` and `Classification2`. This is visible in a tree hierarchy in the spatial portal
-6. Monitor progress of Field generation using the “Tasks”  UI
+6. Monitor progress of Field generation using the “Tasks” UI. All these tasks are time consuming so, be patient.
 7. Refresh intersect config: [http://spatial.l-a.site/ws/intersect/reloadConfig](http://spatial.l-a.site/ws/intersect/reloadConfig)
 8. Verify the layer and fields in spatial service & `geoserver` and web services are working:
     1. Use the `geoserver` UI [http://spatial.l-a.site/geoserver](http://spatial.l-a.site/geoserver)
