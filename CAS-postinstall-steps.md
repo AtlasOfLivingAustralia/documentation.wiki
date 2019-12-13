@@ -106,3 +106,9 @@ swaks -f support@your.l-a.site --to someexternalaccountin@gmail.com -server loca
 
 You should test other domains like @yahoo @hotmail etc and see if emails are send and received correctly.
 
+### Configure cas-management
+
+You would the default service configured in:
+`http://auth.l-a.site/cas-management/services/default`
+changing the name, and adding "Delegated Authentication" if you decide to use Google, Github, Facebook, etc authentication services.
+
