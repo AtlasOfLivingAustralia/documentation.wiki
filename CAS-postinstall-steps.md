@@ -8,6 +8,7 @@
 * [Authorize IPs to access to user details](#authorize-ips-to-access-to-user-details)
 * [Postfix re-configuration](#postfix-re-configuration)
   * [Testing emails send from your server](#testing-emails-send-from-your-server)
+* [Configure cas-management](#configure-cas-management)
 
 <!--te-->
 
