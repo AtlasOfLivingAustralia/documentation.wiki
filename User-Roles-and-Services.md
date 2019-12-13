@@ -37,7 +37,7 @@ After first install of CAS you should register in:
 https://auth.example.com/userdetails/registration/createAccount
 look up your `userid` in mysql `emmet` table:
 
-```SELECT * `emmet`.`users`;```
+```SELECT * FROM `emmet`.`users`;```
 
 and later add your `user_id` as `ROLE_ADMIN` manually:
 
