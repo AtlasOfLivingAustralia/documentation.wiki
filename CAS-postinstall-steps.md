@@ -88,7 +88,8 @@ You have to authorize your IPs in the admin section of `userdetails`, accessing 
 
 The CAS role install `postfix` but you should do some manual configuration to fit your email provider, domain, etc. `dpkg-reconfigure postfix` can help there. 
 
-Probably you should follow some `postfix` tutorial to some more advanced configuration (like email authentication). That is, if you have a `support@your.l-a.site` account in your email provider, you have to `dpkg re-configure` your CAS postfix as relay, and use this support@ account authenticated to your email server. Follow [some tutorial like this one](https://www.lunanode.com/guides/postfix_smtp_secure) or similar.
+Probably you should follow some `postfix` tutorial to some more advanced configuration (like email authentication). That is, if you have a `support@your.l-a.site` account in your email provider, you have to `dpkg re-configure` your CAS postfix as relay, and use this support@ account authenticated to your email server. Follow some tutorial [like this one](https://www.lunanode.com/guides/postfix_smtp_secure) or if you are using gmail [like this other one](
+https://www.linode.com/docs/email/postfix/configure-postfix-to-send-mail-using-gmail-and-google-apps-on-debian-or-ubuntu/).
 
 You have to know this details about your support account (email server ports, etc) prior to configure postfix.
 
