@@ -46,6 +46,14 @@ and later add your `user_id` as `ROLE_ADMIN` manually:
 Later you can administer other users & roles via:
 https://auth.example.com/userdetails/admin
 
+Recommended roles for a Living Atlas Admin: 
+
+- ROLE_ADMIN
+- ROLE_COLLECTION_ADMIN
+- ROLE_COLLECTION_EDITOR
+- ROLE_IMAGE_ADMIN
+- ROLE_SPATIAL_ADMIN
+- ROLE_SYSTEM_ADMIN
 
 ***
 
