@@ -78,7 +78,7 @@ If something fails, check the [logs](https://github.com/AtlasOfLivingAustralia/d
 
 ## First user creation
 
-Now you can register your first user, and give it admin permissions, following [these additional steps](https://github.com/AtlasOfLivingAustralia/documentation/wiki/User-Roles-and-Services#first-role_admin-user-after-installing-cas).
+Now you can register your first user, and give it admin permissions and additional recommended admin roles, following [these additional steps](https://github.com/AtlasOfLivingAustralia/documentation/wiki/User-Roles-and-Services#first-role_admin-user-after-installing-cas).
 
 ## Authorize IPs to access to user details
 
