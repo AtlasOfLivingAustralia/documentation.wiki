@@ -1,4 +1,7 @@
 # ALA AUTH with CAS 2
+
+**WARNING: CAS2 and this page describing Canadensys old installation of CAS2 is DEPRECATED. Please use CAS-5.**
+
 ## Roles included:
 * cas2
 * userdetails
