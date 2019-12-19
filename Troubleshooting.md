@@ -374,6 +374,16 @@ If during the generation of a new index you get this message `null has been blac
 
 If you are using a `scientificName` in you DWCA including `scientificNameAuthoship`, you can generate wrong species names in your BIE service with duplicate author names. See [[this section of nameindexer page for more details|Name-indexer#about-using-the-gbif-backbone]].
 
+### CAS Authentication issues
+
+If you have some unauthorized error, CAS logs has an audit that file that can show you detailed about some lack of roles or perms in your user. For instance, imagine that you have some problem accessing apikey service:
+
+```
+$ grep apikey /var/log/atlas/cas/cas_audit.log 
+(...)
+WHAT: [result=Service Access Granted,service=https://auth.l-a.site/apikey/,principal=SimplePrincipal(id=some-email@l-a.site, attributes={activated=[1], authority=[ROLE_ADMIN,ROLE_COLLECTION_ADMIN,ROLE_COLLECTION_EDITOR,ROLE_COLLECTORS_ADMIN,ROLE_EDITOR,ROLE_IMAGE_ADMIN,ROLE_SPATIAL_ADMIN,ROLE_SYSTEM_ADMIN,ROLE_USER], city=[Wakanda], country=[WK], created=[2019-04-21 11:04:04], disabled=[0], email=[some-email@l-a.site], expired=[0], firstname=[John], givenName=[John], id=[43954], lastLogin=[2019-12-03 07:37:38], lastUpdated=[2019-06-04 19:13:40], lastname=[Ruiz Jurado], legacyPassword=[0], organisation=[GBIF.wk], role=[ROLE_ADMIN, ROLE_COLLECTION_ADMIN, ROLE_COLLECTION_EDITOR, ROLE_COLLECTORS_ADMIN, ROLE_EDITOR, ROLE_IMAGE_ADMIN, ROLE_SPATIAL_ADMIN, ROLE_SYSTEM_ADMIN, ROLE_USER], sn=[Doe], state=[MD], userid=[43954]}),requiredAttributes={}]
+(...)
+```
 ## Other resources:
 
 - https://wiki.apache.org/tomcat/FAQ/Troubleshooting_and_Diagnostics
