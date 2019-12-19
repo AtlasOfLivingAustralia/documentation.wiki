@@ -1,5 +1,3 @@
-*Draft*
-
 ##  Table of Contents
 
 <!--ts-->
@@ -36,6 +34,7 @@
    * [Nameindex and BIE issues](#nameindex-and-bie-issues)
       * ["null has been blacklisted" error](#null-has-been-blacklisted-error)
       * [Duplicate author names](#duplicate-author-names)
+   * [CAS Authentication issues](#cas-authentication-issues)
 * [Other resources:](#other-resources)
 <!--te-->
 
