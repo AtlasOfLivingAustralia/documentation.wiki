@@ -12,7 +12,14 @@ Running `biocache-store` from jenkins has some advantages:
 
 ## Installation
 
-You can install jenkins with a simple `apt install jenkins` in ubuntu and derivatives.
+You can install jenkins in ubuntu, debian and derivatives, with a simple:
+
+```bash
+wget -q -O - https://pkg.jenkins.io/debian/jenkins.io.key | sudo apt-key add -
+sudo sh -c 'echo deb http://pkg.jenkins.io/debian-stable binary/ > /etc/apt/sources.list.d/jenkins.list
+sudo apt update
+sudo apt install jenkins
+```
 
 Jenkins can install in the same server than you have `biocache-store` installed, but also in other different server. In this last case, you will need to call `biocache-store` tasks through `ssh` or a [jenkins agent](https://wiki.jenkins.io/display/JENKINS/Distributed+builds) etc.
 
