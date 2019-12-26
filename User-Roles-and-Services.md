@@ -43,6 +43,10 @@ and later add your `user_id` as `ROLE_ADMIN` manually:
 
 ```INSERT INTO `emmet`.`user_role` (`user_id`, `role_id`) VALUES('put_here_your_user_id', 'ROLE_ADMIN');```
 
+also, if your email service is not yet ready, you can activate your account manually with:
+
+```UPDATE `emmet`.`users` SET activated=1 WHERE userid=put_here_your_user_id;```
+
 Later you can administer other users & roles via:
 https://auth.example.com/userdetails/admin
 
