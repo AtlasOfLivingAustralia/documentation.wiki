@@ -1,3 +1,15 @@
+* [Introduction](#introduction)
+* [STEP 1: Find DwC-A Provider Values (institutionCode and collectionCode) in occurrence dataset](#step-1-find-dwc-a-provider-values-institutioncode-and-collectioncode-in-occurrence-dataset)
+  * [Option 1: Using a spreadsheet (<em>solution use on GBIF France portal</em>)](#option-1-using-a-spreadsheet-solution-use-on-gbif-france-portal)
+  * [Option 2: Using the command line](#option-2-using-the-command-line)
+  * [Option 3: Looking at logs during biocache indexing](#option-3-looking-at-logs-during-biocache-indexing)
+* [STEP 2: Create Institutions and/or Collections (if they do not exist)](#step-2-create-institutions-andor-collections-if-they-do-not-exist)
+* [STEP 3: Add Provider Codes and Map Provider Codes in your LA Collectory](#step-3-add-provider-codes-and-map-provider-codes-in-your-la-collectory)
+* [STEP 4: Add Record Consumers for Data Resources](#step-4-add-record-consumers-for-data-resources)
+* [STEP 5: Re-process and re-index in biocache](#step-5-re-process-and-re-index-in-biocache)
+* [Example](#example)
+* [Testing](#testing)
+
 ## Introduction
 
 Data mappings link Institutions and/or Collections in your LA Collectory with DwC-A `institutionCode` and `collectionCode` values in Occurrence records so that Data Resources are linked with their respective LA entities when ingested by biocache. We explain here how to map `institutionCode` and `collectionCode` in our DwC-A occurrences files to Institutions and Collections in the LA Collectory service, so that records and counts are associated with them in the Collectory service.
