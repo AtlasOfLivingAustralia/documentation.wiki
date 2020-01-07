@@ -9,6 +9,7 @@
 * [STEP 5: Re-process and re-index in biocache](#step-5-re-process-and-re-index-in-biocache)
 * [Example](#example)
 * [Testing](#testing)
+* [In case don't have collectionCode in your datasets](#in-case-dont-have-collectioncode-in-your-datasets)
 
 ## Introduction
 
@@ -213,6 +214,6 @@ Also [this simple non-official util](https://gist.github.com/vjrj/c8edfc91145907
 
 If some of your publishers do not include `collectionCode` in their datasets a solution is to include a default `collectionCode` using the "Default values for DwC fields". 
 
+A capture of adding default `collectionCode` in data resource edition:
+
 ![default collectionCode](/AtlasOfLivingAustralia/documentation/wiki/img/defaultColCode.png)
-
-
