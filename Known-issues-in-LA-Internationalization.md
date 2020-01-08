@@ -5,6 +5,6 @@ More that the level of internationalization of each LA module code, this is a li
 * There are several tasks to improve the internationalization of ALA. For instance the use of the [ala-i18n debian package](https://github.com/living-atlases/ala-i18n) and  this [related PRs](https://github.com/search?q=is%3Apr+author%3Avjrj+org%3AAtlasOfLivingAustralia+ala-i18n&type=Issues). 
 As soon as these PRs are merged, released and deployed the internationalization of ALA to new languages or of ALA will be quite straightforward and automatized.
 
-Many of these i18n functionalities are not necessary per se for ALA node so PRs from other countries with these necessities are welcome.
+Many of these i18n functionalities are not necessary per se for ALA node so PRs and translations from other countries with these necessities are welcome.
 
 Read more about [[LA internationalization|ALA-Internationalization-(i18n)]].
