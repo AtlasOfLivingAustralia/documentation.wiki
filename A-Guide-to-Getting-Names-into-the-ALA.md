@@ -70,14 +70,16 @@ import.sequence=collectory,taxonomy-all,denormalise,conservation-lists,link-iden
 You may also want to modify the contents of `conservation-lists.json` and `image-lists.json` in the same directory. These are documented at https://github.com/AtlasOfLivingAustralia/bie-index
 Once you are happy, go to your server `http://localhost/bie-index/admin` and choose the "Import All" option. Click on the button and watch the log expand as it steps through the elements in the import sequence. The above sequence will first pull in all the data providers, data resources, collections, institutions, etc. from the `collectory`, then import all the taxa from `DwCAs` in `/data/bie/import` then denormalise the taxonomy and link synonyms, then load conservation status information, then scan for unique human readable links to species, then scan for images and finally load an estimate of the occurrences for each taxon into the index.
 
-## Step 5: Reprocess and Reindex the biocache
+## Step 5: 
+
+Also probably you should [[configure your species subgroups]] to match this new nameindex hierarchy.
+
+## Step 6: Reprocess and Reindex the biocache
 
 Since we have a new name matching index, the entire biocache needs to be reprocessed to match the supplied names against the new index.
 ```
 biocache process-local-node
 ```
-FIXME: Improve this
-
 Once you have reprocessed the biocache, you need to [[re-index it|SOLR-Admin-Tasks#re-index]] with
 ```
 biocache index-local-node
@@ -85,7 +87,7 @@ biocache index-local-node
 
 The result will be a new biocache index.
 
-## Step 6: Swap Cores
+## Step 7: Swap Cores
 
 The `BIE` serves data from a `solr` core called `bie`. It imports data into a core called `bie-offline`. Once complete, the cores need to be swapped so that what was `bie-offline` becomes `bie` and what was `bie` becomes `bie-offline`, ready for the next load. To swap cores, you need to go to http://localhost:8983/solr choose "Core Admin" and swap the two cores.
 
@@ -96,5 +98,3 @@ More details and screenshots in [[SOLR Admin tasks page|SOLR-Admin-Tasks]].
 ## More information
 
 * This [bie-index wiki page](https://github.com/AtlasOfLivingAustralia/bie-index/wiki/Things-to-check-for-a-new-bie-index) about the full reindex tasks is outdated but quite informative about the whole re index process.
-
-TODO: Add info about `subgroups.json`.
