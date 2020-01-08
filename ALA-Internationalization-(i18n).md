@@ -94,3 +94,7 @@ _selector.gsp:
 		<span style="color:white"><g:message code="1" default="|"/></span>
 	</g:each>
 </div>
+
+## More information
+
+See this list of [[known issues in LA Internationalization]].
