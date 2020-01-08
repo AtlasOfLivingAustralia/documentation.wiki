@@ -1,21 +1,31 @@
 Grails uses the standard Java way of [providing internationalisation](http://grails.org/doc/latest/guide/i18n.html) - using messages.properties and the [g:message taglib](http://grails.org/doc/latest/ref/Tags/message.html) for use in GSP pages. Language detection can be triggered by the browser providing a **locale** value or by providing an additional request parameter called **lang**. E.g. add `?lang=es` to a request URL.
 
-The client webapp (e.g. generic-hub) inherits some internationalisation properties from the **biocache-hubs** plugin, which in turn, inherits further properties from **biocache-service** (via a [webservice call](biocache.ala.org.au/ws/facets/i18n). Custom i18n properties can be added/overrided by including the appropriate messages file. A complete list of the i18n codes (and English) translations can be seen at: 
-
-[http://localhost:8080/generic-hub/messages/i18n/messages_en-US.properties](http://localhost:8080/generic-hub/messages/i18n/messages_en-US.properties)
+The client webapp (e.g. generic-hub) inherits some internationalisation properties from the **biocache-hubs** plugin, which in turn, inherits further properties from **biocache-service** (via a [webservice call](biocache.ala.org.au/ws/facets/i18n). Custom i18n properties can be added/overrided by including the appropriate messages file. 
 
 __Warning__ : There are differences between the English sentence structuration and the French one (same as Spanish)
 To prevent this problem, you have to make modifications directly on the code and create new terms in messages.properties
 
 ## i18n properties files
+
 Grails i18n files are found in:
 
     /grails-app/i18n
 
-and follow the Java naming convention of `messages_xx_XX.properties`. The ALA is keen to get contributions for non-English translations, either via pull requests to biocache-hubs project or by sending us a patch file or individual properties files.
+and follow the Java naming convention of `messages_xx_XX.properties`. The ALA is keen to get contributions for non-English translations via [crowdin](https://crowdin.com/project/ala-i18n).
 
-In this page you have the instructions to do the correctly configuration of lang-selector plugin in your module.
-Now, we are going to suppose that you want to install and configurate this plugin in generic-hub.
+## UI lang selection via html/js
+
+ALA uses [jquery-i18n-properties](https://github.com/jquery-i18n-properties/jquery-i18n-properties) plugin to translate charts, etc. 
+
+You can use this plugin also to translate some parts of your branding via customization of your `header.html` and `footer.html` to create your lang selector menu or lang buttons. For that use the `lang` parameter in UI elements urls that we mentioned previously, locale browser detection.
+
+Probably you have to persist this user lang selection somehow. In the future we can try to use 
+[CookieLocaleResolver](https://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/web/servlet/i18n/CookieLocaleResolver.html) in all ALA modules. 
+
+## UI lang selection via Grails
+
+Here you have the instructions to do the correctly configuration of lang-selector plugin in your module.
+Now, we are going to suppose that you want to install and configure this plugin in generic-hub.
 
 1) You have to include in the section of plugins of BuildConfig.grrovy this code:
 
