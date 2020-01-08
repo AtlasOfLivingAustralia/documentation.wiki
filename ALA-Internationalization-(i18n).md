@@ -13,6 +13,8 @@ Grails i18n files are found in:
 
 and follow the Java naming convention of `messages_xx_XX.properties`. The ALA is keen to get contributions for non-English translations via [crowdin](https://crowdin.com/project/ala-i18n).
 
+These properties files are now packaged as mentioned in [ala-i18n](https://github.com/living-atlases/ala-i18n) so you can easily install in your node these up-to-date translations and also some local customizations.
+
 ## UI lang selection via html/js
 
 ALA uses [jquery-i18n-properties](https://github.com/jquery-i18n-properties/jquery-i18n-properties) plugin to translate charts, etc. 
