@@ -194,7 +194,9 @@ In a similar way you [[configured Biocache UI|Configuring-Biocache-UI]], you can
 
 ### Build a name index
 
-In the [[Guide to Getting Names into the ALA|A-Guide-to-Getting-Names-into-the-ALA]] your will get a detailed information about name indexing. And [here](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Name-indexer) a more simple example.
+In the [[Guide to Getting Names into the ALA|A-Guide-to-Getting-Names-into-the-ALA]] your will get a detailed information about name indexing. And [here](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Name-indexer) a more simple example. 
+
+Also probably you should [[configure your species subgroups]].
 
 ### Configure some Species pages and species level traits
 
