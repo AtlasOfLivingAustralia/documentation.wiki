@@ -1,3 +1,15 @@
+   * [How It Works](#how-it-works)
+   * [What You Will Need](#what-you-will-need)
+   * [Installing and Using a New Names](#installing-and-using-a-new-names)
+      * [Step 1: Build the Darwin Core Archive](#step-1-build-the-darwin-core-archive)
+      * [Step 2: Build the Name Matching Index](#step-2-build-the-name-matching-index)
+      * [Step 3: Copy the Data to the Server](#step-3-copy-the-data-to-the-server)
+      * [Step 4: Import into the BIE](#step-4-import-into-the-bie)
+      * [Step 5: Configure your Species Subgroups](#step-5-configure-your-species-subgroups)
+      * [Step 6: Reprocess and Reindex the biocache](#step-6-reprocess-and-reindex-the-biocache)
+      * [Step 7: Swap Cores](#step-7-swap-cores)
+      * [More information](#more-information)
+
 # How It Works
 
 The ALA is basically a great big data cube. The ALA uses names as a way of indexing this cube so that users can structure data according to taxonomy (e.g.: I only want records from the family `Cassidini`). This guide allows you to set up the Biodiversity Information Explorer (`BIE`) and name matching indexes with your own taxonomies.
