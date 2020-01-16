@@ -140,7 +140,7 @@ Some LA modules don't require db connections (like `regions`, or `biocache-hub`)
 
 ## Development configuration
 
-Your LA module will look to `/data` for configuration properties like in production. So we need to generate some configuration.
+As we mentioned previously your LA module will look to `/data` for configuration properties like in production. So we need to generate some configuration.
 
 A fast way to generate many of these configurations is to use `ansible`, locally with the help of the LA `ansible` generator:
 
