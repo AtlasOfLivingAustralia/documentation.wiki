@@ -5,8 +5,8 @@
 * [Clone the ALA module you are interested in](#clone-the-ala-module-you-are-interested-in)
 * [Install grails](#install-grails)
 * [Basic build](#basic-build)
-* [Install intellij or similar](#install-intellij-or-similar)
-* [Import the ALA module in intellij](#import-the-ala-module-in-intellij)
+* [Install Intellij or similar](#install-intellij-or-similar)
+* [Import the ALA module in Intellij](#import-the-ala-module-in-intellij)
 * [Development configuration](#development-configuration)
 * [Development databases](#development-databases)
 * [More information](#more-information)
@@ -94,7 +94,7 @@ ls build/libs/
 ala-bie-1.4.20.war  ala-bie-1.4.20.war.original
 ```
 
-## Install intellij or similar
+## Install Intellij or similar
 
 [Following some tutorial](https://itsfoss.com/install-intellij-ubuntu-linux/), install an IDE like intellij:
 
@@ -103,7 +103,7 @@ sudo snap install intellij-idea-community --classic
 ```
 Run Intellij from Ubuntu "Activities" and choose default options, like suggested plugins.
 
-## Import the ALA module in intellij
+## Import the ALA module in Intellij
 
 In our example, as `ala-bie` is a grails project, check the Intellij documentation about [Creating Grails Application from Existing Code﻿](https://www.jetbrains.com/help/idea/creating-grails-application-from-existing-code.html).
 
