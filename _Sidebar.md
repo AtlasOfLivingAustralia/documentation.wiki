@@ -55,6 +55,7 @@
 * DataHub
     * [[Presentation|Presentation]]    
 * Customization
+    * [[LA-Development-Guide]]
     * [[Basic styling of web apps|Styling-the-web-app]]
     * [[Cases of customisation|Cases-of-customisations]]
     * [[MySQL modifications|MySQL-modifications]]
