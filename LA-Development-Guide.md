@@ -122,19 +122,21 @@ Now you can run your project:
 
 ![intellij build](/AtlasOfLivingAustralia/documentation/wiki/img/intellij-run.png)
 
-Anyway this will fail because we need some module configuration (similar to the one created by ansible in `/data/*/config/` and also access to some database (depending on the module).
+In many cases this will fail because we need some module configuration (similar to the one created by ansible in `/data/*/config/` and also access to some database (depending on the module).
 
-That is some LA modules don't require db connections (like regions, or biocache-hub) so we can point our development configuration to some production biocache-service, spatial, etc to do our dev tests.
+Some LA modules don't require db connections (like `regions`, or `biocache-hub`) so we can point our development configuration to some production biocache-service, spatial, etc to do our dev tests.
 
 ## Development configuration
 
-Your LA module will look to `/data` for configuration properties like in production. So we need to generate some configuration. A fast way to generate many of these configurations is to use ansible, locally with the help of the LA ansible generator:
+Your LA module will look to `/data` for configuration properties like in production. So we need to generate some configuration.
+
+A fast way to generate many of these configurations is to use ansible, locally with the help of the LA ansible generator:
 
 https://github.com/living-atlases/generator-living-atlas/wiki/Generating-updated-LA-configuration-properties-files
 
 ## Development databases
 
-You need some local database (mysql, postgresql, mongo, etc) to run your LA module correctly in local, but exists other options like to have some VM, vagrant or docker environment. Also you can tunnel you db connections via ssh.
+You need some local database (`mysql`, `postgresql`, `mongo`, etc) to run your LA module correctly in local, but exists other options like to have some VM, vagrant or docker environment. Also you can tunnel you db connections via ssh.
 
 Some ALA modules are using docker to get a development database easily, for instance:
 
