@@ -7,7 +7,8 @@
 * [Basic build](#basic-build)
 * [Install intellij or similar](#install-intellij-or-similar)
 * [Import the ALA module in intellij](#import-the-ala-module-in-intellij)
-* [Development data, databases, and dependencies](#development-data-databases-and-dependencies)
+* [Development configuration](#development-configuration)
+* [Development databases](#development-databases)
 
 ## Introduction
 
@@ -97,12 +98,11 @@ ala-bie-1.4.20.war  ala-bie-1.4.20.war.original
 ```bash
 sudo snap install intellij-idea-community --classic
 ```
-
-Run Intellij from Activities and choose
-
-
+Run Intellij from Ubuntu "Activities" and choose default options, like sugested plugins.
 
 ## Import the ALA module in intellij
+
+In our example, as ala-bie is a grails project, check the[intellij documentation about [Creating Grails Application from Existing Code﻿](https://www.jetbrains.com/help/idea/creating-grails-application-from-existing-code.html).
 
 Select "Import project" in main Intellij dialog:
 ![Import project](/AtlasOfLivingAustralia/documentation/wiki/img/intellij-import.png)
@@ -110,10 +110,37 @@ Select "Import project" in main Intellij dialog:
 In your project structure select `build.grandle` file:
 ![Import project](/AtlasOfLivingAustralia/documentation/wiki/img/intellij-build-gradle.png)
 
-Intellij will index, compile and build the code.
+Intellij will index, compile and build the code:
 
-![Import project](/AtlasOfLivingAustralia/documentation/wiki/img/intellij-build.png)
+![intellij build](/AtlasOfLivingAustralia/documentation/wiki/img/intellij-build.png)
 
-## Development data, databases, and dependencies
+Now you can run your just imported grail project:
 
-TODO
+![intellij build](/AtlasOfLivingAustralia/documentation/wiki/img/intellij-run.png)
+
+Anyway this will fail because we need some module configuration (similar to the one created by ansible in `/data/*/config/` and also access to some database (depending on the module):
+
+## Development configuration
+
+Your LA module will look to `/data` for configuration properties like in production. So we need to generate some configuration. A fast way to generate many of these configurations is to use ansible, locally with the help of the LA ansible generator:
+https://github.com/living-atlases/generator-living-atlas/wiki/Generating-updated-LA-configuration-properties-files
+
+## Development databases
+
+Some ALA modules are using docker to get a development database easily, for instance:
+
+- https://github.com/AtlasOfLivingAustralia/spatial-service#running-it-locally
+- https://github.com/AtlasOfLivingAustralia/image-service#running-it-locally
+
+Other option if you have a test LA enviroment you can use their database. For this you can tunel your mysql connections (for instance) via ssh:
+
+```bash
+ssh -L 33060:127.0.0.1:3306 ubuntu@your_la_demo -N -f
+```
+
+and setup that port
+
+```
+dataSource.url=jdbc\:mysql\://localhost:33060/specieslists?autoReconnect=true&connectTimeout=0&useUnicode=true&characterEncoding=UTF-8
+```
+And don't forget to match your mysql user & password configuration with those of your LA test environment.
