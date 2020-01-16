@@ -155,3 +155,7 @@ dataSource.url=jdbc\:mysql\://localhost:33060/specieslists?autoReconnect=true&co
 Don't forget to match your mysql user & password with those configured in your LA test environment.
 
 You can use this also to tunnel solr and cassandra conections.
+
+## More information
+
+See [[Development-Resources]] for more LA development wiki pages and more related information.
