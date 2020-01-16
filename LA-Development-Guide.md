@@ -9,6 +9,7 @@
 * [Import the ALA module in Intellij](#import-the-ala-module-in-intellij)
 * [Development configuration](#development-configuration)
 * [Development databases](#development-databases)
+* [General ALA development/contribution recommendations](#general-ala-developmentcontribution-recommendations)
 * [More information](#more-information)
 
 ## Introduction
@@ -125,13 +126,13 @@ Now you can run your project:
 
 In many cases this will fail because we need some LA module configuration (similar to the one created by `ansible` in `/data/*/config/` and also access to some database (depending on the module).
 
-Some LA modules don't require db connections (like `regions`, or `biocache-hub`) so we can point our development configuration to some production biocache-service, spatial, etc to do our dev tests.
+Some LA modules don't require db connections (like `regions`, or `biocache-hub`) so we can point our development configuration to some production `biocache-service`, `spatial`, etc to do our development tests.
 
 ## Development configuration
 
 Your LA module will look to `/data` for configuration properties like in production. So we need to generate some configuration.
 
-A fast way to generate many of these configurations is to use ansible, locally with the help of the LA ansible generator:
+A fast way to generate many of these configurations is to use `ansible`, locally with the help of the LA `ansible` generator:
 
 https://github.com/living-atlases/generator-living-atlas/wiki/Generating-updated-LA-configuration-properties-files
 
@@ -144,20 +145,28 @@ Some ALA modules are using docker to get a development database easily, for inst
 - https://github.com/AtlasOfLivingAustralia/spatial-service#running-it-locally
 - https://github.com/AtlasOfLivingAustralia/image-service#running-it-locally
 
-Other option if you have a test LA enviroment you can use their database. For this you can tunel your mysql connections (for instance) via ssh:
+Other option if you have a test LA environment you can use their database. For this you can tune your `mysql` connections (for instance) via `ssh`:
 
 ```bash
 ssh -L 33060:127.0.0.1:3306 ubuntu@your_la_demo -N -f
 ```
 
-and setup that port in your deve configuration:
+and setup that port in your development configuration:
 
 ```
 dataSource.url=jdbc\:mysql\://localhost:33060/specieslists?autoReconnect=true&connectTimeout=0&useUnicode=true&characterEncoding=UTF-8
 ```
 Don't forget to match your mysql user & password with those configured in your LA test environment.
 
-You can use this also to tunnel solr and cassandra conections.
+You can use this also to tunnel `solr` and `cassandra` connections.
+
+## General ALA development/contribution recommendations
+
+When doing pull requests (PRs):
+
+- try to follow the current code indentation and style. Avoid unnecessary refactorizations.
+- try send a unique PR per functionality, fix, or enhancement so it's more easy to review and merge. Don't send big PR with different changes (FIXME explain this better).
+- try only add additions and changes to English typically at `grails/i18n/messages.properties`. Other translations are done via [crowdin](https://crowdin.com/project/ala-i18n) and later synchronized automatically.
 
 ## More information
 
