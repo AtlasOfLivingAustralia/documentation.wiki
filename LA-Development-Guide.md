@@ -14,7 +14,7 @@
 
 ## Introduction
 
-This is an unofficial guide to setup and ALA development environment and start to contribute to ALA code base and adapt it to your needs.
+This is an unofficial guide to setup and ALA development environment and start to contribute to ALA code base and adapt it to your node needs.
 
 **Disclaimer**: Software forks and custom code changes are sometimes quite easy to do, but quite hard to maintain, even [for Google](https://www.theinquirer.net/inquirer/news/3084097/google-wants-to-unfork-android-back-to-the-linux-kernel). So we recommend to try to generalize your software customizations and send Pull Requests to ALA repositories, so your code can be useful to other LA nodes (and also maintained by all of us).
 
@@ -123,6 +123,16 @@ Intellij will index, compile and build our code:
 Now you can run your project:
 
 ![intellij build](/AtlasOfLivingAustralia/documentation/wiki/img/intellij-run.png)
+
+
+So you can see in your console something like:
+
+```
+2020-01-16 13:05:41.745  INFO --- [           main] au.org.ala.bie.Application               : Started Application in 8.767 seconds (JVM running for 10.183)
+Grails application running at http://localhost:8080 in environment: development
+```
+
+and some browser tab will open pointing to your running instance: http://localhost:8080 .
 
 In many cases this will fail because we need some LA module configuration (similar to the one created by `ansible` in `/data/*/config/` and also access to some database (depending on the module).
 
