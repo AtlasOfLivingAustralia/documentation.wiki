@@ -15,7 +15,7 @@
 
 This is an unofficial guide to setup and ALA development environment and start to contribute to ALA code base and adapt it to your needs.
 
-Disclaimer: Software forks and custom code changes are sometimes quite easy to do, but quite hard to maintain, even [for Google](https://www.theinquirer.net/inquirer/news/3084097/google-wants-to-unfork-android-back-to-the-linux-kernel). So we recommend to try to generalize your software customizations and send Pull Requests to ALA repositories, so your code can be useful to other LA nodes (and also maintained by all of us).
+**Disclaimer**: Software forks and custom code changes are sometimes quite easy to do, but quite hard to maintain, even [for Google](https://www.theinquirer.net/inquirer/news/3084097/google-wants-to-unfork-android-back-to-the-linux-kernel). So we recommend to try to generalize your software customizations and send Pull Requests to ALA repositories, so your code can be useful to other LA nodes (and also maintained by all of us).
 
 ## Install basic dependencies
 
@@ -123,7 +123,7 @@ Now you can run your project:
 
 ![intellij build](/AtlasOfLivingAustralia/documentation/wiki/img/intellij-run.png)
 
-In many cases this will fail because we need some module configuration (similar to the one created by ansible in `/data/*/config/` and also access to some database (depending on the module).
+In many cases this will fail because we need some LA module configuration (similar to the one created by `ansible` in `/data/*/config/` and also access to some database (depending on the module).
 
 Some LA modules don't require db connections (like `regions`, or `biocache-hub`) so we can point our development configuration to some production biocache-service, spatial, etc to do our dev tests.
 
