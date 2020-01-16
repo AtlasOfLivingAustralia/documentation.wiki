@@ -12,9 +12,9 @@
 
 ## Introduction
 
-This is an unofficial Guide to setup and ALA development environment and start to contribute to ALA code base.
+This is an unofficial guide to setup and ALA development environment and start to contribute to ALA code base and adapt it to your needs.
 
-Disclaimer: Software forks and custom code changes are sometimes quite easy to do, but quite hard to maintain, even [for Google](https://www.theinquirer.net/inquirer/news/3084097/google-wants-to-unfork-android-back-to-the-linux-kernel). So we recommend to try to generalize your software customizations and send Pull Requests to ALA repositories, so your code can be useful to other LA nodes (and also maintained).
+Disclaimer: Software forks and custom code changes are sometimes quite easy to do, but quite hard to maintain, even [for Google](https://www.theinquirer.net/inquirer/news/3084097/google-wants-to-unfork-android-back-to-the-linux-kernel). So we recommend to try to generalize your software customizations and send Pull Requests to ALA repositories, so your code can be useful to other LA nodes (and also maintained by all of us).
 
 ## Install basic dependencies
 
@@ -43,6 +43,8 @@ sudo apt install maven
 
 ## Clone the ALA module you are interested in
 
+In this guide we'll use `ala-bie` as sample:
+
 ```bash
 git clone https://github.com/AtlasOfLivingAustralia/ala-bie.git
 cd ala-bie
@@ -50,11 +52,11 @@ cd ala-bie
 
 ## Install grails
 
-Install the grails version that uses the ALA module you are interesed in:
+Install the grails version that uses the ALA module you are interested in:
 
 ```bash
 grep grailsVersion gradle.properties
-# In our cloned module ala-bie shows nowadays grailsVersion=3.2.11 so:
+# Doing this in our cloned module ala-bie shows that nowadays grailsVersion=3.2.11 so:
 
 sdk install grails 3.2.11
 ```
@@ -98,34 +100,41 @@ ala-bie-1.4.20.war  ala-bie-1.4.20.war.original
 ```bash
 sudo snap install intellij-idea-community --classic
 ```
-Run Intellij from Ubuntu "Activities" and choose default options, like sugested plugins.
+Run Intellij from Ubuntu "Activities" and choose default options, like suggested plugins.
 
 ## Import the ALA module in intellij
 
-In our example, as ala-bie is a grails project, check the[intellij documentation about [Creating Grails Application from Existing Code﻿](https://www.jetbrains.com/help/idea/creating-grails-application-from-existing-code.html).
+In our example, as `ala-bie` is a grails project, check the Intellij documentation about [Creating Grails Application from Existing Code﻿](https://www.jetbrains.com/help/idea/creating-grails-application-from-existing-code.html).
 
 Select "Import project" in main Intellij dialog:
+
 ![Import project](/AtlasOfLivingAustralia/documentation/wiki/img/intellij-import.png)
 
 In your project structure select `build.grandle` file:
+
 ![Import project](/AtlasOfLivingAustralia/documentation/wiki/img/intellij-build-gradle.png)
 
-Intellij will index, compile and build the code:
+Intellij will index, compile and build our code:
 
 ![intellij build](/AtlasOfLivingAustralia/documentation/wiki/img/intellij-build.png)
 
-Now you can run your just imported grail project:
+Now you can run your project:
 
 ![intellij build](/AtlasOfLivingAustralia/documentation/wiki/img/intellij-run.png)
 
-Anyway this will fail because we need some module configuration (similar to the one created by ansible in `/data/*/config/` and also access to some database (depending on the module):
+Anyway this will fail because we need some module configuration (similar to the one created by ansible in `/data/*/config/` and also access to some database (depending on the module).
+
+That is some LA modules don't require db connections (like regions, or biocache-hub) so we can point our development configuration to some production biocache-service, spatial, etc to do our dev tests.
 
 ## Development configuration
 
 Your LA module will look to `/data` for configuration properties like in production. So we need to generate some configuration. A fast way to generate many of these configurations is to use ansible, locally with the help of the LA ansible generator:
+
 https://github.com/living-atlases/generator-living-atlas/wiki/Generating-updated-LA-configuration-properties-files
 
 ## Development databases
+
+You need some local database (mysql, postgresql, mongo, etc) to run your LA module correctly in local, but exists other options like to have some VM, vagrant or docker environment. Also you can tunnel you db connections via ssh.
 
 Some ALA modules are using docker to get a development database easily, for instance:
 
@@ -138,9 +147,11 @@ Other option if you have a test LA enviroment you can use their database. For th
 ssh -L 33060:127.0.0.1:3306 ubuntu@your_la_demo -N -f
 ```
 
-and setup that port
+and setup that port in your deve configuration:
 
 ```
 dataSource.url=jdbc\:mysql\://localhost:33060/specieslists?autoReconnect=true&connectTimeout=0&useUnicode=true&characterEncoding=UTF-8
 ```
-And don't forget to match your mysql user & password configuration with those of your LA test environment.
+Don't forget to match your mysql user & password with those configured in your LA test environment.
+
+You can use this also to tunnel solr and cassandra conections.
