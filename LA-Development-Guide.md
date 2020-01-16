@@ -9,6 +9,7 @@
 * [Import the ALA module in intellij](#import-the-ala-module-in-intellij)
 * [Development configuration](#development-configuration)
 * [Development databases](#development-databases)
+* [More information](#more-information)
 
 ## Introduction
 
