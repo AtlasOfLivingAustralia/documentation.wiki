@@ -8,10 +8,8 @@ A good way to start is here :
 
 To contribute in the i18n project, please visit the page of the project: [https://crowdin.com/project/ala-i18n/](https://crowdin.com/project/ala-i18n/) and request your participation to one of managers.
 
-** Note:
-
- * If you use Crowdin on your website, don't forget to add the Crowdin logo on your pages.
+**Note**: If you use Crowdin on your website, don't forget to add the Crowdin logo on your pages.
 
 ## How to include language selector in your project:
 
-All the informations you'll need is here : [http://grails.org/plugin/lang-selector](http://grails.org/plugin/lang-selector).
+All the information you'll need is here : [[ALA Internationalization (i18n)]].
