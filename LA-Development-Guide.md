@@ -9,6 +9,7 @@
 * [Import the ALA module in Intellij](#import-the-ala-module-in-intellij)
 * [Development configuration](#development-configuration)
 * [Development databases](#development-databases)
+* [Patching ALA](#patching-ala)
 * [General ALA development/contribution recommendations](#general-ala-developmentcontribution-recommendations)
 * [More information](#more-information)
 
@@ -189,7 +190,7 @@ This is the faster way to do it (in short term), but has several inconveniences:
 
 But the prefered way to do this is to create a general patch (not specific to any custom node) and send a Pull Request to the ala-bie ALA repository, so others nodes can get this fix.
 
-This is what @angelicalleite did [in this PR](https://github.com/AtlasOfLivingAustralia/ala-bie/pull/51/files). Thanks!
+This is what @angelicalleite did [in this PR](https://github.com/AtlasOfLivingAustralia/ala-bie/pull/51/files). Thanks!q
 
 > No problem should ever have to be solved twice.
 *How To Become A Hacker. Eric S. Raymond, 2001*
