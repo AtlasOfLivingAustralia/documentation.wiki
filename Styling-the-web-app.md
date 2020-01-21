@@ -39,7 +39,8 @@ These applications are use a banner, footer and head html block that you can cus
 
 If you want to integrate also things like CAS authentication links, or language menus you need a more advanced banner/head/footer.
 
-For instance `ala-bootstrap3` library [replace](https://github.com/AtlasOfLivingAustralia/ala-bootstrap3/blob/887e3b7467454a8e5321a4b2d7a1e37f76b9c2d8/grails-app/taglib/au/org/ala/bootstrap3/HeaderFooterTagLib.groovy#L218) some `::tags::` in the `generic.gsp`
+For instance `ala-bootstrap3` dependency library [replace](https://github.com/AtlasOfLivingAustralia/ala-bootstrap3/blob/887e3b7467454a8e5321a4b2d7a1e37f76b9c2d8/grails-app/taglib/au/org/ala/bootstrap3/HeaderFooterTagLib.groovy#L218) some `::tags::` when rendering the layout:
+
 ```
 content = content.replaceAll(/::headerFooterServer::/, headerAndFooterBaseURL)
 content = content.replaceAll(/::centralServer::/, alaBaseURL)
