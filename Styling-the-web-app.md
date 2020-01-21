@@ -51,3 +51,6 @@ content = content.replaceAll(/::loginStatus::/, signedInOutClass)
 ```
 
 So this tags used in your header/footer/banner html files are replaced with the correct urls when rendered. See the use in [commonui-bs3-2019](https://github.com/AtlasOfLivingAustralia/commonui-bs3-2019/blob/master/banner.html#L55).
+
+For information about how to add a lang selector, [[see this|ALA-Internationalization-(i18n)#ui-lang-selection-via-htmljs]].
+
