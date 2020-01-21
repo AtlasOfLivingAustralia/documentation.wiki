@@ -56,7 +56,7 @@
     * [[Presentation|Presentation]]    
 * Customization
     * [[LA Development Guide|LA-Development-Guide]]
-    * [[Basic styling of web apps|Styling-the-web-app]]
+    * [[Styling the web apps|Styling-the-web-app]]
     * [[Cases of customisation|Cases-of-customisations]]
     * [[MySQL modifications|MySQL-modifications]]
 * Internationalization (i18n)
