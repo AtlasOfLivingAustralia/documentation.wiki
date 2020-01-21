@@ -190,14 +190,14 @@ generate a new war, and deploy your custom war to your `bie` server.
 This is the faster way to do it (in short term), but has several inconveniences:
 - You have to maintain this little change over time, that is, the next time you want to update the `bie` service, you should update your fork and merge these kind of small changes with new ALA upstream code.
 - Other LA portals need to do the same effort. Identify where the code is, modify it, generate a new war, etcetera. A waste of time if some other portal had solved this already.
-- Also It's easy to lose this change over time or to discorauge you to update your ALA software because of these customizations.
-
-The prefered way to do this is to create a general patch (not specific to any national node) and send a Pull Request to the `ala-bie` ALA repository, so others nodes can get this fix in the future.
-
-This is what [@angelicalleite](https://github.com/angelicalleite) did [in this PR](https://github.com/AtlasOfLivingAustralia/ala-bie/pull/51/files). Thanks!
+- Also, it's easy to lose this change over time or to discorauge you to update your ALA software because of these customizations.
 
 > No problem should ever have to be solved twice.
 *Eric S. Raymond, 2001*
+
+The prefered way to do this is to create a general patch (not specific to any national node) and send a Pull Request to the `ala-bie` ALA repository, so others nodes can get this fix in the future.
+
+This is what [@angelicalleite](https://github.com/angelicalleite) did [in this PR](https://github.com/AtlasOfLivingAustralia/ala-bie/pull/51/files). Thanks indeed!
 
 ## General ALA development/contribution recommendations
 
