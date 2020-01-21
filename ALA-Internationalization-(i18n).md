@@ -19,10 +19,11 @@ These properties files are now packaged as mentioned in [ala-i18n](https://githu
 
 ALA uses [jquery-i18n-properties](https://github.com/jquery-i18n-properties/jquery-i18n-properties) plugin to translate charts, etc. 
 
-You can use this plugin also to translate some parts of your branding via customization of your `header.html` and `footer.html` to create your lang selector menu or lang buttons. For that use the `lang` parameter in UI elements urls that we mentioned previously, locale browser detection.
+You can use this plugin also to translate some parts of your branding via customization of your `header.html` and `footer.html` to create your lang selector menu or lang buttons. For that use the `lang` parameter in UI elements urls that we mentioned previously, locale browser detection. 
 
-Probably you have to persist this user lang selection somehow. In the future we can try to use 
-[CookieLocaleResolver](https://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/web/servlet/i18n/CookieLocaleResolver.html) in all ALA modules. 
+Currently the ALA modules only store the `lang` url parameter selection for the session (30 minutes), so while we don't use other strategy to remember the user lang selection like grails [CookieLocaleResolver](https://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/web/servlet/i18n/CookieLocaleResolver.html) or storing it in `userdetails`, you can try some [workaround as Spain did here](https://github.com/GBIFes/commonui-bs3-2019/blob/gbifes/assets/js/i18n_init.js).
+
+For the rest of header/footer strings to internationalize [here a sample of usage](https://github.com/GBIFes/commonui-bs3-2019/blob/bbe22fa1afe779e5eb0681d6d08e59e5bb08d589/assets/js/i18n_menus.js#L77).
 
 ## UI lang selection via Grails
 
