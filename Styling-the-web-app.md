@@ -16,9 +16,9 @@ These applications are use a banner, footer and head html block that you can cus
 ## Examples
 
 ### GBIF Spain
-* banner.html  http://auth.gbif.es/banner.html
-* head.html http://auth.gbif.es/head.html
-* footer.html http://auth.gbif.es/footer.html
+* banner.html  https://datos.gbif.es/banner.html
+* head.html https://datos.gbif.es/head.html
+* footer.html https://datos.gbif.es/footer.html
 
 ### NBN UK
 
