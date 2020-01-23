@@ -35,6 +35,8 @@ If for some reason, you are not yet using your definitive domain, or the DNS it'
 
 You should add this entries also in your`/etc/hosts` of your virtual servers so they can see each other, `demo` resolves `spatial` and vice-versa.
 
+You can use this [host ansible role](https://galaxy.ansible.com/ypsman/hosts) for this task.
+
 ## Access to your Servers
 
 ### Default user (ubuntu)
