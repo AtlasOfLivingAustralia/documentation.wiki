@@ -10,6 +10,7 @@
     * [[Infrastructure Requirements]]
     * [[Before Start Your LA Installation]]
     * [[LA Quick Start Guide]]
+    * [[FAQ]]
 * Support
     * [[LA Netiquette. Asking the smart way]]
     * [[Troubleshooting]]
