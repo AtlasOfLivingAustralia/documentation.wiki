@@ -204,7 +204,7 @@ As a last step for a basic LA usage you can [[configure some Species pages and s
 
 ## Any problem?
 
-Have a look to our [[troubleshooting]] page, and if it's not enough, try to [[search for support|LA-Netiquette.-Asking-the-smart-way]].
+Have a look to our [[troubleshooting]] page,our [[FAQ]], and if it's not enough, try to [[search for support|LA-Netiquette.-Asking-the-smart-way]].
 
 ### Other useful links
 
