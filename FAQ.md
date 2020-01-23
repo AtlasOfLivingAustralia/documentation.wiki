@@ -1,3 +1,9 @@
+# Frequently Asked Questions (FAQ)
+
+## Table of Contents
+
+* [So what happens when i rerun the ansible? it doesn’t like make two versions of everything?](#so-what-happens-when-i-rerun-the-ansible-it-doesnt-like-make-two-versions-of-everything)
+
 ## So what happens when i rerun the `ansible`? it doesn’t like make two versions of everything? 
 
 It's quite common to rerun `ansible` with `ala-install` from time to time, for instance to upgrade some LA service, etc.
