@@ -2,9 +2,9 @@
 
 ## Table of Contents
 
-* [So what happens when i rerun the ansible? it doesn’t like make two versions of everything?](#so-what-happens-when-i-rerun-the-ansible-it-doesnt-like-make-two-versions-of-everything)
-
 * [Help, I don't have access to e.g. https://collections.my.site/manage/list!](#help-i-dont-have-access-to-eg-httpscollectionsmysitemanagelist)
+
+* [So what happens when i rerun the ansible? it doesn’t like make two versions of everything?](#so-what-happens-when-i-rerun-the-ansible-it-doesnt-like-make-two-versions-of-everything)
 
 ***
 
