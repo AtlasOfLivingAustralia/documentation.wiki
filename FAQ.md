@@ -4,6 +4,16 @@
 
 * [So what happens when i rerun the ansible? it doesn’t like make two versions of everything?](#so-what-happens-when-i-rerun-the-ansible-it-doesnt-like-make-two-versions-of-everything)
 
+* [Help, I don't have access to e.g. https://collections.my.site/manage/list!](#help-i-dont-have-access-to-eg-httpscollectionsmysitemanagelist)
+
+***
+
+## Help, I don't have access to e.g. https://collections.my.site/manage/list
+
+First, check that you have the correct roles assigned to your user, see [User-Roles-and-Services](https://github.com/AtlasOfLivingAustralia/documentation/wiki/User-Roles-and-Services). Adding the ADMIN role is actually not enough to get admin rights to manage the collectory. 
+
+If you have the correct rights, it may be a problem with the auth cache. Try logging out and in again, or logging in with a different browser.
+
 ## So what happens when i rerun the `ansible`? it doesn’t like make two versions of everything? 
 
 It's quite common to rerun `ansible` with `ala-install` from time to time, for instance to upgrade some LA service, etc.
