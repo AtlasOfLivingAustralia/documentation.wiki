@@ -33,9 +33,9 @@ Note: When this wiki table is completed, would be great to update the table `use
 
 ## First ROLE_ADMIN user after installing CAS
 
-After first install of CAS you should register in:
+After the first install of CAS you should register a new user using:
 https://auth.example.com/userdetails/registration/createAccount
-look up your `userid` in mysql `emmet` table:
+If you have used the generator, you can check my-la-cas-inventory.yml file for the mysql root username, and my-la-local-passwords.yml to get the corresponding password. SSH to the server you are running CAS on, and look up your `userid` in mysql `emmet` database:
 
 ```SELECT * FROM `emmet`.`users`;```
 
