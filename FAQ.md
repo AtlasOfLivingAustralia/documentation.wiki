@@ -2,7 +2,7 @@
 
 ## Table of Contents
 
-* [Help, I don't have access to my Collectoy Admin section, e.g. <a href="https://collections.my.site/admin/" rel="nofollow">https://collections.my.site/admin/</a> !](#help-i-dont-have-access-to-my-collectoy-admin-section-eg-httpscollectionsmysiteadmin-)
+* [Help, I don't have access to my Collectoy Admin section, e.g. https://collections.my.site/admin/ !](#help-i-dont-have-access-to-my-collectoy-admin-section-eg-httpscollectionsmysiteadmin-)
 * [So what happens when I rerun the ansible? it doesn’t like make two versions of everything?](#so-what-happens-when-i-rerun-the-ansible-it-doesnt-like-make-two-versions-of-everything)
 * [If I change some variable in my inventories, shall I run all these roles and tasks again?](#if-i-change-some-variable-in-my-inventories-shall-i-run-all-these-roles-and-tasks-again)
 * [Collectory cache role cache isses](#collectory-cache-role-cache-isses)
@@ -10,7 +10,7 @@
 
 ***
 
-## Help, I don't have access to my Collectory Admin section, e.g. https://collections.my.site/admin/ !
+## Help, I don't have access to my Collectory Admin section, e.g. `https://collections.my.site/admin/` !
 
 First, check that you have the correct roles assigned to your user, see [User-Roles-and-Services](https://github.com/AtlasOfLivingAustralia/documentation/wiki/User-Roles-and-Services). Adding only the `ADMIN` role is actually not enough to get admin rights to manage the `collectory`.
 
@@ -69,6 +69,6 @@ In other words, in you deploy `https://biocache.l-a.site/` and later `https://bi
 
 But if you deploy `https://biocache.l-a.site/` and later `https://biocache-ws.l-a.site/` you will suffer some `CORS` issue you have to solve later.
 
-Probably ALA uses /ws/ paths in different servers so they don't suffer these issues.
+Probably ALA uses biocache ana biocache/ws/ in different servers (same with bie/species) so they don't suffer these issues.
 
 We are trying to find some patch to improve both situations.
