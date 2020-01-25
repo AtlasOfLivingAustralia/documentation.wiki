@@ -18,6 +18,8 @@ To take into account when configuring each module.
 
 We have some test domain (`https://l-a.site`) to testing, demos, etc. If you need to use it for your demo,  just ask. The idea is to use a small subdomain for each national portal demo (`https://es.l-a.site`, `https://tz.l-a.site`).
 
+See our [[FAQ|FAQ#so-what-happens-when-i-rerun-the-ansible-it-doesnt-like-make-two-versions-of-everything]] for more information and current issues.
+
 ## DNS
 
 Configure your DNS for your domain and subdomains and your new servers IPS or:
