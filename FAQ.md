@@ -5,7 +5,7 @@
 * [Help, I don't have access to my Collectoy Admin section, e.g. https://collections.my.site/admin/ !](#help-i-dont-have-access-to-my-collectoy-admin-section-eg-httpscollectionsmysiteadmin-)
 * [So what happens when I rerun the ansible? it doesn’t like make two versions of everything?](#so-what-happens-when-i-rerun-the-ansible-it-doesnt-like-make-two-versions-of-everything)
 * [If I change some variable in my inventories, shall I run all these roles and tasks again?](#if-i-change-some-variable-in-my-inventories-shall-i-run-all-these-roles-and-tasks-again)
-* [Collectory cache role cache isses](#collectory-cache-role-cache-isses)
+* [Collectory cache issues](#collectory-cache-issues)
 * [Should I use subdomains or /pathnames/ for my LA Services?](#should-i-use-subdomains-or-pathnames-for-my-la-services)
 
 ***
@@ -43,7 +43,7 @@ to reload that service. This is more faster that `service tomcat7 restart`.
 
 Other services has a `/alaAdmin/` interface with a button to reload the configuration.
 
-## Collectory cache role cache isses
+## Collectory cache issues
 
 There is also some weird aspect with `collectory` and `biocache caches` [when running in the same server](https://github.com/living-atlases/generator-living-atlas/blob/163002e7c10fbb4f8459b91be77e3ab07f3074a3/generators/app/templates/quick-start-inventory.yml#L237)
 
