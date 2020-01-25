@@ -2,13 +2,36 @@
 
 ## Table of Contents
 
-* [Help, I don't have access to my Collectoy Admin section, e.g. https://collections.my.site/admin/ !](#help-i-dont-have-access-to-my-collectoy-admin-section-eg-httpscollectionsmysiteadmin-)
+* [Should I use subdomains or /pathnames/ for my LA Services?](#should-i-use-subdomains-or-pathnames-for-my-la-services)
+* [Help, I don't have access to my Collectory Admin section, e.g. https://collections.my.site/admin/ !](#help-i-dont-have-access-to-my-collectory-admin-section-eg-httpscollectionsmysiteadmin-)
 * [So what happens when I rerun the ansible? it doesn’t like make two versions of everything?](#so-what-happens-when-i-rerun-the-ansible-it-doesnt-like-make-two-versions-of-everything)
 * [If I change some variable in my inventories, shall I run all these roles and tasks again?](#if-i-change-some-variable-in-my-inventories-shall-i-run-all-these-roles-and-tasks-again)
 * [Collectory cache issues](#collectory-cache-issues)
-* [Should I use subdomains or /pathnames/ for my LA Services?](#should-i-use-subdomains-or-pathnames-for-my-la-services)
 
 ***
+
+## Should I use subdomains or /pathnames/ for my LA Services?
+
+When you are planning your LA node you have to choose which domain and/our subdomains to use, and in definitive how your urls will looks like.
+
+Some nodes prefer to use subdomains urls like `https://services.l-a.site` and others like `https://l-a.site/services/` using pathnames. You can have a lock to this [[LA node list|LA-Nodes-and-Components]] for some samples. It's up to you the election.
+
+With samples:
+
+- `https://biocache.l-a.site/` and `https://biocache-ws.l-a.site/` (for the biocache webservices)
+- or `https://biocache.l-a.site/ and https://biocache.l-a.site/ws/` or even `https://l-a.site/biocache/` and `https://l-a.site/biocache/ws/`
+
+However, nowadays both options have some minor issue that we are trying to solve:
+- if you use always subdomains, you probably get some `CORS` errors
+- when you use  `/paths/` and you install several LA modules in the same server with the same hostname via `ansible`, the `nginx_vhost` role, it will overwrite previous vhosts configurations that use the same hostname. See [ala-install#256](https://github.com/AtlasOfLivingAustralia/ala-install/issues/256) and some [workaound](https://github.com/living-atlases/generator-living-atlas#caveats).
+
+In other words, in you deploy `https://biocache.l-a.site/` and later `https://biocache.l-a.site/ws/` in the same sever, at the end `ningx_vhost` role will be only configured with the last one executed.
+
+But if you deploy `https://biocache.l-a.site/` and later `https://biocache-ws.l-a.site/` you will suffer some `CORS` issue you have to solve later.
+
+Probably ALA uses biocache ana biocache/ws/ in different servers (same with bie/species) so they don't suffer these issues.
+
+We are trying to find some patch to improve both situations.
 
 ## Help, I don't have access to my Collectory Admin section, e.g. `https://collections.my.site/admin/` !
 
@@ -50,25 +73,3 @@ There is also some weird aspect with `collectory` and `biocache caches` [when ru
 
 If this `collectory` cache is disabled you'll get [ids instead of collections or institutions names](https://atlaslivingaustralia.slack.com/archives/CCTFGEU1G/p1565813838113900) in some parts or `biocache` searches like charts and facets.
 
-## Should I use subdomains or /pathnames/ for my LA Services?
-
-When you are planning your LA node you have to choose which domain and/our subdomains to use, and in definitive how your urls will looks like.
-
-Some nodes prefer to use subdomains urls like `https://services.l-a.site` and others like `https://l-a.site/services/` using pathnames. You can have a lock to this [[LA node list|LA-Nodes-and-Components]] for some samples. It's up to you the election.
-
-With samples:
-
-- `https://biocache.l-a.site/` and `https://biocache-ws.l-a.site/` (for the biocache webservices)
-- or `https://biocache.l-a.site/ and https://biocache.l-a.site/ws/` or even `https://l-a.site/biocache/` and `https://l-a.site/biocache/ws/`
-
-However, nowadays both options have some minor issue that we are trying to solve:
-- if you use always subdomains, you probably get some `CORS` errors
-- when you use  `/paths/` and you install several LA modules in the same server with the same hostname via `ansible`, the `nginx_vhost` role, it will overwrite previous vhosts configurations that use the same hostname. See [ala-install#256](https://github.com/AtlasOfLivingAustralia/ala-install/issues/256) and some [workaound](https://github.com/living-atlases/generator-living-atlas#caveats).
-
-In other words, in you deploy `https://biocache.l-a.site/` and later `https://biocache.l-a.site/ws/` in the same sever, at the end `ningx_vhost` role will be only configured with the last one executed.
-
-But if you deploy `https://biocache.l-a.site/` and later `https://biocache-ws.l-a.site/` you will suffer some `CORS` issue you have to solve later.
-
-Probably ALA uses biocache ana biocache/ws/ in different servers (same with bie/species) so they don't suffer these issues.
-
-We are trying to find some patch to improve both situations.
