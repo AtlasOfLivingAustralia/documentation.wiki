@@ -29,6 +29,8 @@
       * [Solr Suggester error: Suggester was not build](#solr-suggester-error-suggester-was-not-build)
       * [Solr test queries](#solr-test-queries)
    * [APIs](#apis)
+   * [Sampling](#sampling)
+      * [You get java.util.NoSuchElementException: None.get when sampling](#you-get-javautilnosuchelementexception-noneget-when-sampling)
    * [Ingestion](#ingestion)
       * [You get an error similar to Exception in thread "main" java.lang.Exception: Unable to load resourceUid, a primary key value was missing on record 1](#you-get-an-error-similar-to-exception-in-thread-main-javalangexception-unable-to-load-resourceuid-a-primary-key-value-was-missing-on-record-1)
    * [Nameindex and BIE issues](#nameindex-and-bie-issues)
