@@ -1,6 +1,6 @@
-There are two type of data here : those who are added by the administrator, and those who are objects created by the GBIF.org (objects contained in the IPT).
+There are two type of data here: those who are added by the administrator, and those who are objects created by the GBIF.org (objects contained in the IPT).
 
-One of the administrators rights is to upload data on ALA portal ; there different types :
+One of the administrators rights is to upload data on LA portal; there are different types :
 
 • Metadata: collections, institutions, data providers, data hubs, contact, data resources
 • Configuration data: providerCode, providerMaps
@@ -11,26 +11,23 @@ You will find below a schema showing how the data type works together.
 ![Diagram about data type](https://drive.google.com/file/d/1ouLP_mrsqDrNqrr81gkEPk5T27po7wmA/view?usp=sharing)
 
 1. One Institution can have many Collections.
-2. One Collection can have just one Institution
+2. One Collection belongs to just one Institution
 3. One Data Provider can have many Data Resources, many Collections or many Institutions.
-4. One Data Resource can have one or more Institutions and one Data 
-Provider but can be link to many Collections and many Institutions.
+4. One Data Resource can have one or more Institutions and one Data Provider but can be link to many Collections and many Institutions.
 5. One Data Hub can have many Collections, Institutions and Data Resources.
 
 ## Type of data
 
-The addition of objects in the portal is carried out via the administration pages so, the first step is to login in order to see it. The figure below is is the customization made by GBIF France but you will be able to see the same menu.
+The addition of these elements in the collectory service is carried out via the administration pages so, the first step is to login (something like `https://collectory.l-a.site/admin`)  in order to see it. The figure below is is the customization made by GBIF France but you will be able to see the same menu.
 
 ![GBIF France example](https://drive.google.com/file/d/10niUTOL3AqfJm2zFzUnkrotBWVpHK1O5/view?usp=sharing)
 
-You can add a collection directly from this page using the add collection link. 
+You can add a collection directly from this page using the "Add collection" link.
 For the other objects, you will need to go by the “See all [name_Object] “ page. A link “Add [name_Object]” will be display and will lead you to the add form of the object.
-
 
 ### Collection
 
 To create a new collection, either you go with the “Add a collection” on the administration page or on the visualisation page of Collections; or you can create a collection when you create a new data provider.
-
 
 ### Data provider
 
@@ -42,7 +39,7 @@ To create a new institution, information will be requested among which: Site col
 
 ### Data Hub
 
-To create a data hub, you need to add basic informations as name, url, etc. but you also need to specify collections, institutions and data resources link to this Hub. For more configuration and how it works, we invite you to read the chapter about the architecture
+To create a data hub, you need to add basic informations as name, url, etc. but you also need to specify collections, institutions and data resources link to this Hub. For more configuration and how it works, we invite you to read the chapter about the architecture.
 
 ### Contact
 
