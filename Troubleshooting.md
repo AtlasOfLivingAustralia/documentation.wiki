@@ -354,6 +354,12 @@ If you do some queries in `cassandra` and `solr` and you don't see nothing stran
 
 See [the API wiki page](https://github.com/AtlasOfLivingAustralia/documentation/wiki/ALA-API) for more info.
 
+### Sampling
+
+#### You get `java.util.NoSuchElementException: None.get` when sampling
+
+This is because the value of `sample.field` was set to `none` in `biocache-config.properties` file aka `sample_field` in your inventory. 
+
 ### Ingestion
 
 #### You get an error similar to `Exception in thread "main" java.lang.Exception: Unable to load resourceUid, a primary key value was missing on record 1`
