@@ -31,7 +31,7 @@ But if you deploy `https://biocache.l-a.site/` and `https://biocache-ws.l-a.site
 
 Probably ALA uses `biocache` and `biocache/ws/` in different servers (same with bie/species) so they don't suffer these issues.
 
-We are trying to find some patch to `ala-install` to improve both situations.
+We are trying to find [some patch](https://github.com/AtlasOfLivingAustralia/ala-install/pull/366) to `ala-install` to improve both situations.
 
 ## Help!, I don't have access to my Collectory Admin section, e.g. `https://collections.my.site/admin/`
 
