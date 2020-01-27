@@ -87,9 +87,9 @@ If not, you will have to configure your [/etc/hosts](https://en.wikipedia.org/wi
 123.123.123.123   tanbif.or.tz collectory.tanbif.or.tz records.tanbif.or.tz biocache.tanbif.or.tz images.tanbif.or.tz lists.tanbif.or.tz regions.tanbif.or.tz spatial.tanbif.or.tz auth.tanbif.or.tz 
 ```
 
-### Cassandra hostname
+## Request SSL certificate/s.
 
-Verify that the cassandra VM hostname match the hostname you will selected for biocache-db in your ansible inventory to prevent [cassandra start failures](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Troubleshooting#cassandra-does-not-start).
+If you want to use SSL in your site (recommended) request or generate [via letsencrypt](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Using-Letsencrypt-in-your-LA-node) your certificates before deploying your services so they start correctly. 
 
 ## Solr limits
 
