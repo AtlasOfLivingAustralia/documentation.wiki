@@ -25,7 +25,7 @@ However, nowadays both options have some minor issue that we are trying to solve
 1. if you use always subdomains for every LA module, you probably get some `CORS` errors than normal
 1. when you use  `/paths/` and you install several LA modules in the same server with the same hostname via `ansible`, the `nginx_vhost` role, it will overwrite previous vhosts configurations that use the same hostname. See [ala-install#256](https://github.com/AtlasOfLivingAustralia/ala-install/issues/256).
 
-In other words, in you deploy `https://biocache.l-a.site/` and later `https://biocache.l-a.site/ws/` in the same server, at the end `ningx_vhost` ansible role will only configure the last one (because the first is overwriten).
+In other words, if you deploy `https://biocache.l-a.site/` and later `https://biocache.l-a.site/ws/` in the same server, at the end `ningx_vhost` ansible role will only configure the last one (because the first is overwritten).
 
 But if you deploy `https://biocache.l-a.site/` and `https://biocache-ws.l-a.site/` you will suffer some extra`CORS` issue that you have to solve later. If you deploy both in the same server, this machine should receive multiple names ( `biocache.l-a.site` and `biocache-ws.l-a.site`) and `nginx` role doesn't overwrite each service `vhost` configuration.
 
