@@ -18,6 +18,8 @@ For installations requiring the indexing of large amounts of data (over 50 milli
 
 Clustering affects the installation of Apache `SOLR`, Apache Cassandra and the `biocache` command-line tools.
 
+See the [Cassandra requirements](http://cassandra.apache.org/doc/latest/operating/hardware.html) and [solr  requirements](https://stackoverflow.com/a/13703643).
+
 ### Core components for a Living Atlas 
 
 The core set of components that an Living Atlas will require as a starting point are the following:
