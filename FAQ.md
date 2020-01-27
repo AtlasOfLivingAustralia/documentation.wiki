@@ -3,7 +3,7 @@
 ## Table of Contents
 
 * [Should I use subdomains or /pathnames/ for my LA Services?](#should-i-use-subdomains-or-pathnames-for-my-la-services)
-* [Help, I don't have access to my Collectory Admin section, e.g. https://collections.my.site/admin/ !](#help-i-dont-have-access-to-my-collectory-admin-section-eg-httpscollectionsmysiteadmin-)
+* [Help!, I don't have access to my Collectory Admin section, e.g. https://collections.my.site/admin/](#help-i-dont-have-access-to-my-collectory-admin-section-eg-httpscollectionsmysiteadmin)
 * [So what happens when I rerun the ansible? it doesn’t like make two versions of everything?](#so-what-happens-when-i-rerun-the-ansible-it-doesnt-like-make-two-versions-of-everything)
 * [If I change some variable in my inventories, shall I run all these roles and tasks again?](#if-i-change-some-variable-in-my-inventories-shall-i-run-all-these-roles-and-tasks-again)
 * [Collectory cache issues](#collectory-cache-issues)
@@ -14,26 +14,26 @@
 
 When you are planning your LA node you have to choose which domain and/our subdomains to use, and in definitive how your urls will looks like.
 
-Some nodes prefer to use subdomains urls like `https://services.l-a.site` and others like `https://l-a.site/services/` using pathnames. You can have a lock to this [[LA node list|LA-Nodes-and-Components]] for some samples. It's up to you the election.
+Some nodes prefer to use subdomains urls like `https://services.l-a.site` and others like `https://l-a.site/services/` using pathnames. You can have a lock to this [[LA node list|LA-Nodes-and-Components]] for some production urls. It's up to you the election.
 
-With samples:
+With more samples:
 
-- `https://biocache.l-a.site/` and `https://biocache-ws.l-a.site/` (for the biocache webservices)
-- or `https://biocache.l-a.site/ and https://biocache.l-a.site/ws/` or even `https://l-a.site/biocache/` and `https://l-a.site/biocache/ws/`
+1. `https://biocache.l-a.site/` and `https://biocache-ws.l-a.site/` (for the biocache webservices)
+1. or `https://biocache.l-a.site/ and https://biocache.l-a.site/ws/` or even `https://l-a.site/biocache/` and `https://l-a.site/biocache/ws/`
 
 However, nowadays both options have some minor issue that we are trying to solve:
-- if you use always subdomains, you probably get some `CORS` errors
-- when you use  `/paths/` and you install several LA modules in the same server with the same hostname via `ansible`, the `nginx_vhost` role, it will overwrite previous vhosts configurations that use the same hostname. See [ala-install#256](https://github.com/AtlasOfLivingAustralia/ala-install/issues/256) and some [workaound](https://github.com/living-atlases/generator-living-atlas#caveats).
+1. if you use always subdomains for every LA module, you probably get some `CORS` errors than normal
+1. when you use  `/paths/` and you install several LA modules in the same server with the same hostname via `ansible`, the `nginx_vhost` role, it will overwrite previous vhosts configurations that use the same hostname. See [ala-install#256](https://github.com/AtlasOfLivingAustralia/ala-install/issues/256) and some [workaound](https://github.com/living-atlases/generator-living-atlas#caveats).
 
-In other words, in you deploy `https://biocache.l-a.site/` and later `https://biocache.l-a.site/ws/` in the same sever, at the end `ningx_vhost` role will be only configured with the last one executed.
+In other words, in you deploy `https://biocache.l-a.site/` and later `https://biocache.l-a.site/ws/` in the same sever, at the end `ningx_vhost` ansible role will only configure the last one (because the first is overwriten).
 
-But if you deploy `https://biocache.l-a.site/` and later `https://biocache-ws.l-a.site/` you will suffer some `CORS` issue you have to solve later.
+But if you deploy `https://biocache.l-a.site/` and later `https://biocache-ws.l-a.site/` you will suffer some extra`CORS` issue that you have to solve later.
 
-Probably ALA uses biocache ana biocache/ws/ in different servers (same with bie/species) so they don't suffer these issues.
+Probably ALA uses `biocache` and `biocache/ws/` in different servers (same with bie/species) so they don't suffer these issues.
 
-We are trying to find some patch to improve both situations.
+We are trying to find some patch to `ala-install` to improve both situations.
 
-## Help, I don't have access to my Collectory Admin section, e.g. `https://collections.my.site/admin/` !
+## Help!, I don't have access to my Collectory Admin section, e.g. `https://collections.my.site/admin/`
 
 First, check that you have the correct roles assigned to your user, see [User-Roles-and-Services](https://github.com/AtlasOfLivingAustralia/documentation/wiki/User-Roles-and-Services). Adding only the `ADMIN` role is actually not enough to get admin rights to manage the `collectory`.
 
