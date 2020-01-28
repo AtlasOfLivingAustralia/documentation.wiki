@@ -97,7 +97,9 @@ sudo chown solr:solr /data/solr/data/biocache-reindex-2/data/index
 
 When complete you should see files with names like `_13l.cfe`, `_13l.cfs`, `_13l.si` in `/data/solr/data/biocache-reindex-2/data/index`.
 
-Note, that when you have added some fields (like new spatial layers), some extras steps should be done to be shown in the index, to update the schema:
+### Take into account new fields in the schema
+
+When you have added some fields (like new spatial layers), some extras steps should be done to be shown that new fields in the index, to update the schema:
 
 ```
 cd /data/solr/data/biocache-reindex-2/conf
@@ -106,7 +108,7 @@ cp ../data/index/conf/schema.xml schema.xml
 # remove the managed-schema.xml so schema.xml is used after core reload.
 rm managed-schema.xml
 ```
-and reload the core to get the new (layers) fields.
+and reload the core to get the new (layers) fields working.
 
 ## Swapping cores
 
