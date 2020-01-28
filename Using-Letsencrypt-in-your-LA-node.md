@@ -18,10 +18,10 @@ We explain here how to use `letsencrypt` certificates with ALA.
 
 ## certbot ansible role
 
-You can create an playbook to auto request your `letsencrypt` certs via the [coopdevs.certbot_nginx](https://github.com/coopdevs/certbot_nginx) role. Some sample configuration:
+You can create an playbook to auto request your `letsencrypt` certs via the [coopdevs.certbot_nginx](https://github.com/coopdevs/certbot_nginx) role. Some sample configuration for some server:
 
 ```
-- hosts: your, servers
+- hosts: yourserver
   tasks:
   - include_role:
       name: coopdevs.certbot_nginx
@@ -39,6 +39,8 @@ You can create an playbook to auto request your `letsencrypt` certs via the [coo
 ```
 
 This will request a certificate for each subdomain. Later you can configure the certs in your `ansible` inventories, and rerun `ansible`.
+
+Recommendation: Group your LA domains per each server where you will deploy it.
 
 ## certbot manual installation
 
