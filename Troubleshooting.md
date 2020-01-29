@@ -362,7 +362,7 @@ See [the API wiki page](https://github.com/AtlasOfLivingAustralia/documentation/
 
 #### Error creating bean with name qidCacheDao: Unsatisfied dependency expressed through field searchDAO
 
-Despiste of the message, it seems that for some reason `biocache-service` is not connecting to `solr`/`cassandra` at startup.
+Despite of that weird message, it seems that for some reason `biocache-service` is not connecting to `solr`/`cassandra` at startup.
 
 After check that `solr` and `cassandra` are working and accessible from you `biocache-service` VM, you should restart tomcat.
 
