@@ -8,7 +8,7 @@ One of the administrators rights is to upload data on LA portal; there are diffe
 
 You will find below a schema showing how the data type works together.
 
-![Diagram about data type](https://drive.google.com/file/d/1ouLP_mrsqDrNqrr81gkEPk5T27po7wmA/view?usp=sharing)
+![Diagram about data type](/AtlasOfLivingAustralia/documentation/wiki/img/ALA-doc-Resume-diagram_01.PNG)
 
 1. One Institution can have many Collections.
 2. One Collection belongs to just one Institution
@@ -20,7 +20,7 @@ You will find below a schema showing how the data type works together.
 
 The addition of these elements in the collectory service is carried out via the administration pages so, the first step is to login (something like `https://collectory.l-a.site/admin`)  in order to see it. The figure below is is the customization made by GBIF France but you will be able to see the same menu.
 
-![GBIF France example](https://drive.google.com/file/d/10niUTOL3AqfJm2zFzUnkrotBWVpHK1O5/view?usp=sharing)
+![GBIF France example](/AtlasOfLivingAustralia/documentation/wiki/img/ALA-doc-Resume-diagram_02.PNG)
 
 You can add a collection directly from this page using the "Add collection" link.
 For the other objects, you will need to go by the “See all [name_Object] “ page. A link “Add [name_Object]” will be display and will lead you to the add form of the object.
@@ -45,6 +45,6 @@ To create a data hub, you need to add basic informations as name, url, etc. but 
 
 You can create contact directly on the menu dedicated to them but you can also create contact when you create an institution, a collection, a data provider or a data hub.
 
-![Contact form example](https://drive.google.com/file/d/1CZmpGYp6QxZ8YBI1ZAOnBiqjSjfHD3uQ/view?usp=sharing)
+![Contact form example](/AtlasOfLivingAustralia/documentation/wiki/img/ALA-doc-Resume-diagram_03.PNG)
 
 You can also add role to a contact, it is an open variable so you can add what you want and then you can say if you want him to manage the resource, if you want him to be inform by any annotation made on his occurrence and if this contact is the primary contact of the resource. If yes, you will see the name on the public page.
