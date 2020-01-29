@@ -29,6 +29,8 @@
       * [Solr Suggester error: Suggester was not build](#solr-suggester-error-suggester-was-not-build)
       * [Solr test queries](#solr-test-queries)
    * [APIs](#apis)
+   * [Biocache](#biocache)
+      * [Error creating bean with name qidCacheDao: Unsatisfied dependency expressed through field searchDAO](#error-creating-bean-with-name-qidcachedao-unsatisfied-dependency-expressed-through-field-searchdao)
    * [Sampling](#sampling)
       * [You get java.util.NoSuchElementException: None.get when sampling](#you-get-javautilnosuchelementexception-noneget-when-sampling)
    * [Ingestion](#ingestion)
