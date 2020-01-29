@@ -356,6 +356,25 @@ If you do some queries in `cassandra` and `solr` and you don't see nothing stran
 
 See [the API wiki page](https://github.com/AtlasOfLivingAustralia/documentation/wiki/ALA-API) for more info.
 
+### Biocache
+
+#### Error creating bean with name qidCacheDao: Unsatisfied dependency expressed through field searchDAO
+
+Despiste of the message, it seems that for some reason `biocache-service` is not connecting to `solr`/`cassandra` at startup.
+
+After check that `solr` and `cassandra` are working and accessible from you `biocache-service` VM, you should restart tomcat.
+
+Verify your `DNS` or `/etc/host` and check what you have configured in `/data/biocache/config` for `cassandra` an `solr` and try connect with the same names ports. For instance:
+
+```
+$ nc biocache-store.l-a.site 9042 -v
+Connection to biocache-store.l-a.site 9042 port [tcp/*] succeeded!
+
+$ nc index.l-a.site 8983  -v
+Connection to index.l-a.site 8983 port [tcp/*] succeeded!
+```
+Take into account also that `cassandra` can be more slow starting up that tomcat `biocache-service`, so this can happen if you start your different servers at the same time and `biocache-service` starts before your `cassandra`.
+
 ### Sampling
 
 #### You get `java.util.NoSuchElementException: None.get` when sampling
