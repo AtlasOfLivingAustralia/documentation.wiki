@@ -18,7 +18,7 @@ Depending on your servers and LA software deployment you should open these TCP p
 - 80,443: http/s
 - 8009,8080: tomcat
 - 8983: solr
-- 7000, 7001, 9042, 9160: cassandra
+- 7000, 7001, 9042, 9142, 9160: cassandra
 - 8070, 9000, 9001, 9002: auth (cas, userdetails, etc)
 - 9101: image service (alternative to default 8080)
 
