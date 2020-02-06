@@ -77,7 +77,9 @@ IdentityFile ~/.ssh/some_key
 user ubuntu
 ```
 
-### hosts & hostsnames
+### hosts & hostsnames 
+
+Test servers connectivity and local names resolution.
 
 If you using real DNS domains and/or subdomains check that your VMs has correct hostnames, and can are reachable between them.
 
