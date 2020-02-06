@@ -97,7 +97,9 @@ If these basic services are not running correctly, other depending modules will 
 
 Probably one of the first things you wanna do is to [[style your LA modules|Styling-the-web-app]] with your branding.
 
-The `ala-demo` playbook and the LA ansible generator installs for you some basic branding to start with in `/srv/yourdomain.org/www`. But you can get more information in the previous link.
+The `ala-demo` playbook and the LA ansible generator installs for you some basic branding in `/srv/yourdomain.org/www`. But you can get more information in the previous link.
+
+The https://github.com/living-atlases/base-branding is a good start in order to have a more advanced branding to start with and personalize.
 
 ### Logger basic configuration
 
