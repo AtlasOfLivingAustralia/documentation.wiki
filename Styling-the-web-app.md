@@ -55,3 +55,6 @@ So this tags used in your header/footer/banner html files are replaced with the 
 
 For information about how to add a lang selector, [[see this|ALA-Internationalization-(i18n)#ui-lang-selection-via-htmljs]].
 
+## LA Base styling
+
+The https://github.com/living-atlases/base-branding is a good start in order to have an advanced branding to start with.
