@@ -32,6 +32,13 @@ In this page we document how to:
     1. Use “Add to Map > Areas > Gazetteer Polygon”
     2. Use “Add to Map > Areas > Select from Polygon Layer”
 
+### Copy your new layers to your `biocache-store`
+
+With something like:
+``` 
+scp -i your-ssh-key spacial.l-a.site:/data/spatial-data/layer/*{shp,dbf,prj,shx} /data/biocache/layers
+```
+
 ## Load a grid file into spatial service
 
 Examples can be downloaded from: [http://www.worldclim.org/current](http://www.worldclim.org/current). Look for the BioClim layers. You can get an example of grid layers [here](https://drive.google.com/open?id=1Slquk2wAR_tc0_xq4Mb9YtjzzSWH0Pnh). If you are only testing, use a 10 minute grid (smaller). *Note*: the zips from this website will fail. Uploads require a zip with a single set of `HDR`, `BIL`, `PRJ` and `bil.aux.xml` files).
