@@ -35,6 +35,7 @@
       * [You get java.util.NoSuchElementException: None.get when sampling](#you-get-javautilnosuchelementexception-noneget-when-sampling)
    * [Ingestion](#ingestion)
       * [You get an error similar to Exception in thread "main" java.lang.Exception: Unable to load resourceUid, a primary key value was missing on record 1](#you-get-an-error-similar-to-exception-in-thread-main-javalangexception-unable-to-load-resourceuid-a-primary-key-value-was-missing-on-record-1)
+      * [Wrong number of records in collections after ingestion](#wrong-number-of-records-in-collections-after-ingestion)
    * [Nameindex and BIE issues](#nameindex-and-bie-issues)
       * ["null has been blacklisted" error](#null-has-been-blacklisted-error)
       * [Duplicate author names](#duplicate-author-names)
