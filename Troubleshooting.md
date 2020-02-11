@@ -392,6 +392,12 @@ identifyarecord` is configured correctly:
 
 ![](/AtlasOfLivingAustralia/documentation/wiki/img/dr-connection-parameters.png)
 
+#### Wrong number of records in collections after ingestion
+
+This is usually a [[mapping issue|Data-mappings]]. But sometimes if numbers don't match can be a wrong data. For instance after renaming some faulty `occurrences.txt to `occurrences.csv` and loading it with `libreoffice` we see:
+
+![](/AtlasOfLivingAustralia/documentation/wiki/img/wrong-occurrences.png)
+
 ### Nameindex and BIE issues
 
 #### "null has been blacklisted" error
