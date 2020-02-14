@@ -34,7 +34,9 @@ and have a `ROLE_ADMIN`. See [[Roles|User-Roles-and-Services]] for more info. Th
 
 ## Some API keys variables and usages
 
-TODO
+### Configurable API Keys
+
+_Work in progress_
 
 - `ansible/roles/biocache-hub/templates/config/config.properties:biocache.apiKey={{biocache_api_key|default('not-your-api-key')}}`
 (...)
