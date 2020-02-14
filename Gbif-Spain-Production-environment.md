@@ -12,25 +12,26 @@ Our main infrastructure is hosted in the [CSIC-IFCA datacenter](https://ifca.uni
 | [colecciones.gbif.es](https://colecciones.gbif.es)   | collectory                       |
 | [registros.gbif.es](https://registros.gbif.es  )     | biocache-hub                     |
 | [registros-ws.gbif.es](https://registros-ws.gbif.es) | biocache-service                 |
-| [jenkins.gbif.es](https://jenkins.gbif.es)           | biocache-cli, cassandra, jenkins |
-| [index.gbif.es](https://index.gbif.es)               | solr                             |
-| [geo-ws.gbif.es](https://geo-ws.gbif.es)             | geoserver, layer-service         |
+| biocaches-store-0.gbif.es                            | biocache-cli, cassandra, jenkins |
+| index.gbif.es                                        | solr                             |
+| [espacial.gbif.es](https://espacial.gbif.es)         | spatial, geoserver, layer-service|
 | [regiones.gbif.es](https://regiones.gbif.es)         | regions                          |
 | [listas.gbif.es](https://listas.gbif.es)             | species lists                    |
 | [especies.gbif.es](https://especies.gbif.es)         | species                          |
 | [especies-ws.gbif.es](https://especies-ws.gbif.es)   | species service                  |
 | [logger.gbif.es](https://logger.gbif.es)             | logger                           |
-| [imágenes.gbif.es](https://imágenes.gbif.es)         | images                           |
+| [imagenes.gbif.es](https://imagenes.gbif.es)         | images                           |
 | [auth.gbif.es](https://auth.gbif.es/cas)             | Auth CAS service                 |
 | [demo.gbif.es](https://demo.gbif.es)                 | demo site                        |
 
 ### Instances and components diagram
 
-<img src="https://github.com/gbifes/gbifes-branding/blob/master/docs/infra.png" width="700">
+![GBIF LA infra](/AtlasOfLivingAustralia/documentation/wiki/img/es-infra.png)
+
 
 ### Branding
 
-Our custom branding is [in this github repo](https://github.com/GBIFes/gbifes-branding).
+Our custom branding is [in this github repo](https://github.com/GBIFes/gbifes-branding-es6).
 
 ### Backup system
 
