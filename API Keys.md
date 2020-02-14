@@ -8,7 +8,7 @@
 
 As far we know there are three types of API keys in ALA:
 
-- External API keys: That is Google Maps, trove, eol, maxmind, etc, keys
+- External API keys: That is Google Maps, trove, bhl, maxmind, flickr, etc, keys
 - Old ALA keys: Simple secrets strings configured in modules config/propierties used to authorize some update operations by other modules and trusted components
 - New ALA keys: The same but generated and validated in the `apikey` service, that is `https://auth.l-a.site/apikey`
 
@@ -35,3 +35,63 @@ and have a `ROLE_ADMIN`. See [[Roles|User-Roles-and-Services]] for more info. Th
 ## Some API keys variables and usages
 
 TODO
+
+- `ansible/roles/biocache-hub/templates/config/config.properties:biocache.apiKey={{biocache_api_key|default('not-your-api-key')}}`
+(...)
+
+- `ansible/roles/biocache-hub/templates/config/config.properties:webservice.apiKey={{biocache_api_key|default('not-your-api-key')}}`
+(...)
+
+- `ansible/roles/biocache-hub/templates/config/config.properties:bieApiKey={{ bie_index_api_key | default('') }}`
+(...)
+
+- `ansible/roles/biocache-properties/templates/biocache-config.properties:imageservice.api.key={{ image_service_apiKey | default('Define images API key in inventory file') }}`
+(...)
+
+- `ansible/roles/biocache-properties/templates/biocache-config.properties:registry.api.key={{ registry_api_key | default('') }}`
+(...)
+
+- `ansible/roles/biocache-properties/templates/biocache-config.properties:doi.service.apiKey={{ doi_service_apiKey | default('Define API key in inventory file') }} `
+(...)
+
+- `ansible/roles/collectory/templates/config/collectory-config.properties:api_key={{ api_key | default('XxXXXXXXXXXXXXXXXXXXXXXXX') }}`
+(...)
+
+- `ansible/roles/collectory/templates/config/collectory-config.properties:gbifEndorsingNodeKey={{ gbif_endorsing_node_key | default('') }}`
+(...)
+
+- `ansible/roles/collectory/templates/config/collectory-config.properties:gbifInstallationKey={{ gbif_installation_key | default('') }}`
+(...)
+
+- `ansible/roles/bie-hub/defaults/main.yml:bie_index_api_key:`
+(...)
+
+- `ansible/roles/bie-hub/defaults/main.yml:trove_api_key:`
+(...)
+
+- `ansible/roles/bie-hub/templates/bie-hub-config.properties:bieService.apiKey={{ bie_index_api_key }}`
+(...)
+
+- `ansible/roles/bie-hub/templates/bie-hub-config.properties:speciesList.apiKey={{ speciesList_api_key }}`
+(...)
+
+- `ansible/roles/bie-hub/templates/bie-hub-config.properties:literature.trove.apikey={{ trove_api_key }}`
+(...)
+
+- `ansible/roles/bie-index/templates/bie-index-config.yml:  apikey:`
+(...)
+
+- `ansible/roles/spatial-hub/templates/spatial-hub-config.yml:api_key: {{ spatial_service_api_key  | default('') }}`
+(...)
+
+- `ansible/roles/spatial-service/templates/spatial-service-config.yml:serviceKey: {{ spatial_service_service_key  | default('') }}`
+(...)
+
+- `ansible/roles/spatial-service/templates/spatial-service-config.yml:slaveKey: "{{ spatial_service_slave_key | default('') }}"`
+(...)
+
+- `ansible/roles/spatial-service/templates/spatial-service-config.yml:serviceKey: "{{ spatial_service_service_key | default('') }}"`
+(...)
+
+- `ansible/roles/spatial-service/templates/spatial-service-config.yml:api_key: {{ spatial_service_api_key  | default('') }}`
+(...)
