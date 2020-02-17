@@ -9,6 +9,7 @@
 * [Postfix re-configuration](#postfix-re-configuration)
   * [Testing emails send from your server](#testing-emails-send-from-your-server)
 * [Configure cas-management](#configure-cas-management)
+* [Next steps](#next-steps)
 
 <!--te-->
 
@@ -113,4 +114,8 @@ You should test other domains like @yahoo @hotmail etc and see if emails are sen
 You would the default service configured in:
 `http://auth.l-a.site/cas-management/services/default`
 changing the name, and adding "Delegated Authentication" if you decide to use Google, Github, Facebook, etc authentication services.
+
+### Next steps
+
+With `CAS`, `userdetails` and `apikeys` running you should [[create and configure your API Keys|API-Keys]] in your inventories.
 
