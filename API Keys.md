@@ -20,7 +20,7 @@ These keys [are verified externally via /ws/check](https://github.com/AtlasOfLiv
 
 As a sample:
 
-- in BIE this is used [to allow a write call that updateImages (preferred one)](https://github.com/AtlasOfLivingAustralia/bie-index/blob/2d1c6581ef892b2ff74e6138e6c57027713161b6/src/main/resources/public/openapi.yml#L787)
+- in BIE this is used [to allow a write call that updateImages (preferred ones)](https://github.com/AtlasOfLivingAustralia/bie-index/blob/2d1c6581ef892b2ff74e6138e6c57027713161b6/src/main/resources/public/openapi.yml#L787)
 but not for the rest of calls.
 - in Specieslist is used [to allow create a new list via webservice](https://github.com/AtlasOfLivingAustralia/specieslist-webapp/blob/27b240eb76f56f1073366d3945c85cbc27ca5701/grails-app/controllers/au/org/ala/specieslist/WebServiceController.groovy#L328).
 - in Biocache [many operations](https://github.com/AtlasOfLivingAustralia/biocache-service/search?q=shouldPerformOperation&unscoped_q=shouldPerformOperation) are performed if there are requested by a correct user or a correct API Key.
@@ -56,20 +56,20 @@ For creating API keys you should be authenticated in you CAS system via `https:/
 
 ### Configurable API Keys
 
+
+| Module  | config variable  | ansible variable  | Description  |
+|:-:|:-:|:-:|:-:|
+| collectory | `security.apikey.checkEnabled` | `api_key_check_enabled`| If enabled `true` Collectory Webservices authenticate `POST`, `PUT` and `DELETE` calls via valid new api keys. The IPT of data providers can be scanned also via a scan call authenticated with an API Key. |
+| collectory | `gbifEndorsingNodeKey` | `gbif_endorsing_node_key` | |
+| collectory | `gbifInstallationKey`|`gbif_installation_key`| |
+| collectory | `api_key` | `api_key` |[code](https://github.com/AtlasOfLivingAustralia/ala-install/blob/7f59713fa40f5fcfb3af0969b97ebc8a75ea0913/ansible/roles/collectory/templates/config/collectory-config.properties#L36) |
+| biocache-hub | `biocache.apiKey`|` biocache_api_key` | Used to perform some update operations over `biocache-service`, like `addAssertion`, `deleteAssertion`, `getRecords`.|
+| biocache-hub | `bieApiKey` | `bie_index_api_key` | It seems that is used by Preferred Species (TODO: recheck this in the code).|
+
+
+#### Others
+
 _Work in progress_
-
-- ```
-  ansible/roles/biocache-hub/templates/config/config.properties:
-  biocache.apiKey={{biocache_api_key|default('not-your-api-key')}}
-  ```
-  Used to perform some update operations over `biocache-service`, like `addAssertion`, `deleteAssertion`, `getRecords` .
-
-- ```
-  ansible/roles/biocache-hub/templates/config/config.properties:
-  bieApiKey={{ bie_index_api_key | default('') }}
-  ```
-
-  It seems that is used by Preferred Species (TODO: recheck this in the code).
 
 - ```
   ansible/roles/biocache-properties/templates/biocache-config.properties:
@@ -92,23 +92,6 @@ _Work in progress_
 
 (...)
 
-- ```
-  ansible/roles/collectory/templates/config/collectory-config.properties:
-  api_key={{ api_key | default('XxXXXXXXXXXXXXXXXXXXXXXXX') }}
-```
-
-(...)
-
-- ```
-  ansible/roles/collectory/templates/config/collectory-config.properties:
-  gbifEndorsingNodeKey={{ gbif_endorsing_node_key | default('') }}```
-
-(...)
-
-- ```
-  ansible/roles/collectory/templates/config/collectory-config.properties:
-  gbifInstallationKey={{ gbif_installation_key | default('') }}
-```
 
 (...)
 
