@@ -36,10 +36,11 @@ You should request and configure (via, for instance, your ansible inventories) s
 - Trove API Key (used by species): https://help.nla.gov.au/trove/building-with-trove/api
 - BHL API key (used also by species): https://www.biodiversitylibrary.org/getapikey.aspx
 - Maxmind (the company providing the geoip database): https://dev.maxmind.com/geoip/geoipupdate/
+
 If you want to use external authentication via CAS (like Google, Github, Facebook, etc authentication):
 - https://apereo.github.io/cas/5.1.x/installation/OAuth-OpenId-Authentication.html
 
-Configure in your inventories these keys:
+Configure in your inventories these keys setting:
 
 - `google_api_key` and `google_apikey`
 - `trove_api_key`
