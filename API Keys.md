@@ -30,7 +30,7 @@ but not for the rest of calls.
 
 ### Non ALA keys
 
-You request some API Keys from external services in order to ALA use it and work properly, and configure via your ansible inventories:
+You should request and configure (via, for instance, your ansible inventories) some API Keys from external services in order to ALA modules work properly:
 
 - Google Map API Key (used by several services like Biocache or Spatial): https://developers.google.com/maps/documentation/javascript/get-api-key
 - Trove API Key (used by species): https://help.nla.gov.au/trove/building-with-trove/api
