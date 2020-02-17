@@ -64,7 +64,7 @@ FIXME(review/rewrite this sentence).
 
 _Work in progress_
 
-| Module/role  | config variable  | ansible variable  | Description  |
+| Module / role  | config variable  | ansible variable  | Description  |
 |:-:|:-:|:-:|:-:|
 | collectory | `security.apikey.checkEnabled` | `api_key_check_enabled`| If enabled `true` Collectory Webservices authenticate `POST`, `PUT` and `DELETE` calls via valid new api keys. The IPT of data providers can be scanned also via a scan call authenticated with an API Key. |
 | collectory | `gbifEndorsingNodeKey` | `gbif_endorsing_node_key` | GBIF connection info |
