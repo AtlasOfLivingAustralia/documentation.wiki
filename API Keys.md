@@ -64,21 +64,21 @@ FIXME(review/rewrite this sentence).
 
 _Work in progress_
 
-| Module / role  | config variable  | ansible variable  | Description  |
+| Module / role  | config variable </sub> | <sub>ansible variable  | Description  |
 |:-:|:-:|:-:|:-:|
-| collectory | `security.apikey.checkEnabled` | `api_key_check_enabled`| <sub>If enabled `true` Collectory Webservices authenticate `POST`, `PUT` and `DELETE` calls via valid new api keys. The IPT of data providers can be scanned also via a scan call authenticated with an API Key.</sub> |
-| collectory | `gbifEndorsingNodeKey` | `gbif_endorsing_node_key` | <sub>GBIF connection info</sub> |
-| collectory | `gbifInstallationKey`|`gbif_installation_key`| <sub>GBIF connection info</sub> |
-| collectory | `api_key` | `api_key` | <sub>It seems and old type ALA key, and should match the `registry_api_key` used in other roles like `biocache-properties` and `specieslists`</sub> |
-| biocache-hub | `biocache.apiKey`|` biocache_api_key` | <sub>Used to perform some update operations over `biocache-service`, like `addAssertion`, `deleteAssertion`, `getRecords`.</sub> |
-| biocache-hub | `bieApiKey` | `bie_index_api_key` | <sub>It seems that is used by Preferred Species (TODO: recheck this in the code).</sub> |
-| biocache-properties | `registry.api.key` | `registry_api_key` | <sub>This key should match collectory `api_key`</sub> |
-| biocache-properties | `imageservice.api.key` | `image_service_apiKey` | <sub>FIXME</sub> |
-| biocache-properties | `doi.service.apiKey` | `doi_service_apiKey` | <sub>FIXME</sub> |
-| species-list | `registryApiKey` | `registry_api_key` | <sub>This key should match collectory `api_key`</sub> |
-| bie-hub | `bieService.apiKey` | `bie_index_api_key` | <sub>FIXME</sub> |
-| bie-hub | `speciesList.apiKey` | `speciesList_api_key` | <sub>FIXME</sub> |
-| spatial-hub | `api_key` | `spatial_service_api_key` | <sub>FIXME</sub> |
-| spatial-service | `api_key` | `spatial_service_api_key` | <sub>FIXME</sub> |
-| spatial-service | `serviceKey` | `spatial_service_service_key` | <sub>FIXME</sub> |
-| spatial-service | `slaveKey` | `spatial_service_slave_key` | <sub>FIXME</sub> |
+| collectory | <sub>`security.apikey.checkEnabled`</sub> | <sub>`api_key_check_enabled`| <sub>If enabled `true` Collectory Webservices authenticate `POST`, `PUT` and `DELETE` calls via valid new api keys. The IPT of data providers can be scanned also via a scan call authenticated with an API Key.</sub> |
+| collectory | <sub>`gbifEndorsingNodeKey`</sub> | <sub>`gbif_endorsing_node_key`</sub> | <sub>GBIF connection info</sub> |
+| collectory | <sub>`gbifInstallationKey`</sub> | <sub>`gbif_installation_key`</sub> | <sub>GBIF connection info</sub> |
+| collectory | <sub>`api_key`</sub> | <sub>`api_key`</sub> | <sub>It seems and old type ALA key, and should match the `registry_api_key` used in other roles like `biocache-properties` and `specieslists`</sub> |
+| biocache-hub | <sub>`biocache.apiKey` </sub>| <sub>` biocache_api_key`</sub> | <sub>Used to perform some update operations over `biocache-service`, like `addAssertion`, `deleteAssertion`, `getRecords`.</sub> |
+| biocache-hub | <sub>`bieApiKey`</sub> | <sub>`bie_index_api_key`</sub> | <sub>It seems that is used by Preferred Species (TODO: recheck this in the code).</sub> |
+| biocache-properties | <sub>`registry.api.key`</sub> | <sub>`registry_api_key`</sub> | <sub>This key should match collectory `api_key`</sub> |
+| biocache-properties | <sub>`imageservice.api.key`</sub> | <sub>`image_service_apiKey`</sub> | <sub>FIXME</sub> |
+| biocache-properties | <sub>`doi.service.apiKey`</sub> | <sub>`doi_service_apiKey`</sub> | <sub>FIXME</sub> |
+| species-list | <sub>`registryApiKey`</sub> | <sub>`registry_api_key`</sub> | <sub>This key should match collectory `api_key`</sub> |
+| bie-hub | <sub>`bieService.apiKey`</sub> | <sub>`bie_index_api_key`</sub> | <sub>FIXME</sub> |
+| bie-hub | <sub>`speciesList.apiKey`</sub> | <sub>`speciesList_api_key`</sub> | <sub>FIXME</sub> |
+| spatial-hub | <sub>`api_key`</sub> | <sub>`spatial_service_api_key`</sub> | <sub>FIXME</sub> |
+| spatial-service | <sub>`api_key`</sub> | <sub>`spatial_service_api_key`</sub> | <sub>FIXME</sub> |
+| spatial-service | <sub>`serviceKey`</sub> | <sub>`spatial_service_service_key`</sub> | <sub>FIXME</sub> |
+| spatial-service | <sub>`slaveKey`</sub> | <sub>`spatial_service_slave_key`</sub> | <sub>FIXME</sub> |
