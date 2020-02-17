@@ -53,16 +53,18 @@ Configure in your inventories these keys setting:
 
 For creating API keys you should be authenticated in you CAS system via `https://auth.l-a.site/cas/login` and have a `ROLE_ADMIN`. See [[Roles|User-Roles-and-Services]] for more info. Then you will able to create keys in your `https://auth.l-a.site/apikey`.
 
+In general is better to use these generated new keys in old new LA deployments instead of the dummy keys provider in the sample inventories.
+FIXME(review/rewrite this sentence).
 
-## Some API keys variables and usages
+## Some configurable API keys variables and usages
 
 _Work in progress_
 
 | Module/role  | config variable  | ansible variable  | Description  |
 |:-:|:-:|:-:|:-:|
 | collectory | `security.apikey.checkEnabled` | `api_key_check_enabled`| If enabled `true` Collectory Webservices authenticate `POST`, `PUT` and `DELETE` calls via valid new api keys. The IPT of data providers can be scanned also via a scan call authenticated with an API Key. |
-| collectory | `gbifEndorsingNodeKey` | `gbif_endorsing_node_key` | |
-| collectory | `gbifInstallationKey`|`gbif_installation_key`| |
+| collectory | `gbifEndorsingNodeKey` | `gbif_endorsing_node_key` | GBIF connection info |
+| collectory | `gbifInstallationKey`|`gbif_installation_key`| GBIF connection info |
 | collectory | `api_key` | `api_key` | It seems and old type ALA key, and should match the `registry_api_key` used in other roles like `biocache-properties` and `specieslists` |
 | biocache-hub | `biocache.apiKey`|` biocache_api_key` | Used to perform some update operations over `biocache-service`, like `addAssertion`, `deleteAssertion`, `getRecords`.|
 | biocache-hub | `bieApiKey` | `bie_index_api_key` | It seems that is used by Preferred Species (TODO: recheck this in the code).|
