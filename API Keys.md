@@ -66,19 +66,19 @@ _Work in progress_
 
 | Module / role  | config variable  | ansible variable  | Description  |
 |:-:|:-:|:-:|:-:|
-| collectory | `security.apikey.checkEnabled` | `api_key_check_enabled`| If enabled `true` Collectory Webservices authenticate `POST`, `PUT` and `DELETE` calls via valid new api keys. The IPT of data providers can be scanned also via a scan call authenticated with an API Key. |
-| collectory | `gbifEndorsingNodeKey` | `gbif_endorsing_node_key` | GBIF connection info |
-| collectory | `gbifInstallationKey`|`gbif_installation_key`| GBIF connection info |
-| collectory | `api_key` | `api_key` | It seems and old type ALA key, and should match the `registry_api_key` used in other roles like `biocache-properties` and `specieslists` |
-| biocache-hub | `biocache.apiKey`|` biocache_api_key` | Used to perform some update operations over `biocache-service`, like `addAssertion`, `deleteAssertion`, `getRecords`.|
-| biocache-hub | `bieApiKey` | `bie_index_api_key` | It seems that is used by Preferred Species (TODO: recheck this in the code).|
-| biocache-properties | `registry.api.key` | `registry_api_key` | This key should match collectory `api_key` |
-| biocache-properties | `imageservice.api.key` | `image_service_apiKey` | FIXME |
-| biocache-properties | `doi.service.apiKey` | `doi_service_apiKey` | FIXME |
-| species-list | `registryApiKey` | `registry_api_key` | This key should match collectory `api_key` |
-| bie-hub | `bieService.apiKey` | `bie_index_api_key` | FIXME |
-| bie-hub | `speciesList.apiKey` | `speciesList_api_key` | FIXME |
-| spatial-hub | `api_key` | `spatial_service_api_key` | FIXME |
-| spatial-service | `api_key` | `spatial_service_api_key` | FIXME |
-| spatial-service | `serviceKey` | `spatial_service_service_key` | FIXME |
-| spatial-service | `slaveKey` | `spatial_service_slave_key` | FIXME |
+| collectory | `security.apikey.checkEnabled` | `api_key_check_enabled`| <sub>If enabled `true` Collectory Webservices authenticate `POST`, `PUT` and `DELETE` calls via valid new api keys. The IPT of data providers can be scanned also via a scan call authenticated with an API Key.</sub> |
+| collectory | `gbifEndorsingNodeKey` | `gbif_endorsing_node_key` | <sub>GBIF connection info</sub> |
+| collectory | `gbifInstallationKey`|`gbif_installation_key`| <sub>GBIF connection info</sub> |
+| collectory | `api_key` | `api_key` | <sub>It seems and old type ALA key, and should match the `registry_api_key` used in other roles like `biocache-properties` and `specieslists`</sub> |
+| biocache-hub | `biocache.apiKey`|` biocache_api_key` | <sub>Used to perform some update operations over `biocache-service`, like `addAssertion`, `deleteAssertion`, `getRecords`.</sub> |
+| biocache-hub | `bieApiKey` | `bie_index_api_key` | <sub>It seems that is used by Preferred Species (TODO: recheck this in the code).</sub> |
+| biocache-properties | `registry.api.key` | `registry_api_key` | <sub>This key should match collectory `api_key`</sub> |
+| biocache-properties | `imageservice.api.key` | `image_service_apiKey` | <sub>FIXME</sub> |
+| biocache-properties | `doi.service.apiKey` | `doi_service_apiKey` | <sub>FIXME</sub> |
+| species-list | `registryApiKey` | `registry_api_key` | <sub>This key should match collectory `api_key`</sub> |
+| bie-hub | `bieService.apiKey` | `bie_index_api_key` | <sub>FIXME</sub> |
+| bie-hub | `speciesList.apiKey` | `speciesList_api_key` | <sub>FIXME</sub> |
+| spatial-hub | `api_key` | `spatial_service_api_key` | <sub>FIXME</sub> |
+| spatial-service | `api_key` | `spatial_service_api_key` | <sub>FIXME</sub> |
+| spatial-service | `serviceKey` | `spatial_service_service_key` | <sub>FIXME</sub> |
+| spatial-service | `slaveKey` | `spatial_service_slave_key` | <sub>FIXME</sub> |
