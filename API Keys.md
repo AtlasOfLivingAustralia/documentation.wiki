@@ -36,6 +36,7 @@ You should request and configure (via, for instance, your ansible inventories) s
 - Trove API Key (used by species): https://help.nla.gov.au/trove/building-with-trove/api
 - BHL API key (used also by species): https://www.biodiversitylibrary.org/getapikey.aspx
 - Maxmind (the company providing the geoip database): https://dev.maxmind.com/geoip/geoipupdate/
+- JournalMap (used by spatial-service): https://www.journalmap.org/developer/documentation/1-0
 
 If you want to use external authentication via CAS (like Google, Github, Facebook, etc authentication):
 - https://apereo.github.io/cas/5.1.x/installation/OAuth-OpenId-Authentication.html
@@ -46,6 +47,7 @@ Configure in your inventories these keys setting:
 - `trove_api_key`
 - `bhl_api_key`
 - `maxmind_account_id` and `maxmind_license_key`
+- `journalmap.api_key`
 
 ### ALA new keys
 
@@ -54,108 +56,23 @@ For creating API keys you should be authenticated in you CAS system via `https:/
 
 ## Some API keys variables and usages
 
-### Configurable API Keys
+_Work in progress_
 
-
-| Module  | config variable  | ansible variable  | Description  |
+| Module/role  | config variable  | ansible variable  | Description  |
 |:-:|:-:|:-:|:-:|
 | collectory | `security.apikey.checkEnabled` | `api_key_check_enabled`| If enabled `true` Collectory Webservices authenticate `POST`, `PUT` and `DELETE` calls via valid new api keys. The IPT of data providers can be scanned also via a scan call authenticated with an API Key. |
 | collectory | `gbifEndorsingNodeKey` | `gbif_endorsing_node_key` | |
 | collectory | `gbifInstallationKey`|`gbif_installation_key`| |
-| collectory | `api_key` | `api_key` |[code](https://github.com/AtlasOfLivingAustralia/ala-install/blob/7f59713fa40f5fcfb3af0969b97ebc8a75ea0913/ansible/roles/collectory/templates/config/collectory-config.properties#L36) |
+| collectory | `api_key` | `api_key` | It seems and old type ALA key, and should match the `registry_api_key` used in other roles like `biocache-properties` and `specieslists` |
 | biocache-hub | `biocache.apiKey`|` biocache_api_key` | Used to perform some update operations over `biocache-service`, like `addAssertion`, `deleteAssertion`, `getRecords`.|
 | biocache-hub | `bieApiKey` | `bie_index_api_key` | It seems that is used by Preferred Species (TODO: recheck this in the code).|
-
-
-#### Others
-
-_Work in progress_
-
-- ```
-  ansible/roles/biocache-properties/templates/biocache-config.properties:
-  imageservice.api.key={{ image_service_apiKey | default('Define images API key in inventory file') }}
-```
-
-(...)
-
-- ```
-  ansible/roles/biocache-properties/templates/biocache-config.properties:
-  registry.api.key={{ registry_api_key | default('') }}
-```
-
-(...)
-
-- ```
-  ansible/roles/biocache-properties/templates/biocache-config.properties:
-  doi.service.apiKey={{ doi_service_apiKey | default('Define API key in inventory file') }}
-```
-
-(...)
-
-
-(...)
-
-- ```
-  ansible/roles/bie-hub/defaults/main.yml:
-  bie_index_api_key:
-
-```
-
-(...)
-
-- ```
-  ansible/roles/bie-hub/templates/bie-hub-config.properties:
-  bieService.apiKey={{ bie_index_api_key }}
-```
-
-(...)
-
-- ```
-  ansible/roles/bie-hub/templates/bie-hub-config.properties:
-  speciesList.apiKey={{ speciesList_api_key }}
-```
-
-(...)
-
-- ```
-  ansible/roles/bie-index/templates/bie-index-config.yml:
-    apikey:
-```
-
-(...)
-
-- ```
-ansible/roles/spatial-hub/templates/spatial-hub-config.yml:
-api_key:
- {{ spatial_service_api_key  | default('') }}
-```
-
-(...)
-
-- ```
-  ansible/roles/spatial-service/templates/spatial-service-config.yml:
-  serviceKey: {{ spatial_service_service_key  | default('') }}
-```
-
-(...)
-
-- ```
-  ansible/roles/spatial-service/templates/spatial-service-config.yml:
-  slaveKey: "{{ spatial_service_slave_key | default('') }}"
-```
-
-(...)
-
-- ```
-  ansible/roles/spatial-service/templates/spatial-service-config.yml:
-  serviceKey: "{{ spatial_service_service_key | default('') }}"
-```
-
-(...)
-
-- ```
-  ansible/roles/spatial-service/templates/spatial-service-config.yml:
-  api_key: {{ spatial_service_api_key  | default('') }}
-```
-
-(...)
+| biocache-properties | `registry.api.key` | `registry_api_key` | This key should match collectory `api_key` |
+| biocache-properties | `imageservice.api.key` | `image_service_apiKey` | FIXME |
+| biocache-properties | `doi.service.apiKey` | `doi_service_apiKey` | FIXME |
+| species-list | `registryApiKey` | `registry_api_key` | This key should match collectory `api_key` |
+| bie-hub | `bieService.apiKey` | `bie_index_api_key` | FIXME |
+| bie-hub | `speciesList.apiKey` | `speciesList_api_key` | FIXME |
+| spatial-hub | `api_key` | `spatial_service_api_key` | FIXME |
+| spatial-service | `api_key` | `spatial_service_api_key` | FIXME |
+| spatial-service | `serviceKey` | `spatial_service_service_key` | FIXME |
+| spatial-service | `slaveKey` | `spatial_service_slave_key` | FIXME |
