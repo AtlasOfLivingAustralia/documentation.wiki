@@ -73,10 +73,9 @@ If you need just to test some virtual machine with some LA basic modules, the [[
 
 We are reviewing the [use](https://github.com/bioatlas/ala-docker) of [Docker](https://vertigoala.github.io/docs/) & Debian packages for simplify even more all this process.
 
-### Additional recommendation
+### Additional recommendations
 
-If you rerun your ansible installation several times, use `--skip-tags nameindex` (`--skip` is you are using the generator) or you will out of disk (and patience) fast.
-
+- If you rerun your ansible installation several times, use `--skip-tags nameindex` (`--skip` is you are using the generator) or you will out of disk (and patience) fast.
 ## Post-install
 
 ### Secure your LA platform
@@ -114,6 +113,10 @@ If you don't want to enable CAS initially, take some additional steps to [[secur
 
 The LA ansible generator simplifies a lot these tasks. For instance, you can install CAS with some simple command:
 `./ansiblew --alainstall=../ala-install cas --nodryrun` and [[some additional steps|CAS-postinstall-steps]].
+
+### Configure API Keys
+
+With `CAS`, `userdetails` and `apikeys` running you should [[create and configure your API Keys|API-Keys]].
 
 ### Configure properly a mail server
 
