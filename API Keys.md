@@ -3,6 +3,10 @@
 * [Introduction](#introduction)
 * [Creating API keys](#creating-api-keys)
 * [Some API keys variables and usages](#some-api-keys-variables-and-usages)
+  * [Creating API keys](#creating-api-keys)
+    * [Non ALA keys](#non-ala-keys)
+    * [ALA new keys](#ala-new-keys)
+* [Some configurable API keys variables and usages](#some-configurable-api-keys-variables-and-usages)
 
 ## Introduction
 
