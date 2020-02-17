@@ -28,7 +28,19 @@ but not for the rest of calls.
 
 ## Creating API keys
 
+### Non ALA keys
+
+You request some API Keys from external services in order to ALA use it and work properly, and configure via your ansible inventories:
+
+- Google Map API Key (used by several services like Biocache or Spatial): https://developers.google.com/maps/documentation/javascript/get-api-key
+- Trove API Key (used by species): https://help.nla.gov.au/trove/building-with-trove/api
+- BHL API key (used also by species): https://www.biodiversitylibrary.org/getapikey.aspx
+- Maxmind (the company providing the geoip database): https://dev.maxmind.com/geoip/geoipupdate/
+
+### ALA new keys
+
 For creating API keys you should be authenticated in you CAS system via `https://auth.l-a.site/cas/login` and have a `ROLE_ADMIN`. See [[Roles|User-Roles-and-Services]] for more info. Then you will able to create keys in your `https://auth.l-a.site/apikey`.
+
 
 ## Some API keys variables and usages
 
