@@ -65,8 +65,8 @@ _Work in progress_
 | biocache-hub | <sub>`biocache.apiKey` </sub>| <sub>` biocache_api_key`</sub> | <sub>Used to perform some update operations over `biocache-service`, like `addAssertion`, `deleteAssertion`, `getRecords`.</sub> |
 | biocache-hub | <sub>`bieApiKey`</sub> | <sub>`bie_index_api_key`</sub> | <sub>It seems that is used by Preferred Species (TODO: recheck this in the code).</sub> |
 | biocache-properties | <sub>`registry.api.key`</sub> | <sub>`registry_api_key`</sub> | <sub>This key should match collectory `api_key`</sub> |
-| biocache-properties | <sub>`imageservice.api.key`</sub> | <sub>`image_service_apiKey`</sub> | <sub>FIXME</sub> |
-| biocache-properties | <sub>`doi.service.apiKey`</sub> | <sub>`doi_service_apiKey`</sub> | <sub>FIXME</sub> |
+| biocache-properties | <sub>`imageservice.api.key`</sub> | <sub>`image_service_apiKey`</sub> | <sub>Used by `biocache-store` to upload images to the Images service</sub> |
+| biocache-properties | <sub>`doi.service.apiKey`</sub> | <sub>`doi_service_apiKey`</sub> | <sub>Used by `biocache-service` to updated the DOI service</sub> |
 | species-list | <sub>`registryApiKey`</sub> | <sub>`registry_api_key`</sub> | <sub>This key should match collectory `api_key`</sub> |
 | bie-hub | <sub>`bieService.apiKey`</sub> | <sub>`bie_index_api_key`</sub> | <sub>Used to mark preferred images</sub> |
 | bie-hub | <sub>`speciesList.apiKey`</sub> | <sub>`speciesList_api_key`</sub> | <sub>FIXME It seems that is a variable added to `ala-install` but not yet in use. </sub> |
