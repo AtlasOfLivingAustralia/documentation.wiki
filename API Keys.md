@@ -1,5 +1,7 @@
 > Everything You Always Wanted to Know About ALA API Keys But Were Afraid to Ask
 
+_Work in progress_
+
 * [Introduction](#introduction)
 * [Creating API keys](#creating-api-keys)
 * [Some API keys variables and usages](#some-api-keys-variables-and-usages)
@@ -13,12 +15,12 @@
 As far we know there are three types of API keys in ALA:
 
 - External API keys: That is Google Maps, trove, bhl, maxmind, flickr, etc, keys
-- Old ALA keys: Simple secrets strings configured in modules config/propierties used to authorize some update operations by other modules and trusted components
+- Old ALA keys: Simple secrets strings configured in modules config/properties used to authorize some update operations by other modules and trusted components
 - New ALA keys: The same but generated and validated in the `apikey` service, that is `https://auth.l-a.site/apikey`
 
 New API keys usage is a work in progress, you can see a good summary [in this issue](https://github.com/AtlasOfLivingAustralia/data-management/issues/407).
 
-One of the use of API keys is allow admins generate and configurate API Keys in modules that later can used by these modules or apps for some web service calls (for instance, those that can update our data).
+One of the use of API keys is allow admins generate and configure API Keys in modules that later can used by these modules or apps for some web service calls (for instance, those that can update our data).
 
 These keys [are verified externally via /ws/check](https://github.com/AtlasOfLivingAustralia/apikey/blob/9eee742d63d18b9a16b73c8f6cdea0eae971e307/grails-app/controllers/apikey/UrlMappings.groovy#L6).
 
@@ -28,7 +30,7 @@ As a sample:
 but not for the rest of calls.
 - in Specieslist is used [to allow create a new list via webservice](https://github.com/AtlasOfLivingAustralia/specieslist-webapp/blob/27b240eb76f56f1073366d3945c85cbc27ca5701/grails-app/controllers/au/org/ala/specieslist/WebServiceController.groovy#L328).
 - in Biocache [many operations](https://github.com/AtlasOfLivingAustralia/biocache-service/search?q=shouldPerformOperation&unscoped_q=shouldPerformOperation) are performed if there are requested by a correct user or a correct API Key.
-- Etcétera.
+- Etcetera.
 
 ## Creating API keys
 
@@ -54,8 +56,6 @@ FIXME(review/rewrite this sentence).
 
 ## Some configurable API keys variables and usages
 
-_Work in progress_
-
 | Module / role  | config variable </sub> | <sub>ansible variable  | Description  |
 |:-:|:-:|:-:|:-:|
 | collectory | <sub>`security.apikey.checkEnabled`</sub> | <sub>`api_key_check_enabled`| <sub>If enabled `true` Collectory Webservices authenticate `POST`, `PUT` and `DELETE` calls via valid new api keys. The IPT of data providers can be scanned also via a scan call authenticated with an API Key.</sub> |
@@ -63,7 +63,7 @@ _Work in progress_
 | collectory | <sub>`gbifInstallationKey`</sub> | <sub>`gbif_installation_key`</sub> | <sub>GBIF connection info</sub> |
 | collectory | <sub>`api_key`</sub> | <sub>`api_key`</sub> | <sub>It seems and old type ALA key, and should match the `registry_api_key` used in other roles like `biocache-properties` and `specieslists`</sub> |
 | biocache-hub | <sub>`biocache.apiKey` </sub>| <sub>` biocache_api_key`</sub> | <sub>Used to perform some update operations over `biocache-service`, like `addAssertion`, `deleteAssertion`, `getRecords`.</sub> |
-| biocache-hub | <sub>`bieApiKey`</sub> | <sub>`bie_index_api_key`</sub> | <sub>It seems that is used by Preferred Species (TODO: recheck this in the code).</sub> |
+| biocache-hub | <sub>`bieApiKey`</sub> | <sub>`bie_index_api_key`</sub> | <sub>It seems that is used by Preferred Species (FIXME: verify this in the code).</sub> |
 | biocache-properties | <sub>`registry.api.key`</sub> | <sub>`registry_api_key`</sub> | <sub>This key should match collectory `api_key`</sub> |
 | biocache-properties | <sub>`imageservice.api.key`</sub> | <sub>`image_service_apiKey`</sub> | <sub>Used by `biocache-store` to upload images to the Images service</sub> |
 | biocache-properties | <sub>`doi.service.apiKey`</sub> | <sub>`doi_service_apiKey`</sub> | <sub>Used by `biocache-service` to updated the DOI service</sub> |
@@ -72,5 +72,9 @@ _Work in progress_
 | bie-hub | <sub>`speciesList.apiKey`</sub> | <sub>`speciesList_api_key`</sub> | <sub>FIXME It seems that is a variable added to `ala-install` but not yet in use. </sub> |
 | spatial-hub | <sub>`api_key`</sub> | <sub>`spatial_service_api_key`</sub> | <sub>FIXME Used, for instance to send tasks to spatial-service, should match spatial-service `serviceKey` [or be a valid new API key](https://github.com/AtlasOfLivingAustralia/spatial-service/blob/462c236126d8fedd554d608ecfaed4444d88e6db/grails-app/services/au/org/ala/spatial/service/ServiceAuthService.groovy#L38)</sub> |
 | spatial-service | <sub>`api_key`</sub> | <sub>`spatial_service_api_key`</sub> | <sub>FIXME: It seems to me that this is not used in spatial-service only `serviceKey`.</sub> |
-| spatial-service | <sub>`serviceKey`</sub> | <sub>`spatial_service_service_key`</sub> | <sub>FIXME: It seeems that this is used to have several spatial-service slaves and authenticate tasks operations. Can be a valid new API key or simple match the spatial-hu `api_key`.</sub> |
-| spatial-service | <sub>`slaveKey`</sub> | <sub>`spatial_service_slave_key`</sub> | <sub>FIXME: It seeems that this is used to have several spatial-service slaves and authenticate tasks operations.</sub> |
+| spatial-service | <sub>`serviceKey`</sub> | <sub>`spatial_service_service_key`</sub> | <sub>FIXME: It seeems that this is used to have several spatial-service slaves and authenticate tasks operations. Can be a valid new API key or simple match the spatial-hub `api_key`.</sub> |
+| spatial-service | <sub>`slaveKey`</sub> | <sub>`spatial_service_slave_key`</sub> | <sub>FIXME: It seems that this is used to have several spatial-service slaves and authenticate tasks operations.</sub> |
+
+## Summary to new ALA deployments
+
+After `CAS`/`userdetails`/`apikey`
