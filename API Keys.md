@@ -77,4 +77,4 @@ FIXME(review/rewrite this sentence).
 
 ## Summary to new LA deployments
 
-After `CAS`/`userdetails`/`apikey` deployment you should generate and configure the above `ansible variables` for ALA API Keys as well as the non ALA API keys in order to integrate all LA modules and external services correctly.
+After `CAS`/`userdetails`/`apikey` deployment you should generate and configure in your inventories the above `ansible variables` for ALA API Keys as well as the non ALA API keys in order to integrate all LA modules and external services correctly.
