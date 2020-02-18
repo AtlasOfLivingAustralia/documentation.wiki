@@ -17,7 +17,7 @@
 
 This is an unofficial guide to setup and ALA development environment and start to contribute to ALA code base and adapt it to your node needs.
 
-**Disclaimer**: Software forks and custom code changes are sometimes quite easy to do, but quite hard to maintain, even [for Google](https://www.theinquirer.net/inquirer/news/3084097/google-wants-to-unfork-android-back-to-the-linux-kernel). So we recommend to try to generalize your software customizations and send Pull Requests to ALA repositories, so your code can be useful to other LA nodes (and also maintained by all of us).
+**Disclaimer**: Software forks and custom code changes are sometimes quite easy to do, but quite hard to maintain, even [for Google](https://www.androidpolice.com/2019/11/19/google-wants-android-to-use-regular-linux-kernel-potentially-improving-updates-and-security/). So we recommend to try to generalize your software customizations and send Pull Requests to ALA repositories, so your code can be useful to other LA nodes (and also maintained by all of us).
 
 ## Install basic dependencies
 
