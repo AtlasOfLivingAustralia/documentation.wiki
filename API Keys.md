@@ -36,22 +36,14 @@ but not for the rest of calls.
 
 You should request and configure (via, for instance, your ansible inventories) some API Keys from external services in order to ALA modules work properly:
 
-- Google Map API Key (used by several services like Biocache or Spatial): https://developers.google.com/maps/documentation/javascript/get-api-key
-- Trove API Key (used by species): https://help.nla.gov.au/trove/building-with-trove/api
-- BHL API key (used also by species): https://www.biodiversitylibrary.org/getapikey.aspx
-- Maxmind (the company providing the geoip database): https://dev.maxmind.com/geoip/geoipupdate/
-- JournalMap (used by spatial-service): https://www.journalmap.org/developer/documentation/1-0
+- Google Map API Key (used by several services like Biocache or Spatial): https://developers.google.com/maps/documentation/javascript/get-api-key (set `google_api_key` and `google_apikey` in your inventories)
+- Trove API Key (used by species): https://help.nla.gov.au/trove/building-with-trove/api (`trove_api_key` ansible variable)
+- BHL API key (used also by species): https://www.biodiversitylibrary.org/getapikey.aspx (`bhl_api_key` variable)
+- Maxmind (the company providing the geoip database): https://dev.maxmind.com/geoip/geoipupdate/ (`maxmind_account_id` and `maxmind_license_key` ansible variable)
+- JournalMap (used by spatial-service): https://www.journalmap.org/developer/documentation/1-0 (`journalmap.api_key` variable
 
 If you want to use external authentication via CAS (like Google, Github, Facebook, etc authentication):
 - https://apereo.github.io/cas/5.1.x/installation/OAuth-OpenId-Authentication.html
-
-Configure in your inventories these keys setting:
-
-- `google_api_key` and `google_apikey`
-- `trove_api_key`
-- `bhl_api_key`
-- `maxmind_account_id` and `maxmind_license_key`
-- `journalmap.api_key`
 
 ### ALA new keys
 
