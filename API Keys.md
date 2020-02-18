@@ -75,6 +75,6 @@ FIXME(review/rewrite this sentence).
 | spatial-service | <sub>`serviceKey`</sub> | <sub>`spatial_service_service_key`</sub> | <sub>FIXME: It seeems that this is used to have several spatial-service slaves and authenticate tasks operations. Can be a valid new API key or simple match the spatial-hub `api_key`.</sub> |
 | spatial-service | <sub>`slaveKey`</sub> | <sub>`spatial_service_slave_key`</sub> | <sub>FIXME: It seems that this is used to have several spatial-service slaves and authenticate tasks operations.</sub> |
 
-## Summary to new ALA deployments
+## Summary to new LA deployments
 
-After `CAS`/`userdetails`/`apikey`
+After `CAS`/`userdetails`/`apikey` deployment you should generate and configure the above `ansible variables` for ALA API Keys as well as the non ALA API keys in order to integrate all LA modules and external services correctly.
