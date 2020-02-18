@@ -69,7 +69,7 @@ _Work in progress_
 | biocache-properties | <sub>`doi.service.apiKey`</sub> | <sub>`doi_service_apiKey`</sub> | <sub>FIXME</sub> |
 | species-list | <sub>`registryApiKey`</sub> | <sub>`registry_api_key`</sub> | <sub>This key should match collectory `api_key`</sub> |
 | bie-hub | <sub>`bieService.apiKey`</sub> | <sub>`bie_index_api_key`</sub> | <sub>Used to mark preferred images</sub> |
-| bie-hub | <sub>`speciesList.apiKey`</sub> | <sub>`speciesList_api_key`</sub> | <sub>FIXME</sub> |
+| bie-hub | <sub>`speciesList.apiKey`</sub> | <sub>`speciesList_api_key`</sub> | <sub>FIXME It seems that is a variable added to `ala-install` but not yet in use. </sub> |
 | spatial-hub | <sub>`api_key`</sub> | <sub>`spatial_service_api_key`</sub> | <sub>FIXME Used, for instance to send tasks to spatial-service, should match spatial-service `serviceKey` [or be a valid new API key](https://github.com/AtlasOfLivingAustralia/spatial-service/blob/462c236126d8fedd554d608ecfaed4444d88e6db/grails-app/services/au/org/ala/spatial/service/ServiceAuthService.groovy#L38)</sub> |
 | spatial-service | <sub>`api_key`</sub> | <sub>`spatial_service_api_key`</sub> | <sub>FIXME: It seems to me that this is not used in spatial-service only `serviceKey`.</sub> |
 | spatial-service | <sub>`serviceKey`</sub> | <sub>`spatial_service_service_key`</sub> | <sub>FIXME: It seeems that this is used to have several spatial-service slaves and authenticate tasks operations. Can be a valid new API key or simple match the spatial-hu `api_key`.</sub> |
