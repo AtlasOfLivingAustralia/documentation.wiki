@@ -99,7 +99,7 @@ Some interfaces have a simple IP address whitelist system to allow some IPs to a
 - `logger` IP whitelisting is configurable via its UI interface, follow: https://github.com/AtlasOfLivingAustralia/documentation/wiki/LA-Quick-Start-Guide#logger-basic-configuration
 - same with `userdetails`, follow: https://github.com/AtlasOfLivingAustralia/documentation/wiki/CAS-postinstall-steps#authorize-ips-to-access-to-user-details
 - in `CAS` service, you can configure `cas_admin_pages_ip` in your inventory (default to `.*`).
-- `image-service` has a `image_service_whitelist` similar ansible variable (default to '').
+- `image-service` has a `image_service_whitelist` similar ansible variable (default to `''`).
 - `ecodata` use the `app_api_whiteList` variable.
 
 ## Other recommendations
