@@ -1,5 +1,17 @@
 *Draft*
 
+* [Basic measures](#basic-measures)
+   * [Firewall](#firewall)
+      * [Ports to open from the outside](#ports-to-open-from-the-outside)
+      * [Ports to open internally](#ports-to-open-internally)
+   * [ufw](#ufw)
+* [Protect you SOLR admin interface](#protect-you-solr-admin-interface)
+   * [ssh port redirection](#ssh-port-redirection)
+   * [solr admin with apache](#solr-admin-with-apache)
+* [Whitelist IP address](#whitelist-ip-address)
+* [Other recommendations](#other-recommendations)
+* [Other resources](#other-resources)
+
 ## Basic measures
 
 ### Firewall
@@ -80,6 +92,15 @@ SSLCertificateChainFile /etc/letsencrypt/live/index.example.org/chain.pem
 </VirtualHost>
 </IfModule>
 ```
+## Whitelist IP address
+
+Some interfaces have a simple IP address whitelist system to allow some IPs to access to the administrative interface, or to use their API, etc:
+
+- Logger, follow https://github.com/AtlasOfLivingAustralia/documentation/wiki/LA-Quick-Start-Guide#logger-basic-configuration
+- Userdetails, follow https://github.com/AtlasOfLivingAustralia/documentation/wiki/CAS-postinstall-steps#authorize-ips-to-access-to-user-details
+- `CAS`, you can configure `cas_admin_pages_ip` in your CAS inventory (default to `.*`)
+- Image service has a `image_service_whitelist` similar variable (default to '')
+- Ecodata
 
 ## Other recommendations
 
