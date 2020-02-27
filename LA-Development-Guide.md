@@ -114,7 +114,7 @@ Select "Import project" in main Intellij dialog:
 
 ![Import project](/AtlasOfLivingAustralia/documentation/wiki/img/intellij-import.png)
 
-In your project structure select `build.grandle` file:
+In your project structure select `build.gradle` file:
 
 ![Import project](/AtlasOfLivingAustralia/documentation/wiki/img/intellij-build-gradle.png)
 
