@@ -19,9 +19,10 @@ These applications are use a banner, footer and head html block that you can cus
 ## Examples
 
 ### GBIF Spain
-* banner.html  https://datos.gbif.es/banner.html
-* head.html https://datos.gbif.es/head.html
-* footer.html https://datos.gbif.es/footer.html
+
+* banner.html  https://datos.gbif.es/brand-2020-brunch/banner.html
+* head.html https://datos.gbif.es/brand-2020-brunch/head.html
+* footer.html https://datos.gbif.es/brand-2020-brunch/footer.html
 
 ### NBN UK
 
@@ -57,4 +58,4 @@ For information about how to add a lang selector, [[see this|ALA-Internationaliz
 
 ## LA Base styling
 
-The https://github.com/living-atlases/base-branding is a good start in order to have an advanced branding to start with.
+The https://github.com/living-atlases/base-branding is a good start in order to have an advanced branding to start with. It uses ALA [commonui-bs3-2019](https://github.com/AtlasOfLivingAustralia/commonui-bs3-2019/) as dependency.
