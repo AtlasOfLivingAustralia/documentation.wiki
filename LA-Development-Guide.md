@@ -122,7 +122,7 @@ Intellij will index, compile and build our code:
 
 ![intellij build](/AtlasOfLivingAustralia/documentation/wiki/img/intellij-build.png)
 
-Now you can run your project:
+Now you can run your project (select the Gradle Sidebar):
 
 ![intellij build](/AtlasOfLivingAustralia/documentation/wiki/img/intellij-run.png)
 
