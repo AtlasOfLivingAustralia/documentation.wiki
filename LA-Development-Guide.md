@@ -24,6 +24,7 @@ This is an unofficial guide to setup and ALA development environment and start t
 ```bash
 sudo apt install curl git openjdk-8-jdk
 sudo update-java-alternatives -s java-1.8.0-openjdk-amd64
+(you may need to do sudo apt-get install icedtea-8-plugin)
 ```
 
 ## Install sdkman
