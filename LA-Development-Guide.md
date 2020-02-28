@@ -148,6 +148,12 @@ A fast way to generate many of these configurations is to use `ansible`, locally
 
 https://github.com/living-atlases/generator-living-atlas/wiki/Generating-updated-LA-configuration-properties-files
 
+You have to setup where grails will run, with some variable like:
+```
+grails.serverURL=http://localhost:8080/
+```
+for instance.
+
 ## Development databases
 
 You need some local database (`mysql`, `postgresql`, `mongo`, etc) to run your LA module correctly in local, but exists other options like to have some VM, vagrant or docker environment. Also you can tunnel you db connections via ssh.
