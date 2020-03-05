@@ -87,7 +87,7 @@ You have to authorize your IPs in the admin section of `userdetails`, accessing 
 
 ## Postfix re-configuration
 
-The CAS role install `postfix` but you should do some manual configuration to fit your email provider, domain, etc. `dpkg-reconfigure postfix` can help there. 
+The CAS role install `postfix` but you should do some manual configuration to fit your email provider, domain, etc. `dpkg-reconfigure postfix` can help there (for instance to configure your server like a 'Satellite' and sending emails using a full email server). 
 
 Probably you should follow some `postfix` tutorial to some more advanced configuration (like email authentication). That is, if you have a `support@your.l-a.site` account in your email provider, you have to `dpkg re-configure` your CAS postfix as relay, and use this support@ account authenticated to your email server. Follow some tutorial [like this one](https://www.lunanode.com/guides/postfix_smtp_secure) or if you are using gmail [like this other one](
 https://www.linode.com/docs/email/postfix/configure-postfix-to-send-mail-using-gmail-and-google-apps-on-debian-or-ubuntu/).
@@ -108,6 +108,12 @@ swaks -f support@your.l-a.site --to someexternalaccountin@gmail.com -server loca
 ```
 
 You should test other domains like @yahoo @hotmail etc and see if emails are send and received correctly.
+
+If you cannot send emails using `postfix` you can try first to send via `swaks` directly to verify that you have all your server data corrects and the email send works:
+
+```
+swaks -S -t someone@example.com -s smtp.gmail.com:587 -tls --auth-user=someother@gmail.com --header "Test" --auth-pass=somepasswd
+```
 
 ### Configure cas-management
 
