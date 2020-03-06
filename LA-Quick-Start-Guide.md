@@ -133,7 +133,7 @@ mail_host = locahost
 
 ### Backup of your platform and version control of your configurations
 
-It's important to [[start to backup|Backups]]⚒ your servers ASAP and to [[keep track of your configuration changes|Troubleshooting#did-we-change-something-recently]], inventories, branding, etc.
+It's important to [[start to backup|Backups]]⚒ your servers ASAP and to [[keep track of your configuration changes|Troubleshooting#did-we-change-something-recently]], inventories, branding, etc. See [[Version-control-of-your-configurations]] page for more details.
 
 ### Localize the software to your local language/s
 
