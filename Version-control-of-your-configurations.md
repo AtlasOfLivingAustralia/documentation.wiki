@@ -1,7 +1,9 @@
-##  Table of Contents
-
 <!--ts-->
 * [Intro](#intro)
+* [Ansible inventories](#ansible-inventories)
+* [Keeping track of changes in /etc directory](#keeping-track-of-changes-in-etc-directory)
+* [Keep track of the changes in your /data/*/config directories](#keep-track-of-the-changes-in-your-dataconfig-directories)
+* [About maintaining /data/*/config/](#about-maintaining-dataconfig)
 <!--te-->
 
 ## Intro
