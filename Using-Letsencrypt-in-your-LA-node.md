@@ -63,6 +63,10 @@ If you want to add a new subdomain to an existing certificate:
 ```
 certbot --nginx --expand --cert-name example.org -d core.example.org -d bie.example.org -d biocache-ws.example.org -d biocache.example.org -d collectory.example.org -d images.example.org -d lists.example.org -d logger.example.org
 ```
+In some case in better to use `certonly` like:
+```
+certbot certonly --webroot -w /srv/snib.conap.gob.gt/www/ -d snib.conap.gob.gt --cert-name snib
+```
 
 To see your current certificates:
 ```
