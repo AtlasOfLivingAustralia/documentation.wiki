@@ -41,6 +41,18 @@ You can use this [host ansible role](https://galaxy.ansible.com/ypsman/hosts) fo
 
 ## Access to your Servers
 
+### Prerequisites 
+
+Some command line skills are required if you want to deploy and admin a LA node succesfully. 
+
+You can have a look to the first lessons of this Google course (free) 
+- https://www.coursera.org/learn/os-power-user
+
+about how to use a terminal console and basic file/directories command, and also this lesson about `ssh` 
+- https://www.coursera.org/lecture/os-power-user/remote-connection-and-ssh-q3g45
+
+and the next `ssh` lessons of this course.
+
 ### Default user (ubuntu)
 
 You need some user that `ansible` will use to access to your server, by default `ubuntu`. It's recommended to use some passwordless `ssh` strategy (`ssh` keys without passwords or better using `ssh-agent`).
