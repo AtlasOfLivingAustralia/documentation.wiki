@@ -27,4 +27,7 @@ Jenkins (if you are using):
 - `/var/lib/jenkins/jobs/*/builds/*/log`
 - `/var/log/jenkins/`
 
+Others:
+- `/data/doi-service/logs/doi-service.log`
+
 TODO: Add info about how to increase logs level
