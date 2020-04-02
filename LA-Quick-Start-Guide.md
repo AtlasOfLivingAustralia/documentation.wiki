@@ -11,7 +11,7 @@
    * [Logger basic configuration](#logger-basic-configuration)
    * [Enable CAS and https](#enable-cas-and-https)
    * [Configure API Keys](#configure-api-keys)
-   * [Configure properly a mail server](#configure-properly-a-mail-server)
+   * [Configure properly mail](#configure-properly-a-mail-server)
    * [Backup of your platform and version control of your configurations](#backup-of-your-platform-and-version-control-of-your-configurations)
    * [Localize the software to your local language/s](#localize-the-software-to-your-local-languages)
 * [Usage of your LA modules](#usage-of-your-la-modules)
@@ -119,11 +119,11 @@ The LA ansible generator simplifies a lot these tasks. For instance, you can ins
 
 With `CAS`, `userdetails` and `apikeys` running you should [[create and configure your API Keys|API-Keys]].
 
-### Configure properly a mail server
+### Configure properly mails sending
 
-In order to send CAS account activation notifications and download emails notifications, you need to setup correctly a mail server for your domain, and also configure some LA modules to use that server.
+In order to send CAS account activation notifications, alets notifications or download emails notifications, [[you need to setup correctly the email sending for your domain via postfix|Postfix-configuration]], and also configure some LA modules to use that server. The most common is to configure your auth server, alerts and biocache services to relay your emails correctly to your email provider.
 
-One option is to [[configure properly the postfix package in CAS|CAS-postinstall-steps#postfix-re-configuration]] and also in the `biocache-service` to relay to emails correctly to your email provider. Take into account ansible variables like:
+Later take into account ansible variables like:
 ```
 email_sender = support@l-a.site
 mail.smtp.host = locahost
@@ -200,7 +200,7 @@ In a similar way you [[configured Biocache UI|Configuring-Biocache-UI]], you can
 
 ### Build a name index
 
-In the [[Guide to Getting Names into the ALA|A-Guide-to-Getting-Names-into-the-ALA]] your will get a detailed information about name indexing. And [here](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Name-indexer) a more simple example. 
+In the [[Guide to Getting Names into the ALA|A-Guide-to-Getting-Names-into-the-ALA]] your will get a detailed information about name indexing. And [here](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Name-indexer) a more simple example.
 
 Also probably you should [[configure your species subgroups]].
 

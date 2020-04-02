@@ -7,7 +7,6 @@
 * [First user creation](#first-user-creation)
 * [Authorize IPs to access to user details](#authorize-ips-to-access-to-user-details)
 * [Postfix re-configuration](#postfix-re-configuration)
-  * [Testing emails send from your server](#testing-emails-send-from-your-server)
 * [Configure cas-management](#configure-cas-management)
 * [Next steps](#next-steps)
 
@@ -87,33 +86,7 @@ You have to authorize your IPs in the admin section of `userdetails`, accessing 
 
 ## Postfix re-configuration
 
-The CAS role install `postfix` but you should do some manual configuration to fit your email provider, domain, etc. `dpkg-reconfigure postfix` can help there (for instance to configure your server like a 'Satellite' and sending emails using a full email server). 
-
-Probably you should follow some `postfix` tutorial to some more advanced configuration (like email authentication). That is, if you have a `support@your.l-a.site` account in your email provider, you have to `dpkg re-configure` your CAS postfix as relay, and use this support@ account authenticated to your email server. Follow some tutorial [like this one](https://www.lunanode.com/guides/postfix_smtp_secure) or if you are using gmail [like this other one](
-https://www.linode.com/docs/email/postfix/configure-postfix-to-send-mail-using-gmail-and-google-apps-on-debian-or-ubuntu/).
-
-You have to know this details about your support account (email server ports, etc) prior to configure postfix.
-
-With the default configuration, probably emails, if delivered, will go to the user's spam folder (because is not verified that your server can send emails from your domain out of the box).
-
-### Testing emails send from your server 
-
-Install [swaks](https://www.jetmore.org/john/code/swaks/) to test emails:
-```
-sudo apt install swaks
-``` 
-A you should test with something like:
-``` 
-swaks -f support@your.l-a.site --to someexternalaccountin@gmail.com -server localhost
-```
-
-You should test other domains like @yahoo @hotmail etc and see if emails are send and received correctly.
-
-If you cannot send emails using `postfix` you can try first to send via `swaks` directly to verify that you have all your server data corrects and the email send works:
-
-```
-swaks -S -t someone@example.com -s smtp.gmail.com:587 -tls --auth-user=someother@gmail.com --header "Test" --auth-pass=somepasswd
-```
+The CAS role install `postfix` but you should do [[some extra configuration to setup properly|Postfix-configuration]].
 
 ### Configure cas-management
 
@@ -124,4 +97,3 @@ changing the name, and adding "Delegated Authentication" if you decide to use Go
 ### Next steps
 
 With `CAS`, `userdetails` and `apikeys` running you should [[create and configure your API Keys|API-Keys]] in your inventories.
-
