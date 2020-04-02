@@ -9,7 +9,7 @@
 
 ## Intro
 
-Some modules of LA needs to send emails to your users (like CAS, biocache for the download notifications, the alert and DOI service), so they install the `postfix` package (*).
+Some modules of LA needs to send emails to your users (like user accounts activation emails, biocache for the download notifications, the alert and DOI service), so they install the `postfix` package (*).
 
 With the default `postfix` configuration, probably emails, if delivered, will go to the user's spam folder (because is not verified that your server can send emails from your domain out of the box). So you have to tune `postfix` a bit.
 
@@ -22,13 +22,13 @@ Instead to setup a full email system capable or send and receive emails from/to 
 You should follow some `postfix` tutorial to some more advanced configuration (like email authentication). That is, if you have a `support@your.l-a.site` account in your email provider, you have to `dpkg re-configure` your CAS `postfix` as relay, and use this support@ account authenticated to your email server. Follow some tutorial [like this one](https://www.lunanode.com/guides/postfix_smtp_secure) or if you are using gmail [like this other one](
 https://www.linode.com/docs/email/postfix/configure-postfix-to-send-mail-using-gmail-and-google-apps-on-debian-or-ubuntu/).
 
-You have to know this details about your support account (email server ports, etc) prior to configure `postfix`.
+You have to know some details about your support account (email server ports, etc) prior to configure `postfix`.
 
 ## Using ansible to configure postfix
 
-If you prefer to configure `postfix` using ansible, the role [oefenweb.postfix](https://galaxy.ansible.com/oefenweb/postfix) works well and have many options that probably fit well with you mail provider. See its README, but for instance, the following configuration worked for us.
+If you prefer to configure `postfix` using ansible, the role [oefenweb.postfix](https://galaxy.ansible.com/oefenweb/postfix) works well and have many options that probably fit well with you mail provider. See its [README](https://github.com/Oefenweb/ansible-postfix), but for instance, the following configuration worked for us.
 
-Imagine this `your-inventory.ini`:
+Imagine that this is `your-inventory.ini`:
 
 ```
 l-a.site
@@ -39,7 +39,7 @@ auth.l-a.site
 biocache.l-a.site
 auth.l-a.site
 ```
-and this `postfix.yml` playbook:
+and this your `postfix.yml` playbook:
 
 ```
 - hosts: postfix_ala_servers
@@ -69,6 +69,7 @@ Later you can run:
 ```
 ansible-playbook -i your_inventory.ini ./postfix.yml --become --user ubuntu
 ```
+to have your `postfix` servers correctly configured.
 
 ## Testing emails send from your server
 
@@ -91,5 +92,4 @@ If you cannot send emails using `postfix` you can try first to send via `swaks` 
 swaks -S -t someone@example.com -s smtp.gmail.com:587 -tls --auth-user=someother@gmail.com --header "Test" --auth-pass=somepasswd
 ```
 
-
-(*) For now, `biocache-service` playbook doesn't install postfix, so you should install it manually or with the help of the previous role.
+(*) For now, `biocache-service` playbook doesn't install `postfix`, so you should install it manually or with the help of the previous role.
