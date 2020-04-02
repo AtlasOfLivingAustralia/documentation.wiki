@@ -121,7 +121,7 @@ With `CAS`, `userdetails` and `apikeys` running you should [[create and configur
 
 ### Configure properly mails sending
 
-In order to send CAS account activation notifications, alets notifications or download emails notifications, [[you need to setup correctly the email sending for your domain via postfix|Postfix-configuration]], and also configure some LA modules to use that server. The most common is to configure your auth server, alerts and biocache services to relay your emails correctly to your email provider.
+In order to send CAS account activation notifications, alets notifications or download emails notifications, [[you need to setup correctly the email sending for your domain via postfix|Postfix-configuration]], and also configure some LA modules to use that server. The most common is to configure your auth server, alerts and biocache services to relay your emails correctly to your email provider as described in the previous link.
 
 Later take into account ansible variables like:
 ```
