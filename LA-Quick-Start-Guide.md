@@ -11,7 +11,7 @@
    * [Logger basic configuration](#logger-basic-configuration)
    * [Enable CAS and https](#enable-cas-and-https)
    * [Configure API Keys](#configure-api-keys)
-   * [Configure properly mail](#configure-properly-a-mail-server)
+   * [Configure properly mails sending](#configure-properly-mails-sending)
    * [Backup of your platform and version control of your configurations](#backup-of-your-platform-and-version-control-of-your-configurations)
    * [Localize the software to your local language/s](#localize-the-software-to-your-local-languages)
 * [Usage of your LA modules](#usage-of-your-la-modules)
