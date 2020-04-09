@@ -74,3 +74,15 @@ There is also some weird aspect with `collectory` and `biocache caches` [when ru
 
 If this `collectory` cache is disabled you'll get [ids instead of collections or institutions names](https://atlaslivingaustralia.slack.com/archives/CCTFGEU1G/p1565813838113900) in some parts or `biocache` searches like charts and facets.
 
+## How to increase the limit of upload size in some LA module
+
+You have to increase the limit in all the components involved in the service (like proxies and `grails`, etc).
+
+Via `ansible` you can configure `nginx` via:
+```
+nginx_client_max_body_size = 600m
+```
+and in some LA module like `spatial-hub` and `spatial-service` you can also configure its `grails` upload limit via `ansible` variable:
+```
+max_request_size = 614400000
+```
