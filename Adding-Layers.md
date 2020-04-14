@@ -11,7 +11,7 @@ In this page we document how to:
 3. Create the “Layer” using the UI
 4. View the `DBF` fields of the Shapefile by clicking on the map (this requires the `PRJ` file to included) - view the layers and click “edit layer”
 5. Define one or “Fields” for your layer. These are the properties used in sampling. Make sure to:
-    1. Select a sensible field from the layer
+    1. Select a sensible field from the layer. For this you use `libreoffice calc` to open the DBF and see the fields aka column names and values, so you can choose something like a region or country name, as is what name the user will see in each region of the layer. You can also use `qgis` and select some region to see the properties (field names and values).
     2. Change the display name. This is how the layer can be found in the spatial portal
     3. Edit the layer and set values for the properties `Classification1` and `Classification2`. This is visible in a tree hierarchy in the spatial portal
 6. Monitor progress of Field generation using the “Tasks” UI. All these tasks are time consuming so, be patient.
