@@ -119,6 +119,10 @@ The LA ansible generator simplifies a lot these tasks. For instance, you can ins
 
 With `CAS`, `userdetails` and `apikeys` running you should [[create and configure your API Keys|API-Keys]].
 
+### Upload image-service licenses
+
+To finish the `image-service` installation use the ` https://images.your-l-a.site/admin` screen to load the licence information from `ala-install` files `ansible/roles/image-servicefiles/licence_mappings.csv` and `ansible/roles/image-service/files/licences.csv`.
+
 ### Configure properly mails sending
 
 In order to send CAS account activation notifications, alets notifications or download emails notifications, [[you need to setup correctly the email sending for your domain via postfix|Postfix-configuration]], and also configure some LA modules to use that server. The most common is to configure your auth server, alerts and biocache services to relay your emails correctly to your email provider as described in the previous link.
