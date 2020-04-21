@@ -83,6 +83,7 @@ Common ports:
 - `solr`: 8983
 - `tomcat`: 8009, and/or 8080,
 - `mysql`: 3306
+- `postgresql`: 5432
 - `mongo`: 27017
 - `apikey`: 9002
 - `cas`: 9000
