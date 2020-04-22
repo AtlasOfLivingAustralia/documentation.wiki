@@ -7,8 +7,18 @@ Imagine that you want to remove the occurrences of some new `dr0` you have creat
 ```
 biocache delete-records -dr dr0
 ```
+## Images bulk deletion (with image-service >= 1.0.0)
 
-## Images bulk deletion
+First you need to make a search that fit to what you want to delete, and download the results in `CSV`. 
+
+Later you can delete using the API with commands like:
+
+```
+curl -X DELETE https://images.your.l-a.site/ws/image/5ea4b6ed-7567-4a37-b0eb-5c46daf582e0 -H "apiKey: XXXXX" 
+{"success":true,"message":"Image scheduled for deletion."}%   
+```
+
+## Images bulk deletion (previous to version 1.0.0)
 
 `biocache-store` `delete-records` task doesn't delete media in the image service. Furthermore `ingest` task, only re-process images that don't exist in the image service. So, sometimes you need to delete images of some resource.
 
