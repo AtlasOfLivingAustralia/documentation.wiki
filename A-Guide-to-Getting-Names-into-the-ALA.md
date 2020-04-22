@@ -61,7 +61,23 @@ java -jar ala-name-matching-2.4.7.jar -h
 The resulting name index will be found in `/data/lucene/namematching` Any previous name matching index will be renamed.
 For copying around, it’s usally best to zip up the namematching directory. Say `zip -r namematching.zip namematching`
 
-You can also use the [[nameindexer role|Name-indexer]] to that task.
+You can also use the [[nameindexer role|Name-indexer]] to perform that task.
+
+On a VM with nameindexer installed, and which includes default DwCA from the Catalog Of Life, to create your own nameindex with vernacular names:
+ * rename /data/lucene/sources/col_vernacular.txt (so nameindexer can't find it)
+ * put your DwCA in a sub-folder and include at least these:
+  * (nameindexer does not appear use eml.xml?)
+  * meta.xml with column-mappings for your species file and vernacular file
+  * Species file (csv/txt. header not required.)  See Step 1 above for required fields.
+  * Vernacular file (csv/txt. header not required.)
+```
+nameindexer -all -dwca /path/to/your/dwca
+```
+Note that you do NOT include the -common switch to include/process your vernacular file via your meta.xml file. This method overrides the default behavior for including a vernacular file. If you see errors like this:
+```
+2020-01-01 12:00:00,000 INFO : [DwcaNameIndexer] - Issue on line 10000  1234567
+```
+This is likely the result of trying to use the -common switch with your own vernacular file whose columns do not match the default column-mapping expected by nameindexer.
 
 ## Step 3: Copy the Data to the Server
 
