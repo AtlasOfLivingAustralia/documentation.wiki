@@ -63,13 +63,13 @@ For copying around, it’s usally best to zip up the namematching directory. Say
 
 You can also use the [[nameindexer role|Name-indexer]] to perform that task.
 
-==> Also: nn a VM with nameindexer installed and which includes default DwCA from the Catalog Of Life, to create your own nameindex with vernacular names:
+==> Also: On a VM with nameindexer installed and which includes default DwCA from the Catalog Of Life, to create your own nameindex with vernacular names:
 * rename /data/lucene/sources/col_vernacular.txt (so nameindexer can't find it)
 * put your DwCA in a sub-folder and include at least these:
   * (eml.xml does not appear to be required.)
   * meta.xml with column-mappings for your species file and vernacular file
-  * Species file (csv/txt. header not required.)  See Step 1 above for required fields.
-  * Vernacular file (csv/txt. header not required.)
+  * Species file (csv/txt. Header not required. See Step 1 above for required fields.)
+  * Vernacular file (csv/txt. Header not required.)
 ```
 nameindexer -all -dwca /path/to/your/dwca
 ```
