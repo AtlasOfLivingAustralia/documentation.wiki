@@ -47,7 +47,7 @@ and this your `postfix.yml` playbook:
   vars:
     postfix_aliases:
       - user: root
-        alias: support@your.l-a.site
+        alias: noreply@your.l-a.site
     postfix_relayhost: mail.your.l-a.site
     postfix_relaytls: true
     postfix_sasl_user: 'noreply@your.l-a.site'
