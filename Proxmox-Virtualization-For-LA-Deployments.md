@@ -1,4 +1,9 @@
-#  Proxmox Virtualization for LA deployments
+* [Introduction](#introduction)
+ * [Initial installation](#initial-installation)
+    * [Download Proxmox ISO image](#download-proxmox-iso-image)
+    * [Boot ISO from Usb](#boot-iso-from-usb)
+ * [Creating virtual machines](#creating-virtual-machines)
+ * [Postinstall required steps](#postinstall-required-steps)
 
 ## Introduction
 
