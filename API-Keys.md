@@ -41,7 +41,7 @@ You should request and configure (via, for instance, your ansible inventories) s
 - Google Map API Key (used by several services like Biocache or Spatial): https://developers.google.com/maps/documentation/javascript/get-api-key (set `google_api_key` and `google_apikey` in your inventories)
 - Trove API Key (used by species): https://help.nla.gov.au/trove/building-with-trove/api (`trove_api_key` ansible variable)
 - BHL API key (used also by species): https://www.biodiversitylibrary.org/getapikey.aspx (`bhl_api_key` variable)
-- Maxmind (the company providing the geoip database): https://dev.maxmind.com/geoip/geoipupdate/ (`maxmind_account_id` and `maxmind_license_key` ansible variable)
+- Maxmind (the company providing the geoip database): https://dev.maxmind.com/geoip/geoipupdate/ (`maxmind_account_id` and `maxmind_license_key` ansible variable). You need to create and [account here](https://www.maxmind.com/en/geolite2/signup) and later your license key.
 - JournalMap (used by spatial-service): https://www.journalmap.org/developer/documentation/1-0 (`journalmap.api_key` variable
 
 If you want to use external authentication via CAS (like Google, Github, Facebook, etc authentication):
