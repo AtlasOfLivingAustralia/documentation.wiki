@@ -23,6 +23,8 @@ So to delete all the `images.csv` downloaded of a search you can use something l
 cat images.csv | awk -F',' '{print $15}' | sed 's/"//g' | sed '1d' | xargs -I ImageId curl -X DELETE https://images.your.l-a.site/ws/image/ImageId -H "apiKey: XXXXX"
 ```
 
+Later you have to do an additional step to delete the images on disk in /admin/ > "Tools" > "Purge deleted images". 
+
 ## Images bulk deletion (previous to version 1.0.0)
 
 `biocache-store` `delete-records` task doesn't delete media in the image service. Furthermore `ingest` task, only re-process images that don't exist in the image service. So, sometimes you need to delete images of some resource.
