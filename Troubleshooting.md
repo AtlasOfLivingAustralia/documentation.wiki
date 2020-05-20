@@ -54,7 +54,7 @@ A simple check like `service tomcat7 status` or `service cas status` etc can giv
 Check the follow services are running in your servers:
 - `nginx` and or `apache2`
 - `tomcat7`
-- `postgres` 
+- `postgres`
 - `mysql`
 - `solr`
 - `cassandra`
@@ -67,7 +67,7 @@ If you are using CAS, verify also these services are up and running correctly:
 
 The new `image-service` > `0.9.2` is also a `systemd` service, so: `service image-service status`.
 
-### Some service isn't running? 
+### Some service isn't running?
 
 `journalctl -f -u SOME_SERVICE` can provide you some additional log message if something goes wrong. Also you can verify the [[logs|Logs-location]].
 
@@ -213,7 +213,7 @@ so you can type: `ala` `TAB` `some query` (or some "quoted query") in your `chro
 Look for [chrome://settings/searchEngines](chrome://settings/searchEngines) or right click in the chrome url bar -> `Edit Search engines`.
 
 *Recommendation*: You can add a similar search engine for GBIF repos in github, if for example, your LA node uses IPT and you want to search fast for some IPT error. Also useful to add nexus searcher for:
-- Search LA components in nexus: https://nexus.ala.org.au/#nexus-search;classname~%s 
+- Search LA components in nexus: https://nexus.ala.org.au/#nexus-search;classname~%s
 - Search wars `sha1sum` in nexus: https://nexus.ala.org.au/#nexus-search;checksum~%s so you can identify with the version of some war
 
 ### XY problem?
@@ -228,14 +228,14 @@ When you are stuck in some error, get distance and think if you are focusing the
 
 ### Ansible
 
-#### Initial ssh access  
+#### Initial ssh access
 
 The easiest way to run LA `ansible` inventories is via a passwordless `ssh` key and `sudo`. [Here] you can check a good tutorial of how to configure it. So some basic checks you should test:
 
 - Is your machine accessible via `ssh`? Check if port 22 is accesible.
 - Has a `ubuntu` user?
 - Has `sudo` enabled?
- 
+
 You can test your initial VM passwordless setup with some `ssh` command like:
 ```
 ssh -i ~/.ssh/MyKey.pem ubuntu@12.12.12.12 sudo ls /root
@@ -249,7 +249,7 @@ Also a common issue running LA `ansible` inventories is not configure some var. 
 ```
 grep -ri orgName ansible/roles/biocache*
 # or look for defaults values
-grep -r "default(" ansible/roles/biocache-service 
+grep -r "default(" ansible/roles/biocache-service
 ```
 
 With an example: imagine the `bie-hub` service have some wrong url in your generated `/data/ala-bie/config/ala-bie-config.properties` in your `bie-hub` machine. Image that is the `collectory` url that is pointing to .au url instead of using your collectory url. You can do something like:
@@ -320,7 +320,7 @@ So there you can detect things like if some field like the `collectionUid_p` is 
 
 #### Accessing solr from the outside
 
-For administration tasks of `solr`, tunnel through the firewall using SSH by running `ssh -Nf -L 8983:127.0.0.1:8983 solrnode.yourdomain.org` 
+For administration tasks of `solr`, tunnel through the firewall using SSH by running `ssh -Nf -L 8983:127.0.0.1:8983 solrnode.yourdomain.org`
 
 and then visiting `http://localhost:8983/solr` in a browser
 
@@ -383,7 +383,7 @@ Take into account also that `cassandra` can be more slow starting up that tomcat
 
 #### You get `java.util.NoSuchElementException: None.get` when sampling
 
-This is because the value of `sample.field` was set to `none` in `biocache-config.properties` file aka `sample_field` in your inventory. 
+This is because the value of `sample.field` was set to `none` in `biocache-config.properties` file aka `sample_field` in your inventory.
 
 ### Ingestion
 
@@ -415,11 +415,20 @@ If you are using a `scientificName` in you DWCA including `scientificNameAuthosh
 If you have some unauthorized error, CAS logs has an audit that file that can show you detailed about some lack of roles or perms in your user. For instance, imagine that you have some problem accessing apikey service:
 
 ```
-$ grep apikey /var/log/atlas/cas/cas_audit.log 
+$ grep apikey /var/log/atlas/cas/cas_audit.log
 (...)
 WHAT: [result=Service Access Granted,service=https://auth.l-a.site/apikey/,principal=SimplePrincipal(id=some-email@l-a.site, attributes={activated=[1], authority=[ROLE_ADMIN,ROLE_COLLECTION_ADMIN,ROLE_COLLECTION_EDITOR,ROLE_COLLECTORS_ADMIN,ROLE_EDITOR,ROLE_IMAGE_ADMIN,ROLE_SPATIAL_ADMIN,ROLE_SYSTEM_ADMIN,ROLE_USER], city=[Wakanda], country=[WK], created=[2019-04-21 11:04:04], disabled=[0], email=[some-email@l-a.site], expired=[0], firstname=[John], givenName=[John], id=[43954], lastLogin=[2019-12-03 07:37:38], lastUpdated=[2019-06-04 19:13:40], lastname=[Ruiz Jurado], legacyPassword=[0], organisation=[GBIF.wk], role=[ROLE_ADMIN, ROLE_COLLECTION_ADMIN, ROLE_COLLECTION_EDITOR, ROLE_COLLECTORS_ADMIN, ROLE_EDITOR, ROLE_IMAGE_ADMIN, ROLE_SPATIAL_ADMIN, ROLE_SYSTEM_ADMIN, ROLE_USER], sn=[Doe], state=[MD], userid=[43954]}),requiredAttributes={}]
 (...)
 ```
+
+### Image service
+
+#### Throttling
+
+You can experience some throttling issues when trying to upload many requests per second, for instance from iNaturalist.
+
+You can decrease the rate in `biocache-store` config setting `media.store.maxrequests.persec` (in ansible: `media_store_maxrequests_persec`, `10` by default). Notice that this setting seems to be requests/sec/thread so use '--number-of-threads 1' to get `~1/sec`. You can increase again later to upload faster from other remote servers.
+
 ## Other resources:
 
 - https://wiki.apache.org/tomcat/FAQ/Troubleshooting_and_Diagnostics
