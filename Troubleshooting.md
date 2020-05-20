@@ -40,6 +40,8 @@
       * ["null has been blacklisted" error](#null-has-been-blacklisted-error)
       * [Duplicate author names](#duplicate-author-names)
    * [CAS Authentication issues](#cas-authentication-issues)
+   * [Image service](#image-service)
+      * [Throttling](#throttling)
 * [Other resources:](#other-resources)
 <!--te-->
 
