@@ -8,19 +8,19 @@
 
 ## Intro
 
-Additionally to backup your servers, is important to keep track your changes in your:
+In addition to backing-up your servers, it is very important to keep track of changes in your:
 
-- your ansible inventories
-- and servers
+- Ansible Inventories
+- Ansible-configured (and manually-edited) server directories
   - /etc/
   - /data/*/config
 
 
 ## Ansible inventories
 
-Is quite important to keep track of your changes in your local inventories over the time so you can compare with upgrades, or rollback some change if something goes wrong.
+It is quite important to keep track of changes in your local inventories over time so you can compare with upgrades, or rollback changes if something goes wrong.
 
-You don't need to publish your git repositories in github a bare git repo in some of your servers can work so you and your team can access via them via ssh:
+You don't need to publish your Ansible Inventory git repositories to github. A bare git repo on some of your servers can work so you and your team can access via them via ssh.
 
 For instance in the tanbif-launcher server in Tanzania (a server we use to store our inventories but also to run ansible) we did like this:
 ```
