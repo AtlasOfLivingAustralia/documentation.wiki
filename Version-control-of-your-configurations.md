@@ -82,11 +82,11 @@ Date:   Fri Jul 26 19:06:27 2019 +0200
 
 ## About maintaining /data/*/config/
 
-About modifications in config, if you find a variable `whatever_var` no well configured, you can search it in `ala-install` with
+About modifications in config, if you find a variable `whatever_var` not well configured, you can search for it in `ala-install` with
 
 ```
 grep -ri whatever_var ala-install/ansible
 ```
-to know the ansible var name,  so you can add to your inventories with the correct values, and rerun `ansible-playbook` with `-tags properties` or if you a using `ansiblew` with `-p` to upate only the config properties in your servers.
+to know the ansible var name,  so you can add to your inventories with the correct values, and rerun `ansible-playbook` with `-tags properties` or if you a using `ansiblew` with `-p` to update only the config properties in your servers.
 
-We don't recommend to do local changes in `/data/*/config` directly, only exceptionally when you want to test something fast, but try to do all your changes in my local inventories so a ansible rerun in the future (for instance in a LA update) doesn't break things
+We don't recommend that you make local changes in `/data/*/config` directly, except when you want to test something quickly, or to have changes take an immediate effect. You should make all configuration changes in local inventory files so that, when ansible is re-run in the future (for instance on performing an LA update), it doesn't undo the temporary changes made to configuration files in /data/*/config.
