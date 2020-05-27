@@ -22,7 +22,7 @@ It is quite important to keep track of changes in your local inventories over ti
 
 You don't need to publish your Ansible Inventory git repositories to github. A bare git repo on some of your servers can work so you and your team can access via them via ssh.
 
-For instance in the tanbif-launcher server in Tanzania (a server we use to store our inventories but also to run ansible) we did like this:
+For instance in the tanbif-launcher server in Tanzania (a server they use to store their inventories but also to run ansible) they did this:
 ```
 mkdir ~/private-repos
 cd ~/private-repos
