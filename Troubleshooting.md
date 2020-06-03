@@ -30,6 +30,7 @@
       * [Solr test queries](#solr-test-queries)
    * [APIs](#apis)
    * [Biocache](#biocache)
+      * [Start error because a circular dependency](#start-error-because-a-circular-dependency)
       * [Error creating bean with name qidCacheDao: Unsatisfied dependency expressed through field searchDAO](#error-creating-bean-with-name-qidcachedao-unsatisfied-dependency-expressed-through-field-searchdao)
    * [Sampling](#sampling)
       * [You get java.util.NoSuchElementException: None.get when sampling](#you-get-javautilnosuchelementexception-noneget-when-sampling)
@@ -374,7 +375,7 @@ So, disable the collectory cache.
 
 #### Error creating bean with name qidCacheDao: Unsatisfied dependency expressed through field searchDAO
 
-Despite of that weird message, it seems that for some reason `biocache-service` is not connecting to `solr`/`cassandra` at startup.
+Despite of that weird message, it seems that for some reason `biocache-service` is not connecting to `solr`/`cassandra` at startup. It's somehow also a start dependency problem.
 
 After check that `solr` and `cassandra` are working and accessible from you `biocache-service` VM, you should restart tomcat.
 
