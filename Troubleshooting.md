@@ -67,8 +67,14 @@ If you are using CAS, verify also these services are up and running correctly:
 - `userdetails`
 - `cas-management`
 - `akikey`
+with `service cas status`, etc.
 
-The new `image-service` > `0.9.2` is also a `systemd` service, so: `service image-service status`.
+The new `image-service` > `0.9.2` is also a `systemd` service, so: `service image-service status`. If not (or you want to restart them) you can:
+- `service cas restart`
+- `service userdetails restart`
+- `service cas-management restart`
+- `service akikey restart`
+- `service image-service restart`
 
 ### Some service isn't running?
 
