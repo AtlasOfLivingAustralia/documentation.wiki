@@ -54,7 +54,7 @@
     * [[A Guide to Getting Names into the ALA|A-Guide-to-Getting-Names-into-the-ALA]]
     * [[Using Jenkins|Jenkins-For-Biocache-Store-And-Other-LA-Tasks]]
 * DataHub
-    * [[Data-Hub]]
+    * [[Data Hub|Data-Hub]]
 * Customization
     * [[LA Development Guide|LA-Development-Guide]]
     * [[Styling the web apps|Styling-the-web-app]]
