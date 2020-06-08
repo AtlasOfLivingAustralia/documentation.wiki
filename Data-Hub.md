@@ -85,4 +85,4 @@ See [[this page|Cases of customisations]] for info about hubs customizations.
 
 ### More information
 
-For more technical information, see section 2.6 Data Hub on the [[ALA Key Technical Documentation (English) |https://www.gbif.org/document/82847/ala-key-technical-documentation-english]]
+For more technical information, see section 2.6 Data Hub on the [[ALA Key Technical Documentation (English) |https://www.gbif.org/document/82847/ala-key-technical-documentation-english]].
