@@ -81,7 +81,7 @@ As you will request data from your main LA deployment, you'll need to allow your
 
 ### Customizations
 https://github.com/AtlasOfLivingAustralia/documentation/wiki/Cases-of-customisations
-See [[this page|Cases-of-customisations]] for info about hubs customizations.
+See [[Cases of customisations|this page]] for info about hubs customizations.
 
 ### More information
 
