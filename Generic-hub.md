@@ -1,15 +1,20 @@
-It is possible to have multiple web applications with custom user interface and showing data for a particular Hub using a single backend server.
+## Introduction
 
-Basic steps
-* Styling your portal
-* Create and configure the hub in the Collectory
-* Configure the web app to show the records of the new hub
+It is possible to have multiple web applications with custom user interface and showing data for a particular Hub using a single biocache backend server.
 
-## Basic step
+This is useful when you want to show a subsect of your data from a region, or a institution. Notable examples of hubs:
 
-### Styling your portal
+- ALA hub of [The Australasian Virtual Herbarium](https://avh.ala.org.au/)
+- ALA hub of [Murray-Darling Basin Authority](https://mdba.ala.org.au/)
+- ALA hub of [Online Zoological Collections of Australian Museums](https://ozcam.ala.org.au/)
+- [NBN Atlas](https://nbnatlas.org/): NBN Atlas Northern Ireland, Scotland, Wales and Isle of Man
+- [GBIF Togo](http://portail.togo.gbif.fr/)
 
-For details about styling see [[Styling the web app|Styling-the-web-app]]
+## Basic steps
+
+### Styling your biocache hub
+
+For details about styling see [[Styling the web app|Styling-the-web-app]]. Also probably you'll use a different domain or subdomain from the institution that hub will belongs to (some local community or some herbarium, etc).
 
 ### Create and configure the hub in the Collectory
 
@@ -24,7 +29,11 @@ In the web app config file (grails-app/conf/config.groovy) add the property with
 
     biocache.queryContext = "data_hub_uid:dh1"
 
-### Configure the facet fields 
+### Process and Index your data again
+
+Now we need to "mark" which records belongs to that datahub. For this we need to ingest again the data resources that form part of this datahub. At the end, in cassandra field `dataHubUid_p` should contain your `dh1` hub id after processing. Similarly in `solr` the `data_hub_uid` should containt `dh1` after indexing.
+
+### Configure the facet fields
 
 The config variables starting with `facets.` are responsible for this:
 
@@ -34,23 +43,6 @@ The config variables starting with `facets.` are responsible for this:
 
 Note, you can also change the **default set** of facets but this is set in the **biocache-service** application, also via config vars (I think). You may also want to change the way facets are **grouped** together (see `${biocache.baseUrl}/search/grouped/facets`).
 
-## List of cases of customisation (generic-hub web app)
+### CORS configuration
 
-To add a case, create a new list item below and link it to a new Markdown file prefixed with 'case-'.
-
-### [[France|http://portail.gbif.fr/]]
-
-* List of specific customizations in the Data Portal of GBIF France :
-
-> 1. General customizations:
-
-> * The menu is add in the layout file ; layoutBody : call the other layouts to display the page. In this way, the header et footer layout are the same on all the website.
-
-
-> * add 2 filters to the collectory-hub public page: paleontology and fungi.
-
->Here are the files (on the web-app folder) when the modifications are be made : 
-
->https://github.com/gbiffrance/gbiffrance-collectory/blob/master/web-app/css/generic.css#L874 - Lines 874-882
-
->https://github.com/gbiffrance/gbiffrance-collectory/blob/master/web-app/js/map.js#L980 - Lines 980-982
+As you will request data from your main LA deployment, you'll need to allow your new hub domain to access to your main LA biocache.
