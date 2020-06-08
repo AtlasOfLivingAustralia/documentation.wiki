@@ -1,20 +1,43 @@
 ## Introduction
 
-It is possible to have multiple web applications with custom user interface and showing data for a particular Hub using a single biocache backend server.
+A Data Hub is a front end to a LA portal, its main goal is to show a subset of the whole data.
 
-This is useful when you want to show a subsect of your data from a region, or a institution. Notable examples of hubs:
+The subset of data can be split by region, taxonomy, basisofrecord (specimen only), temporal lapse or by any other query.
+
+A display of a subset is a Hub. Hubs can be regional, taxonomic and thematic (depending on how the data is split).
+
+One LA portal can have a lot of Hubs, each of them focused on different data and environnements: one can be about the data inside a specific region, an institution (like an Herbarium), another can show the data about a species in the 20s, et cetera.
+
+Hubs can have differents active modules inside them, each of them are independant from the others (at least on the front-end).
+
+## Hub Examples
+
+Notable examples of hubs:
 
 - ALA hub of [The Australasian Virtual Herbarium](https://avh.ala.org.au/)
 - ALA hub of [Murray-Darling Basin Authority](https://mdba.ala.org.au/)
 - ALA hub of [Online Zoological Collections of Australian Museums](https://ozcam.ala.org.au/)
-- [NBN Atlas](https://nbnatlas.org/): NBN Atlas Northern Ireland, Scotland, Wales and Isle of Man
+- UK [NBN Atlas](https://nbnatlas.org/) has 4 regional portals: [NBN Atlas Northern Ireland](https://isleofman.nbnatlas.org/), [NBN Atlas Scotland](https://scotland.nbnatlas.org/) and [NBN Atlas Wales](https://wales.nbnatlas.org/).
 - [GBIF Togo](http://portail.togo.gbif.fr/)
 
-## Basic steps
+## Biocache and BIE
 
-### Styling your biocache hub
+Biocache (records) and BIE (species pages) are used as query context; they can be configured in externals configuration files:
 
-For details about styling see [[Styling the web app|Styling-the-web-app]]. Also probably you'll use a different domain or subdomain from the institution that hub will belongs to (some local community or some herbarium, etc).
+- Biocache: `/data/ala-hub/config/ala-hub-config.properties`
+- BIE: `/data/ala-bie/config/ala-bie-config.properties`
+
+Demo queries in the biocache can be made with `dq=`.
+
+BIE load Darwin Core Archive (DwCA) and can be extensible, support for adhoc fields and for the "Distribution" extension exist. Example of a query on BIE : `fq=distribution:Scotland`
+
+## Basic steps to setup a Hub
+
+### Styling your Hub
+
+You can create a different branding for each of your hubs so can be different from you LA main branding. Also probably you'll use a different domain or subdomain from the institution that hub will belongs to (some local community or some herbarium, etc).
+
+For details about styling see [[Styling the web app|Styling-the-web-app]].
 
 ### Create and configure the hub in the Collectory
 
@@ -27,7 +50,16 @@ In the **Members** section add the identifier of the Institutions, Collections a
 Find the UID of the hub you already created in the Collectory admin interface.
 In the web app config file (grails-app/conf/config.groovy) add the property with the appropiate UID.
 
-    biocache.queryContext = "data_hub_uid:dh1"
+```
+biocache.queryContext = "data_hub_uid:dh1"
+```
+
+Or via `ala-install` inventory:
+
+```
+enable_query_context = true
+biocache_query_context = data_hub_uid:dh6
+```
 
 ### Process and Index your data again
 
@@ -50,3 +82,7 @@ As you will request data from your main LA deployment, you'll need to allow your
 ### Customizations
 
 See [[Cases-of-customisations|this page]] for info about hubs customizations.
+
+### More information
+
+For more technical information, see section 2.6 Data Hub on the [[ALA Key Technical Documentation (English) |https://www.gbif.org/document/82847/ala-key-technical-documentation-english]]
