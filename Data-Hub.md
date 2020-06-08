@@ -61,6 +61,56 @@ enable_query_context = true
 biocache_query_context = data_hub_uid:dh6
 ```
 
+### Hub deployment
+
+You can deploy your hub using your main LA inventories, plus some specific hub configuration. For instance:
+
+```
+[biocache-hub]
+
+hubdemo.l-a.site
+
+[biocache-hub:vars]
+
+####################### Hub ###################################################
+
+biocache_hub_hostname = hubdemo.l-a.site
+biocache_hub_url = https://hubdemo.l-a.site
+biocache_hub_base_url = https://hubdemo.l-a.site
+biocache_hub_context_path =
+
+enable_query_context = true
+biocache_query_context = data_hub_uid:dh1
+
+ssl_certificate_server_dir=/etc/letsencrypt/live/hubdemo.l-a.site/
+
+orgNameLong = Herbarium of ACME
+orgNameShort = ACME
+
+header_and_footer_baseurl = https://skins.l-a.site/some-hub-demo
+header_and_footer_version = 2
+
+orgCity=Some Cite
+orgStateProvince=Some state
+orgPostcode=
+orgCountry=Some country
+orgPhone=
+orgFax=
+orgPhone=
+org_url = https://example.org
+skin_home_url = https://hubdemo.l-a.site
+ala_base_url = https://hubdemo.l-a.site
+skin_favicon_baseurl = https://example.org/favicon.ico
+favicon_url = https://example.org/favicon.ico
+skin_favicon = https://example.org/favicon.ico
+```
+
+And deploy using the rest of your inventories:
+
+```
+ansible-playbook -u ubuntu -i l-a.site-inventory.yml -i l-a.site-local-extras.yml -i l-a.site-local-passwords.yml -i hubdemo.yml ../../ala-install/ansible/biocache-hub-standalone.yml --limit hubdemo.l-a.site
+```
+
 ### Process and Index your data again
 
 Now we need to "mark" which records belongs to that datahub. For this we need to ingest again the data resources that form part of this datahub. At the end, in cassandra field `dataHubUid_p` should contain your `dh1` hub id after processing. Similarly in `solr` the `data_hub_uid` should containt `dh1` after indexing.
