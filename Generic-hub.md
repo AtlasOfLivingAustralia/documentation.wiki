@@ -46,3 +46,7 @@ Note, you can also change the **default set** of facets but this is set in the *
 ### CORS configuration
 
 As you will request data from your main LA deployment, you'll need to allow your new hub domain to access to your main LA biocache.
+
+### Customizations
+
+See [[Cases-of-customisations|this page]] for info about hubs customizations.
