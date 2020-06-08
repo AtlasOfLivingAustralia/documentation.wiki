@@ -1,5 +1,3 @@
-@todo : to be completed ?
-
 It is possible to have multiple web applications with custom user interface and showing data for a particular Hub using a single backend server.
 
 Basic steps
@@ -14,10 +12,13 @@ Basic steps
 For details about styling see [[Styling the web app|Styling-the-web-app]]
 
 ### Create and configure the hub in the Collectory
+
 In the collectory admin interface look for the *View all data hubs* option, here you can add a new DataHub. Edit the name and any other information you required.
+
 In the **Members** section add the identifier of the Institutions, Collections and Data Resources that belong to the Hub. This is the information that will actually show in the web app.
 
-### Configure the web app
+### Configure the web app to show the records of the new hub
+
 Find the UID of the hub you already created in the Collectory admin interface.
 In the web app config file (grails-app/conf/config.groovy) add the property with the appropiate UID.
 
@@ -33,19 +34,9 @@ The config variables starting with `facets.` are responsible for this:
 
 Note, you can also change the **default set** of facets but this is set in the **biocache-service** application, also via config vars (I think). You may also want to change the way facets are **grouped** together (see `${biocache.baseUrl}/search/grouped/facets`).
 
-## List of casesof customisation (generic-hub web app)
+## List of cases of customisation (generic-hub web app)
 
 To add a case, create a new list item below and link it to a new Markdown file prefixed with 'case-'.
-
-### [[Spain|http://datos.gbif.es/generic-hub/]]
-
-* List of specific customizations in the Data Portal of GBIF SPain:
-
-> 1.  General customizations:
-
-> 2.  Biocache-hub customizations:
-
-> 3.  Collectory customizations:
 
 ### [[France|http://portail.gbif.fr/]]
 
@@ -56,7 +47,7 @@ To add a case, create a new list item below and link it to a new Markdown file p
 > * The menu is add in the layout file ; layoutBody : call the other layouts to display the page. In this way, the header et footer layout are the same on all the website.
 
 
-> * add 2 filters to the collectory public page: paleontology and fungi.
+> * add 2 filters to the collectory-hub public page: paleontology and fungi.
 
 >Here are the files (on the web-app folder) when the modifications are be made : 
 
