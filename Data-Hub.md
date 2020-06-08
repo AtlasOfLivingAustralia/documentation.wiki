@@ -9,10 +9,8 @@
     * [Process and Index your data again](#process-and-index-your-data-again)
     * [Configure the facet fields](#configure-the-facet-fields)
     * [CORS configuration](#cors-configuration)
-    * [Customizations](#customizations)
-    * [More information](#more-information)
-       * [End](#end)
-
+  * [Customizations](#customizations)
+  * [More information](#more-information)
 
 ## Introduction
 
@@ -145,10 +143,10 @@ Note, you can also change the **default set** of facets but this is set in the *
 
 As you will request data from your main LA deployment, you'll need to allow your new hub domain to access to your main LA biocache.
 
-### Customizations
+## Customizations
 
 See [[this page|Cases of customisations]] for info about hubs customizations.
 
-### More information
+## More information
 
 For more technical information, see section 2.6 Data Hub on the [[ALA Key Technical Documentation (English) |https://www.gbif.org/document/82847/ala-key-technical-documentation-english]].
