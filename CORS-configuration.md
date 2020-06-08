@@ -1,8 +1,10 @@
-== Introduction
+## Introduction
 
 If your LA portal has different subdomains for each LA module you will need to allow the access from one subdomain to other, that is, you will need to configure [Cross-origin resource sharing](https://en.wikipedia.org/wiki/Cross-origin_resource_sharing) (CORS).
 
 For instance this allows to access to your common branding header/footer and style resources from other subdomains, or to access to you biocache service from other subdomains (for instance from a data hub), et cetera.
+
+## CORS configuration
 
 ### nginx configuration
 
