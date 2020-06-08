@@ -1,3 +1,19 @@
+ * [Introduction](#introduction)
+ * [Hub Examples](#hub-examples)
+ * [Biocache and BIE](#biocache-and-bie)
+ * [Basic steps to setup a Hub](#basic-steps-to-setup-a-hub)
+    * [Styling your Hub](#styling-your-hub)
+    * [Create and configure the hub in the Collectory](#create-and-configure-the-hub-in-the-collectory)
+    * [Configure the web app to show the records of the new hub](#configure-the-web-app-to-show-the-records-of-the-new-hub)
+    * [Hub deployment](#hub-deployment)
+    * [Process and Index your data again](#process-and-index-your-data-again)
+    * [Configure the facet fields](#configure-the-facet-fields)
+    * [CORS configuration](#cors-configuration)
+    * [Customizations](#customizations)
+    * [More information](#more-information)
+       * [End](#end)
+
+
 ## Introduction
 
 A Data Hub is a front end to a LA portal, its main goal is to show a subset of the whole data.
