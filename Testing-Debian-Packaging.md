@@ -25,13 +25,22 @@ apt update
 
 ## Testing ala-collectory service
 
-After configuring the previous demo repository you can in ubuntu xenial:
+After configuring the previous demo repository you can in ubuntu xenial ala-collectory without db:
 
 ```
-apt install ala-collectory
-dpkg -L ala-collectory # to see the package contents.
-# You should tune /etc/default/tomcat7 memory opts as ansible does
+apt install ala-collectory dbconfig-no-thanks 
 ```
+or if you want to install also mysql and to create an empty collectory db in the same server:
+```
+apt install ala-collectory dbconfig-mysql
+```
+
+To see the package installation status and contents:
+```
+dpkg -l ala-collectory
+dpkg -L ala-collectory
+```
+You should tune `/etc/default/tomcat7` memory opts as ansible does
 
 In ubuntu/bionic you should add xenial repositories as ala-install does (for install `tomcat7` and similar dependencies).
 
