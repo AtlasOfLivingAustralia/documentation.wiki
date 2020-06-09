@@ -9,6 +9,7 @@
     * [Process and Index your data again](#process-and-index-your-data-again)
     * [Configure the facet fields](#configure-the-facet-fields)
     * [CORS configuration](#cors-configuration)
+    * [Allow Data Hub IP address](#allow-data-hub-ip-address)
   * [Customizations](#customizations)
   * [More information](#more-information)
 
