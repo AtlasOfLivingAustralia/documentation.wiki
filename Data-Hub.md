@@ -143,6 +143,11 @@ Note, you can also change the **default set** of facets but this is set in the *
 
 As you will request data from your main LA deployment, you'll need to allow your new hub domain to access to your main LA biocache.
 
+### Allow Data Hub IP address
+
+You have to add the IP of the userdetails to your list of authorized systems to
+`https://auth.your-l-a.site/userdetails/admin/authorisedSystem/list`
+
 ## Customizations
 
 See [[this page|Cases of customisations]] for info about hubs customizations.
