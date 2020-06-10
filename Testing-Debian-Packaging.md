@@ -53,9 +53,15 @@ For instance for ubuntu/xenial:
 echo "deb http://apt.postgresql.org/pub/repos/apt/ xenial-pgdg main" > /etc/apt/sources.list.d/postgresql.list 
 apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 7FCC7D46ACCC4CF8
 apt install ala-image
+# or if you want to install without db for use a external container/vm with the postgresql database
+apt install ala-image dbconfig-no-thanks 
 # You can check the service with:
 service ala-image status
 ```
+
+The image service will be running in port `9003`.
+
+The service require the `elacticsearch` service to work properly. 
 
 ## Testing ala-cas-5 package
 
