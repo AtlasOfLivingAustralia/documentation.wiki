@@ -32,7 +32,7 @@ apt install ala-collectory dbconfig-no-thanks
 ```
 or if you want to install also mysql and to create an empty collectory db in the same server:
 ```
-apt install ala-collectory dbconfig-mysql
+apt install ala-collectory
 ```
 
 To see the package installation status and contents:
