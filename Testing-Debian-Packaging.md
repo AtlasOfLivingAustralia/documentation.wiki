@@ -40,9 +40,11 @@ To see the package installation status and contents:
 dpkg -l ala-collectory
 dpkg -L ala-collectory
 ```
-You should tune `/etc/default/tomcat7` memory opts as ansible does
+**Note**: You should tune `/etc/default/tomcat7` memory opts as [ala-install does](https://github.com/AtlasOfLivingAustralia/ala-install/blob/15e1ba679eaf44977b864343c47ce38b39b52ac4/ansible/roles/tomcat/tasks/main.yml#L145).
 
-In ubuntu/bionic you should add xenial repositories as ala-install does (for install `tomcat7` and similar dependencies).
+After installing, with the default configuration, you will have the service running in `http://localhost:8080/ala-collectory/`.
+
+In ubuntu/bionic you should add xenial repositories as [ala-install does](https://github.com/AtlasOfLivingAustralia/ala-install/blob/15e1ba679eaf44977b864343c47ce38b39b52ac4/ansible/roles/tomcat/tasks/main.yml#L9) (for install `tomcat7` and similar dependencies).
 
 ## Testing ala-image service
 
@@ -59,7 +61,7 @@ apt install ala-image dbconfig-no-thanks
 service ala-image status
 ```
 
-The image service will be running in port `9003`.
+The image service will be running in port `http://localhost:9003`.
 
 The service require the `elacticsearch` service to work properly. 
 
