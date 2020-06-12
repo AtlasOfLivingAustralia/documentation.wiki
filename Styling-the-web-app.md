@@ -56,6 +56,12 @@ So this tags used in your header/footer/banner html files are replaced with the 
 
 For information about how to add a lang selector, [[see this|ALA-Internationalization-(i18n)#ui-lang-selection-via-htmljs]].
 
+## Clearing the header/footer cache during development
+
+The header and footer is cached so during development you can call this
+`http://collectory.your-l-a.site/headerFooter/clearCache`
+do delete some service header/footer cache. [More details](https://github.com/AtlasOfLivingAustralia/ala-bootstrap3/blob/master/grails-app/controllers/au/org/ala/bootstrap3/HeaderFooterController.groovy).
+
 ## LA Base styling
 
 The https://github.com/living-atlases/base-branding is a good start in order to have an advanced branding to start with. It uses ALA [commonui-bs3-2019](https://github.com/AtlasOfLivingAustralia/commonui-bs3-2019/) as dependency.
