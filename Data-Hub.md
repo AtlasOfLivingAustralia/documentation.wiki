@@ -5,7 +5,7 @@
     * [Styling your Hub](#styling-your-hub)
     * [Create and configure the hub in the Collectory](#create-and-configure-the-hub-in-the-collectory)
     * [Configure the web app to show the records of the new hub](#configure-the-web-app-to-show-the-records-of-the-new-hub)
-    * [Hub deployment](#hub-deployment)
+    * [Hub detailed configuration and deployment](#hub-detailed-configuration-and-deployment)
     * [Process and Index your data again](#process-and-index-your-data-again)
     * [Configure the facet fields](#configure-the-facet-fields)
     * [CORS configuration](#cors-configuration)
@@ -35,12 +35,13 @@ Notable examples of hubs:
 - UK [NBN Atlas](https://nbnatlas.org/) has 4 regional portals: [NBN Atlas Northern Ireland](https://isleofman.nbnatlas.org/), [NBN Atlas Scotland](https://scotland.nbnatlas.org/) and [NBN Atlas Wales](https://wales.nbnatlas.org/).
 - [GBIF Togo](http://portail.togo.gbif.fr/)
 
-## Biocache and BIE
+## Biocache, Regions and BIE
 
-Biocache (records) and BIE (species pages) are used as query context; they can be configured in externals configuration files:
+Biocache (records), Regions and BIE (species pages) are used as query context; they can be configured in externals configuration files:
 
 - Biocache: `/data/ala-hub/config/ala-hub-config.properties`
 - BIE: `/data/ala-bie/config/ala-bie-config.properties`
+- Regions: `/data/regions/config/regions-config.properties`
 
 Demo queries in the biocache can be made with `dq=`.
 
@@ -73,10 +74,10 @@ Or via `ala-install` inventory:
 
 ```
 enable_query_context = true
-biocache_query_context = data_hub_uid:dh6
+biocache_query_context = data_hub_uid:dh1
 ```
 
-### Hub deployment
+### Hub detailed configuration and deployment
 
 You can deploy your hub using your main LA inventories, plus some specific hub configuration. For instance:
 
@@ -85,27 +86,32 @@ You can deploy your hub using your main LA inventories, plus some specific hub c
 
 hubdemo.l-a.site
 
-[biocache-hub:vars]
+[bie-hub]
 
-####################### Hub ###################################################
+biehubdemo.l-a.site
 
-biocache_hub_hostname = hubdemo.l-a.site
-biocache_hub_url = https://hubdemo.l-a.site
-biocache_hub_base_url = https://hubdemo.l-a.site
-biocache_hub_context_path =
+[regions]
 
-enable_query_context = true
+regionshubdemo.l-a.site
+
+[all:vars]
+
+# used in biocache and bie hubs
 biocache_query_context = data_hub_uid:dh1
 
-ssl_certificate_server_dir=/etc/letsencrypt/live/hubdemo.l-a.site/
+# used in regions
+enable_query_context = true
+query_context = data_hub_uid:dh1
+hub_filter = data_hub_uid:dh1
+enable_hub_data = true
 
 orgNameLong = Herbarium of ACME
-orgNameShort = ACME
+orgNameShort = Herb-ACME
 
-header_and_footer_baseurl = https://skins.l-a.site/some-hub-demo
+header_and_footer_baseurl = https://skins.l-a.site/acme-hub-demo
 header_and_footer_version = 2
 
-orgCity=Some Cite
+orgCity=Some city
 orgStateProvince=Some state
 orgPostcode=
 orgCountry=Some country
@@ -113,11 +119,49 @@ orgPhone=
 orgFax=
 orgPhone=
 org_url = https://example.org
-skin_home_url = https://hubdemo.l-a.site
-ala_base_url = https://hubdemo.l-a.site
+
 skin_favicon_baseurl = https://example.org/favicon.ico
 favicon_url = https://example.org/favicon.ico
 skin_favicon = https://example.org/favicon.ico
+
+# TODO put here other page
+explore_url = https://www.gbif.es/explorar-ubicacion/
+regions_explore_url = https://www.gbif.es/explorar-ubicacion/
+
+biocache_hub_hostname = hubdemo.l-a.site
+biocache_hub_url = https://hubdemo.l-a.site
+biocache_hub_base_url = https://hubdemo.l-a.site
+biocache_hub_context_path =
+biocache_base_url = https://hubdemo.l-a.site
+biocache_records_url = https://hubdemo.l-a.site
+
+bie_hub_base_url = https://biehubdemo.l-a.site
+bie_hub_hostname = biehubdemo.l-a.site
+bie_hub_context_path =
+bie_base_url = https://biehubdemo.l-a.site
+
+regions_base_url = https://regionshubdemo.l-a.site
+regions_hostname = regionshubdemo.l-a.site
+
+[biocache-hub:vars]
+
+ssl_certificate_server_dir=/etc/letsencrypt/live/hubdemo.l-a.site/
+
+skin_home_url = https://hubdemo.l-a.site
+ala_base_url = https://hubdemo.l-a.site
+
+[bie-hub:vars]
+
+skin_home_url = https://biehubdemo.l-a.site
+ala_base_url = https://biehubdemo.l-a.site
+ssl_certificate_server_dir=/etc/letsencrypt/live/biehubdemo.l-a.site/
+
+[regions:vars]
+
+skin_home_url = https://regionshubdemo.l-a.site
+ala_base_url = https://regionshubdemo.l-a.site
+ssl_certificate_server_dir=/etc/letsencrypt/live/regionshubdemo.l-a.site/
+
 ```
 
 And deploy using the rest of your inventories:
