@@ -125,8 +125,8 @@ favicon_url = https://example.org/favicon.ico
 skin_favicon = https://example.org/favicon.ico
 
 # TODO put here other page
-explore_url = https://www.gbif.es/explorar-ubicacion/
-regions_explore_url = https://www.gbif.es/explorar-ubicacion/
+explore_url = https://www.ala.org.au/explore-by-location/
+regions_explore_url = https://www.ala.org.au/explore-by-location/,Explore
 
 biocache_hub_hostname = hubdemo.l-a.site
 biocache_hub_url = https://hubdemo.l-a.site
@@ -145,10 +145,9 @@ regions_hostname = regionshubdemo.l-a.site
 
 [biocache-hub:vars]
 
-ssl_certificate_server_dir=/etc/letsencrypt/live/hubdemo.l-a.site/
-
 skin_home_url = https://hubdemo.l-a.site
 ala_base_url = https://hubdemo.l-a.site
+ssl_certificate_server_dir=/etc/letsencrypt/live/hubdemo.l-a.site/
 
 [bie-hub:vars]
 
