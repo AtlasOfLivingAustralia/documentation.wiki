@@ -53,7 +53,7 @@ BIE load Darwin Core Archive (DwCA) and can be extensible, support for adhoc fie
 
 You can create a different branding for each of your hubs so can be different from you LA main branding. Also probably you'll use a different domain or subdomain from the institution that hub will belongs to (some local community or some herbarium, etc).
 
-For details about styling see [[Styling the web app|Styling-the-web-app]].
+For details about styling see [Styling the web app](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Data-Hub/Styling-the-web-app).
 - - -
 ### Create and configure the hub in the Collectory
 
@@ -194,8 +194,8 @@ You have to add the IP of the userdetails to your list of authorized systems to
 - - -
 ## Customizations
 
-See [[this page|Cases of customisations]] for info about hubs customizations.
+See [this page](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Cases-of-customisations) for info about hubs customizations.
 - - -
 ## More information
 
-For more technical information, see section 2.6 Data Hub on the [[ALA Key Technical Documentation (English) |https://www.gbif.org/document/82847/ala-key-technical-documentation-english]].
+For more technical information, see section 2.6 Data Hub on the [ALA Key Technical Documentation (English)](https://www.gbif.org/document/82847/ala-key-technical-documentation-english).
