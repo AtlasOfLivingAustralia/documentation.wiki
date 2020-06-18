@@ -83,6 +83,10 @@ apt install ala-i18n
 dpkg -L ala-i18n
 ```
 
+## Other WIP packages:
+- https://github.com/gbif/ipt/pull/1470
+- https://github.com/living-atlases/la-pipelines/pull/new/debian-package
+
 ## Testing Removing
 ```
 apt remove ala-image ala-collectory
