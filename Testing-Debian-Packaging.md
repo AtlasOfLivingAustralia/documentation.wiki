@@ -73,6 +73,8 @@ apt install ala-cas-5
 service ala-cas-5 status
 ```
 
+Note: this cas package is not totally updated and finished.
+
 ## Testing ala-i18n package
 
 A new package following [this proposal](https://github.com/living-atlases/ala-i18n).
