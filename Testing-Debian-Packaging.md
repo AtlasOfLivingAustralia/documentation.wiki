@@ -118,7 +118,7 @@ To check these values in debian debconf database about some package like `ala-co
 debconf-get-selections | grep ala-collectory
 ```
 
-Other possibility (not yet tested by us), is to install  [dbconfig-no-thanks](https://packages.debian.org/sid/dbconfig-no-thanks) instead of asking for db user and passwords. 
+Other possibility is to install  [dbconfig-no-thanks](https://packages.debian.org/sid/dbconfig-no-thanks) instead of asking for db user and passwords. Useful if you have your db in other docker container or VM.
 
 ## Create your own apt repository
 
