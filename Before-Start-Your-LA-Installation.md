@@ -51,7 +51,9 @@ You can have a look to the first lessons of this Google course (free)
 about how to use a terminal console and basic file/directories command, and also this lesson about `ssh` 
 - https://www.coursera.org/lecture/os-power-user/remote-connection-and-ssh-q3g45
 
-and the next `ssh` lessons of this course.
+and the next `ssh` lessons of this course. 
+
+Do you have problems using `ssh`, `scp` or `sftp`, give a try to [this graphical ssh/sftp client](https://github.com/subhra74/snowflake).
 
 ### Default user (ubuntu)
 
