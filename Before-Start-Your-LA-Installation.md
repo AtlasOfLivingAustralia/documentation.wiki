@@ -122,3 +122,23 @@ solr soft nproc 65535
 Also if you are deploying a production site, take into account these [other limits and production tips for cassandra](https://docs.datastax.com/en/dse/5.1/dse-admin/datastax_enterprise/config/configRecommendedSettings.html).
 
 Cassandra deb package configure this via `/etc/security/limits.d/cassandra.conf`.
+
+## NGINX configuration
+
+The NGINX webserver configuration is implemented by compiling fragments together on the server and then combining them into a single configuration file for each DNS hostname. 
+
+The `nginx_vhost_fragments_to_clear` ansible variable is a list that should contain all of the hostnames that need their nginx configurations refreshed when ansible is run each time.
+
+For example:
+
+```
+nginx_vhost_fragments_to_clear=["service.l-a.site"]
+```
+
+If you are not able to set it because you are deploying multiple apps to the same nginx vhost, you will need to specify the override variable to use the ansible scripts in `ala-install`:
+
+```
+nginx_vhost_fragments_to_clear_no_warning=True
+```
+
+If you override the warning you will also understand that you are likely going to need to clear the `/etc/nginx/vhost_fragments` directory manually if and when you see errors in the nginx configuration that are caused by old fragments.
