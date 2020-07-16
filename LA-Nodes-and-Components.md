@@ -70,7 +70,7 @@ Symbol **~** means "Work in progress".
 
 ## Suggestions to update this table
 
-- Copy the ALA row and paste in your preferred editor
+- Copy the ALA row and paste in your preferred editor (in emacs with org-mode works great as the table can be indented and navigated via TAB)
 - Edit with your node components
 - Copy/paste again here
 - Please *Preview* if this table renders correctly prior to save this page
