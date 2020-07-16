@@ -27,6 +27,9 @@ Jenkins (if you are using):
 - `/var/lib/jenkins/jobs/*/builds/*/log`
 - `/var/log/jenkins/`
 
+Postfix:
+- `/var/log/mail.log`
+
 Others:
 - `/data/doi-service/logs/doi-service.log`
 
