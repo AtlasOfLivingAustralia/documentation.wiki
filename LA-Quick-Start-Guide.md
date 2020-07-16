@@ -131,9 +131,9 @@ In order to send CAS account activation notifications, alets notifications or do
 Later take into account ansible variables like:
 ```
 email_sender = support@l-a.site
-mail.smtp.host = locahost
+mail.smtp.host = localhost
 mail.smtp.port = 25
-mail_host = locahost
+mail_host = localhost
 ```
 
 ### Backup of your platform and version control of your configurations
