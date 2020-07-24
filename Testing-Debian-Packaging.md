@@ -84,6 +84,10 @@ dpkg -L ala-i18n
 ```
 ## Testing la-pipelines package
 
+Prerequisites: 
+- Install yq: https://github.com/mikefarah/yq#on-ubuntu-1604-or-higher-from-debian-package
+- Install docopts: https://github.com/docopt/docopts#install
+
 ```
 apt install la-pipelines
 dpkg -L la-pipelines
