@@ -82,6 +82,12 @@ A new package following [this proposal](https://github.com/living-atlases/ala-i1
 apt install ala-i18n
 dpkg -L ala-i18n
 ```
+## Testing la-pipelines package
+
+```
+apt install la-pipelines
+dpkg -L la-pipelines
+```
 
 ## Other WIP packages:
 - https://github.com/gbif/ipt/pull/1470
