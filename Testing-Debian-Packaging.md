@@ -95,7 +95,6 @@ dpkg -L la-pipelines
 
 ## Other WIP packages:
 - https://github.com/gbif/ipt/pull/1470
-- https://github.com/living-atlases/la-pipelines/pull/new/debian-package
 
 ## Testing Removing
 ```
