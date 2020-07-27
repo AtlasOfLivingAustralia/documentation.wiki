@@ -49,7 +49,7 @@ In general you repeat the same tasks. If you changed some variable in your inven
 
 The only exception are probably `solr`, `cassandra` (this is `biocache backend`) and `nameindex`:
 - `solr`: because `ala-install` tries to create the cores and fails. Use `--skip` (see below)
-- `cassandra`:  because [removes the cassandra data](https://github.com/AtlasOfLivingAustralia/ala-install/blob/d610dceee1b85ea494fa66c83af63d0025fdc23a/ansible/roles/cassandra3/tasks/main.yml#L103) so it's better to skip if you already ingested data (this is done because if you have a cluster, you have to start from zero in [new cassandra nodes](https://docs.datastax.com/en/ddac/doc/datastax_enterprise/production/DDACsingleDCperWorkloadType.html)).
+- `cassandra`:  because recently old versions [removed the cassandra data](https://github.com/AtlasOfLivingAustralia/ala-install/pull/385) so it's better to skip if you already ingested data (this is done because if you have a cluster, you have to start from zero in [new cassandra nodes](https://docs.datastax.com/en/ddac/doc/datastax_enterprise/production/DDACsingleDCperWorkloadType.html)). It's safe to rerun it if you are using a recent version of ala-install.
 - `nameindex`: you repeat the same task (download, unzip, backup previous `namedindex`) and at the end you are out of disk because `/data/lucene` is full of `nameindex` copies.
 
 So better `--skip nameindex,solr7_create_cores,cassandra` if you are using `ansible-playbook` or `--skip=nameindex,solr7_create_cores,cassandra` if you are using the LA generator `ansiblew` wrapper.
