@@ -8,6 +8,52 @@ As soon as these PRs are merged, released and deployed the internationalization 
 
 Many of these i18n functionalities are not necessary per se for ALA node so PRs and translations from other countries with these necessities are welcome.
 
+ALA and Australia occurrences in messages:
+
+- alerts: `more.blogsnews.update.message=New ALA blog items have been added.$`
+- alerts: `query.ala.blog.descr=Notify me when ALA Blog items are added.$`
+- bie-index: `admin.ala.label=ALA admin functions$`
+- biocache-service: `description.vernacular_name=The common name the ALA has matched this record to in the NSL$`
+- cas: `ala.skin.orgShortName.ala=ALA$`
+- cas: `screen.success.success=You, <strong>{0}</strong>, have successfully logged into the ALA's Central Authentication Service. However, you are seeing \$`
+- cas: `screen.logout.success=You have successfully logged out of the ALA's Central Authentication Service. You may <a href="login">log in</a> again.$`
+- cas: `screen.unavailable.header=ALA auth error$`
+- cas: `screen.unavailable.heading=ALA auth is unable to process this request: "{0}:{1}"$`
+- collectory-plugin: `public.map.header.des=Learn about the institution, the collections they hold and view records of specimens that have been digitised. Currently only the collections of ALA partners are shown. Over time this list will expand to include all natural history collections in Australia$`
+- collectory-plugin: `reports.index.title=ALA Collections Reports$`
+- collectory-plugin: `institution.isALAPartner.label=Partner$`
+- collectory-plugin: `providerGroup.isALAPartner.label=Is Atlas Partner$`
+- collectory-plugin: `manage.list.des07=You have the required role but are not listed as a contact with editor rights on any collection, institution or dataset. If you believe you should be, ask someone who is listed to add you as a contact. If you can't do that, click the support link below to send a request to the ALA support team$`
+- collectory-plugin: `manage.index.title01=ALA Metadata Management$`
+- downloads-plugin: `download.page.title=ALA Data Download$`
+- downloads-plugin: `format.legacy=ALA Legacy Format$`
+- downloads-plugin: `helpicon.legacy=<i class="fa fa-question-circle tooltips" data-content="The original ALA download format that contains <a href=''{0}?filter=dwcTerm:.*'' target='_fields'>Darwin Core</a>, <a href=''{0}?filter=assertion'' target='_fields'>data quality assertions</a> and <a href=''{0}?filter=name:[ce]l[0-9]*'' target='_fields'>sampling data</a>."></i>$`
+- downloads-plugin: `downloads.fields.intro=This table provides information on the occurrence record field types and mappings between search terms, <abbr title="JavaScript Object Notation"><a href="https://en.wikipedia.org/wiki/JSON">JSON</a></abbr> output terms (<a href="http://api.ala.org.au/apps">see ALA web services</a>), download headers, readable names, descriptions, <a href="http://rs.tdwg.org/dwc/">Darwin Core (DwC)</a> terms and classes, as well as other miscellaneous attributes. Data is derived from the JSON web service: <a href="{0}">{0}</a>. More information can be found on the <a href='https://github.com/AtlasOfLivingAustralia/biocache-service/wiki/index-fields'>wiki page</a>.$`
+- downloads-plugin: `download.confirm.emailed=An email containing a link to the download file will be sent to your email address (linked to your ALA account) when it is completed.$`
+- spatial-hub: `202=This is a sandbox environment for data uploads, to allow users to view their data with ALA tools. This is currently an <strong>experimental</strong> feature of the Atlas.<br/>Uploaded data will be <strong>periodically cleared</strong> from the system.<br/>This tool accepts Excel spreadsheets and <a target="_blank" href="https://en.wikipedia.org/wiki/Comma-separated_values">CSV</a> files. For large files, its recommended that the files are <a target="_blank" href="https://en.wikipedia.org/wiki/Zip_(file_format)">zipped</a> before uploading.$`
+- spatial-hub: `290=Welcome to ALA Spatial BETA.$`
+- spatial-hub: `435=Search the ALA DOI service for species datasets$`
+- specieslist-webapp: `public.lists.arg0=ALA$`
+- specieslist-webapp: `listtooltip.spatial.portal.list=List generated on-the-fly in the ALA’s Spatial Portal$`
+- specieslist-webapp: `listtooltip.profile.list=Lists used by the ALA’s Profile tool$`
+
+- collectory-plugin: `public.map.header.title=Australia's natural history collections$`
+- collectory-plugin: `public.map.header.des=Learn about the institution, the collections they hold and view records of specimens that have been digitised. Currently only the collections of ALA partners are shown. Over time this list will expand to include all natural history collections in Australia$`
+- collectory-plugin: `admin.index.title02=Information about Australian biodiversity collections can be added and updated here$` 
+- collectory-plugin: `map.js.contentline10=The Atlas of Living Australia$`
+- collectory-plugin: `map.js.contentline11=Data Manager | Atlas of Living Australia$` 
+- collectory-plugin: `change.js.transformer10=All Australian states are covered.$`
+- collectory-plugin: `change.js.transformer11=Australian states covered include:$` 
+- collectory-plugin: `zoom.to.australia=Zoom to Australia$` 
+- downloads-plugin: `download.termsofusedownload.01=By downloading this content you are agreeing to use it in accordance with the Atlas of Living Australia$` 
+- downloads-plugin: `downloads.fields.intro=This table provides information on the occurrence record field types and mappings between search terms, <abbr title="JavaScript Object Notation"><a href="https://en.wikipedia.org/wiki/JSON">JSON</a></abbr> output terms (<a href="http://api.ala.org.au/apps">see ALA web services</a>), download headers, readable names, descriptions, <a href="http://rs.tdwg.org/dwc/">Darwin Core (DwC)</a> terms and classes, as well as other miscellaneous attributes. Data is derived from the JSON web service: <a href="{0}">{0}</a>. More information can be found on the <a href='https://github.com/AtlasOfLivingAustralia/biocache-service/wiki/index-fields'>wiki page</a>.$` 
+- spatial-hub: `15=Australia$`
+- spatial-hub: `374=Australian iconic species$`
+- specieslist-webapp: `conservationStatusAUS=Conservation Status in Australia$`
+- specieslist-webapp: `threatened.list.tooltip=Species with any conservation status in Australia$`
+- specieslist-webapp: `invasive.list.tooltip=Species with any invasive status in the Australian region$`
+- specieslist-webapp: `iconic.species.title=Australian iconic species$`
+
 ## Additional issues
 
 * https://github.com/AtlasOfLivingAustralia/collectory-plugin/labels/i18n
