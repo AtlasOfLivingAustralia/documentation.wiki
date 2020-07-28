@@ -9,7 +9,9 @@ As soon as these PRs are merged, released and deployed the internationalization 
 Many of these i18n functionalities are not necessary per se for ALA node so PRs and translations from other countries with these necessities are welcome.
 
 ## Additional issues
+
 * https://github.com/AtlasOfLivingAustralia/collectory-plugin/labels/i18n
+* biocache-hub: `map.spatialportal.btn.title = Continue analysis in ALA Spatial Portal`
 
 ## More info
 Read more about [[LA internationalization|ALA-Internationalization-(i18n)]].
