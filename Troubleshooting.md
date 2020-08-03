@@ -469,8 +469,7 @@ drwxr-xr-x  2 tomcat7 tomcat7 4096 May 29 22:03 1590789492141
 drwxr-xr-x 11 tomcat7 tomcat7 4096 Aug  3 15:58 .
 drwxr-xr-x  2 tomcat7 tomcat7 4096 Aug  3 18:22 1596470330070
 ```
-and move it with: `mv /data/spatial-data/uploads/1596470330070 /tmp`, and refresh the upload page. The error should gone.
-
+and move it with: `mv /data/spatial-data/uploads/1596470330070 /tmp`, and refresh the upload page. The error should gone. Verify that the uploaded layer [[has the correct contents in the zip|Adding-Layers]].
 
 ## Other resources:
 
