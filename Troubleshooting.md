@@ -446,6 +446,30 @@ You can experience some throttling issues when trying to upload many requests pe
 
 You can decrease the rate in `biocache-store` config setting `media.store.maxrequests.persec` (in ansible: `media_store_maxrequests_persec`, `10` by default). Notice that this setting seems to be requests/sec/thread so use '--number-of-threads 1' to get `~1/sec`. You can increase again later to upload faster from other remote servers.
 
+### Spatial service
+
+#### Error in uploads  
+
+When I accces to `https://myspatial.l-a.site/ws/manageLayers/uploads` I get an simple `Error` page. In the tomcat logs I can see a `Wrong magic number, expected XXXX, got YYYY`. Goto ` /data/spatial-data/uploads/` and move the last directory layer you created:
+
+```term
+root@vm-022:/data/spatial-data/uploads# ls -lrta
+total 44
+drwxr-xr-x  2 tomcat7 tomcat7 4096 Apr  8 14:25 1586355605808
+drwxr-xr-x  8 tomcat7 tomcat7 4096 Apr  8 14:25 ..
+drwxr-xr-x  2 tomcat7 tomcat7 4096 May 29 13:17 1590758233964
+drwxr-xr-x  2 tomcat7 tomcat7 4096 May 29 19:33 1590780637924
+drwxr-xr-x  2 tomcat7 tomcat7 4096 May 29 19:35 1590780757437
+drwxr-xr-x  2 tomcat7 tomcat7 4096 May 29 19:55 1590759518368
+drwxr-xr-x  2 tomcat7 tomcat7 4096 May 29 21:44 10001
+drwxr-xr-x  2 tomcat7 tomcat7 4096 May 29 21:56 1590768725781
+drwxr-xr-x  2 tomcat7 tomcat7 4096 May 29 22:03 1590789492141
+drwxr-xr-x 11 tomcat7 tomcat7 4096 Aug  3 15:58 .
+drwxr-xr-x  2 tomcat7 tomcat7 4096 Aug  3 18:22 1596470330070
+```
+and move it with: `mv /data/spatial-data/uploads/1596470330070 /tmp`, and refresh the upload page. The error should gone.
+
+
 ## Other resources:
 
 - https://wiki.apache.org/tomcat/FAQ/Troubleshooting_and_Diagnostics
