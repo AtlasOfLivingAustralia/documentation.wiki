@@ -43,6 +43,10 @@
    * [CAS Authentication issues](#cas-authentication-issues)
    * [Image service](#image-service)
       * [Throttling](#throttling)
+         * [Spatial service](#spatial-service)
+            * [Error in uploads](#error-in-uploads)
+   * [Spatial service](#spatial-service)
+      * [Error in uploads](#error-in-uploads)
 * [Other resources:](#other-resources)
 <!--te-->
 
