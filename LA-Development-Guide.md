@@ -206,6 +206,8 @@ The prefered way to do this is to create a general patch (not specific to any na
 
 This is what [@angelicalleite](https://github.com/angelicalleite) did [in this PR](https://github.com/AtlasOfLivingAustralia/ala-bie/pull/51/files). Thanks indeed!
 
+You can have a more detailed explaniation of how to create a Pull Request in [this howto](https://opensource.com/article/19/7/create-pull-request-github).
+
 ## General ALA development/contribution recommendations
 
 When doing pull requests (PRs):
