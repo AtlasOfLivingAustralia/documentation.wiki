@@ -371,6 +371,19 @@ If you do some queries in `cassandra` and `solr` and you don't see nothing stran
 
 See [the API wiki page](https://github.com/AtlasOfLivingAustralia/documentation/wiki/ALA-API) for more info.
 
+### nginx
+
+#### nginx vhost ansible issues
+
+As @ansell explained in our slack channel, the `nginx_vhost_fragments_to_clear` ansible variable is a list that should contain all of the hostnames that need their nginx configurations refreshed when ansible is run each time.
+For example:
+```
+nginx_vhost_fragments_to_clear=["service.ala.org.au"]
+```
+If you are not able to set it because you are deploying multiple apps to the same nginx vhost, you will need to specify the override variable to continue to use the ansible scripts in ala-install:
+`nginx_vhost_fragments_to_clear_no_warning=True`
+If you override the warning you will also understand that you are likely going to need to clear the `/etc/nginx/vhost_fragments` directory manually if and when you see errors in the nginx configuration that are caused by old fragments.
+
 ### Biocache
 
 #### Start error because a circular dependency
