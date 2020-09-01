@@ -29,6 +29,8 @@
       * [Solr Suggester error: Suggester was not build](#solr-suggester-error-suggester-was-not-build)
       * [Solr test queries](#solr-test-queries)
    * [APIs](#apis)
+   * [nginx](#nginx)
+      * [nginx vhost ansible issues](#nginx-vhost-ansible-issues)
    * [Biocache](#biocache)
       * [Start error because a circular dependency](#start-error-because-a-circular-dependency)
       * [Error creating bean with name qidCacheDao: Unsatisfied dependency expressed through field searchDAO](#error-creating-bean-with-name-qidcachedao-unsatisfied-dependency-expressed-through-field-searchdao)
@@ -375,7 +377,7 @@ See [the API wiki page](https://github.com/AtlasOfLivingAustralia/documentation/
 
 #### nginx vhost ansible issues
 
-As @ansell explained in our slack channel, the `nginx_vhost_fragments_to_clear` ansible variable is a list that should contain all of the hostnames that need their nginx configurations refreshed when ansible is run each time.
+As [@ansell](https://github.com/ansell) explained in our slack channel, the `nginx_vhost_fragments_to_clear` ansible variable is a list that should contain all of the hostnames that need their nginx configurations refreshed when ansible is run each time.
 For example:
 ```
 nginx_vhost_fragments_to_clear=["service.ala.org.au"]
