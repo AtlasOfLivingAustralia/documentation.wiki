@@ -149,7 +149,7 @@ server {
         proxy_set_header X-Forwarded-Proto $scheme;
         proxy_set_header X-Forwarded-Port $server_port;
         proxy_read_timeout 10m;
-        proxy_pass http://127.0.0.1::8983/;
+        proxy_pass http://127.0.0.1:8983/;
         auth_basic           "Administrator’s Area";
         auth_basic_user_file /etc/nginx/.htpasswd; 
     }
