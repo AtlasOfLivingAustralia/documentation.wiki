@@ -144,13 +144,13 @@ server {
             return 444;
         }
         # proxy_set_header Host $host;
-        proxy_set_header Host regions.l-a.site;
+        proxy_set_header Host index.l-a.site;
         proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
         proxy_set_header X-Forwarded-Proto $scheme;
         proxy_set_header X-Forwarded-Port $server_port;
         proxy_read_timeout 10m;
-        proxy_pass http://127.0.0.1:8393/;
-        auth_basic           “Administrator’s Area”;
+        proxy_pass http://127.0.0.1::8983/;
+        auth_basic           "Administrator’s Area";
         auth_basic_user_file /etc/nginx/.htpasswd; 
     }
 }
