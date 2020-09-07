@@ -8,6 +8,7 @@
 * [Protect you SOLR admin interface](#protect-you-solr-admin-interface)
    * [ssh port redirection](#ssh-port-redirection)
    * [solr admin with apache](#solr-admin-with-apache)
+   * [Using nginx to access solr](#using-nginx-to-access-solr)
 * [Whitelist IP address](#whitelist-ip-address)
 * [Other recommendations](#other-recommendations)
 * [Other resources](#other-resources)
@@ -92,7 +93,7 @@ SSLCertificateChainFile /etc/letsencrypt/live/index.example.org/chain.pem
 </VirtualHost>
 </IfModule>
 ```
-## Using nginx to access solr
+### Using nginx to access solr
 
 Some vhost like this should work (adapt it to your server/domain/etc):
 
