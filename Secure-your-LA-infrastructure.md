@@ -155,8 +155,14 @@ server {
     }
 }
 ```
+This should be in `/etc/nginx/sites-available/solr.conf` (for instance) and later do:
+``` 
+ln -s /etc/nginx/sites-available/solr.conf /etc/nginx/sites-enabled/solr.conf
+service nginx reload
+``` 
 
 Configuring a [HTTP Basic Authentication](https://docs.nginx.com/nginx/admin-guide/security-controls/configuring-http-basic-authentication/).
+
 
 ## Whitelist IP address
 
