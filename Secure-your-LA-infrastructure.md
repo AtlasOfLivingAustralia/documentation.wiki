@@ -92,6 +92,71 @@ SSLCertificateChainFile /etc/letsencrypt/live/index.example.org/chain.pem
 </VirtualHost>
 </IfModule>
 ```
+## Using nginx to access solr
+
+Some vhost like this should work (adapt it to your server/domain/etc):
+
+```
+server {
+    listen 80 ;
+    listen [::]:80 ;
+    server_name index.l-a.site;
+    return 301 https://$server_name$request_uri;
+}
+
+server {
+    listen 443 ssl  http2;
+    listen [::]:443 ssl  http2;
+    server_name index.l-a.site;
+    ssl_certificate /etc/letsencrypt/live/l-a.site/fullchain.pem;
+    ssl_certificate_key /etc/letsencrypt/live/l-a.site/privkey.pem;
+    ssl_protocols TLSv1.3 TLSv1.2  ;
+    ssl_ciphers 'ECDHE-ECDSA-AES256-GCM-SHA384:ECDHE-RSA-AES256-GCM-SHA384:ECDHE-ECDSA-CHACHA20-POLY1305:ECDHE-RSA-CHACHA20-POLY1305:ECDHE-ECDSA-AES128-GCM-SHA256:ECDHE-RSA-AES128-GCM-SHA256:ECDHE-ECDSA-AES256-SHA384:ECDHE-RSA-AES256-SHA384:ECDHE-ECDSA-AES128-SHA256:ECDHE-RSA-AES128-SHA256';
+    ssl_prefer_server_ciphers on;
+    ssl_session_timeout 1d;
+    ssl_session_cache shared:SSL:50m;
+    ssl_session_tickets off;
+    ssl_stapling on;
+    ssl_stapling_verify on;
+    
+    # Force HTTPS was configured, so setting STS value to 1 year (31536000 seconds)
+    add_header Strict-Transport-Security "max-age=31536000" always;
+
+    # Secure referrer policy to avoid leaking paths, which can include auth ticket information
+    add_header Referrer-Policy "strict-origin-when-cross-origin" always;
+
+    # Framing security setting (Reenable using frame_options_header)
+    add_header X-Frame-Options DENY always;
+
+    root /srv/l-a.site/www/;
+    index index.html;
+    client_max_body_size 1024m;
+
+    # If ssl is supported, then push this policy to all users who understand it to trigger HSTS
+    add_header Content-Security-Policy upgrade-insecure-requests;
+
+    location / {
+        if ($blocked_ip) {
+            return 403;
+        }
+        if ($blocked_user_agent) {
+            return 444;
+        }
+        # proxy_set_header Host $host;
+        proxy_set_header Host regions.l-a.site;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+        proxy_set_header X-Forwarded-Port $server_port;
+        proxy_read_timeout 10m;
+        proxy_pass http://127.0.0.1:8393/;
+        auth_basic           “Administrator’s Area”;
+        auth_basic_user_file /etc/nginx/.htpasswd; 
+    }
+}
+```
+
+Configuring a [HTTP Basic Authentication](https://docs.nginx.com/nginx/admin-guide/security-controls/configuring-http-basic-authentication/).
+
 ## Whitelist IP address
 
 Some interfaces have a simple IP address whitelist system to allow some IPs to access to the administrative interface, or to use their API, etc:
