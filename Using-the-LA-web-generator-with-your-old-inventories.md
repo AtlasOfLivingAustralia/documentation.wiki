@@ -23,6 +23,6 @@ In this case:
 1. Follow the previous three steps from option A
 1. Prior to do any change, [keep track of the future changes in your /data/*/config](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Version-control-of-your-configurations#keep-track-of-the-changes-in-your-dataconfig-directories) directories.
 1. Start with some service (let's say `ala-collectory`). Deploy it using the `ansiblew` wrapper but only the properties (`-p`). Verify with `git` that if your `/data/ala-collectory/config` is correctly generated with the new inventories. 
-1. If not add the incorrect variable in your `local-extra` inventories and repeat the process til the config is correct. See [this explanation](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Version-control-of-your-configurations#about-maintaining-dataconfig) for more details of how to find some wrong configured variable.
+1. If not, add the incorrect variable in your `local-extra` inventories and repeat the process til the config is correct. See [this explanation](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Version-control-of-your-configurations#about-maintaining-dataconfig) for more details of how to find some wrong configured variable.
 1. Continue with the step 4 with all the services until all the configs are correct.
 1. Start to migrate your services to new ALA software versions running the `ansiblew` wrapper without the `-p` flag.
