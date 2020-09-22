@@ -9,7 +9,7 @@ Follow this steps:
 1. Copy the generated `.yo-rc.json` from the zip over your previously old `.yo-rc.json` generated in the past with the `yo living-atlas` command. This file should be in the parent of your old inventories directory.
 1. Rerun a recent version of the generator from the command line:
 ```
-npm i -g generator-living-atlas
+npm -g i generator-living-atlas
 yo living-atlas --replay-dont-ask
 ```
 
