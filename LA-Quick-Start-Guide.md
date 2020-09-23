@@ -69,7 +69,7 @@ These sessions help newcomers to have an overview of the LA modules.
 
 The recommended way to install LA is using our [ansible ala-install repository](https://github.com/AtlasOfLivingAustralia/ala-install).
 
-As you will need some custom inventories with the information about your portal, [the Living Atlas Ansible Generator](https://github.com/living-atlases/generator-living-atlas) will do this for you simplifying the use of the previous repository. You can install all the recommended LA modules asking some basic questions and running one simple command `./ansiblew --alainstall=../ala-install all --nodryrun`.
+As you will need some custom inventories with the information about your portal, [the Living Atlas Ansible Generator](https://github.com/living-atlases/generator-living-atlas) command line tool or its more easy web interface [https://generator.l-a.site/](https://generator.l-a.site/) will do this for you simplifying the use of the previous repository. You can install all the recommended LA modules asking some basic questions and running one simple command `./ansiblew --alainstall=../ala-install all --nodryrun`.
 
 If you need just to test some virtual machine with some LA basic modules, the [[ala-demo playbook installation|Installation-of-ala-demo]] of the [ala-install README](https://github.com/AtlasOfLivingAustralia/ala-install) is also a good basic start. There are some quite up-to-dates [inventories from our last workshop](https://github.com/AtlasOfLivingAustralia/ala-install/blob/master/ansible/inventories/workshop/) in that repository.
 
