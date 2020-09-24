@@ -10,7 +10,7 @@ We recommend the use of cloud infrastructures for Living Atlas installations. Th
 
 ### Basic Installation
 
-A basic installation of the [core components](#core-components-for-a-living-atlas) with support for up to 20 million records could be a single **Ubuntu 16 server with 4-8 CPU, 32GB RAM and SSD storage**. Ideally though, it is recommended that Cassandra and `SOLR` are ran on separate virtual machines, as both of these components require a reasonable amount of resources. Running `Cassandra` and `SOLR` separately will allow you to run data maintenance task (loading, processing, indexing) without impacting the performance of your web portal tools.
+A basic installation of the [core components](#core-components-for-a-living-atlas) with support for up to 20 million records could be a single **Ubuntu 18.04 server with 4-8 CPU, 32GB RAM and SSD storage**. Ideally though, it is recommended that Cassandra and `SOLR` are ran on separate virtual machines, as both of these components require a reasonable amount of resources. Running `Cassandra` and `SOLR` separately will allow you to run data maintenance task (loading, processing, indexing) without impacting the performance of your web portal tools.
 
 ### Recommended Installation for larger installations
 
