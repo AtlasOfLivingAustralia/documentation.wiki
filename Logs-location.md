@@ -32,5 +32,6 @@ Postfix:
 
 Others:
 - `/data/doi-service/logs/doi-service.log`
+- `/var/log/elasticsearch/`
 
 TODO: Add info about how to increase logs level
