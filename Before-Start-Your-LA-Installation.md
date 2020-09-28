@@ -26,7 +26,7 @@ Configure your DNS for your domain and subdomains and your new servers IPS or:
 
 ## Fake DNS calls
 
-If for some reason, you are not yet using your definitive domain, or the DNS it's not configured well, or you have internal IP address (and the public IP address and under a proxy) or you want to use some real production DNS but in a test machine, you can configure your [Host file](https://en.wikipedia.org/wiki/Hosts_(file)) instead. For instance, add entries in `/etc/hosts` on your computer for your servers:
+If for some reason, you are not yet using your definitive domain, or the DNS it's not configured well, or you have internal IP address (and the public IP addresses are under a proxy or firewall) or you want to use some real production DNS but in a test machine, you can configure your [Host file](https://en.wikipedia.org/wiki/Hosts_(file)) instead. For instance, add entries in `/etc/hosts` on your computer for your servers:
 
 ```
 123.123.123.123	l-a.site
