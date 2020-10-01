@@ -77,7 +77,8 @@ We are reviewing the [use](https://github.com/bioatlas/ala-docker) of [Docker](h
 
 ### Additional recommendations
 
-- If you rerun your ansible installation several times, use `--skip-tags nameindex` (`--skip` is you are using the generator) or you will out of disk (and patience) fast.
+- If you rerun your ansible installation several times, use `--skip-tags nameindex` (`--skip` if you are using the generator) or you will run out of disk (and patience) fast.
+- If you rerun ansible install on a production server, see FAQs. (eg. use --skip=nameindex,solr7_create_cores,cassandra with generator).
 ## Post-install
 
 ### Secure your LA platform
