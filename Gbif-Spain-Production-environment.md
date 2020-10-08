@@ -15,6 +15,7 @@ You can get some similar inventories from https://generator.l-a.site/5332d9ba-97
 | [registros.gbif.es](https://registros.gbif.es  )     | biocache-hub                     |
 | [registros-ws.gbif.es](https://registros-ws.gbif.es) | biocache-service                 |
 | biocaches-store-0.gbif.es                            | biocache-cli, cassandra, jenkins |
+| biocaches-store-1.gbif.es                            | cassandra |
 | index.gbif.es                                        | solr                             |
 | [espacial.gbif.es](https://espacial.gbif.es)         | spatial, geoserver, layer-service|
 | [regiones.gbif.es](https://regiones.gbif.es)         | regions                          |
