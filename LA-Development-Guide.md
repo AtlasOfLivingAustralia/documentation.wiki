@@ -140,6 +140,86 @@ In many cases this will fail because we need some LA module configuration (simil
 
 Some LA modules don't require db connections (like `regions`, or `biocache-hub`) so we can point our development configuration to some production `biocache-service`, `spatial`, etc to do our development tests.
 
+## Using local plugins
+
+ALA uses grails plugins to allow customization and reusing of code. For instance:
+- `ala-bie` uses in fact the `bie-plugin` among others
+- `ala-hub` uses `biocache-hubs` and downloads-plugin
+- etc
+
+In our example, if we want to work also with a local `bie-plugin` with a local imported project `ala-bie`. we need to use the plugin inplace. For this, we do some modification like:
+```
+diff --git a/build.gradle b/build.gradle
+index 3847636..39c4293 100644
+--- a/build.gradle
++++ b/build.gradle
+@@ -27,7 +27,7 @@ apply plugin:"asset-pipeline"
+ apply from: 'https://raw.githubusercontent.com/AtlasOfLivingAustralia/travis-build-configuration/master/travis_grails_publish.gradle'
+ 
+ // Set to true it needed only for development
+-boolean inplace = false
++boolean inplace = true
+ 
+ if (inplace) {
+     grails {
+@@ -72,7 +72,7 @@ dependencies {
+         exclude group: 'javax.servlet', module: 'servlet-api'
+     }
+ 
+-    compile (group: 'au.org.ala.plugins.grails', name: 'bie-plugin', version: '1.4.27', changing: true)
++    // compile (group: 'au.org.ala.plugins.grails', name: 'bie-plugin', version: '1.4.27', changing: true)
+     compile (group: 'au.org.ala.plugins.grails', name: 'name-explorer-plugin', version: '1.0')
+     compile (group: 'au.org.ala', name: 'ala-name-matching', version: '3.4') {
+         exclude group: 'org.apache.bval', module: 'org.apache.bval.bundle'
+diff --git a/settings.gradle b/settings.gradle
+index 9a026b8..dec9780 100644
+--- a/settings.gradle
++++ b/settings.gradle
+@@ -1,8 +1,8 @@
+ rootProject.name='ala-bie'
+ 
+-boolean inplace = false
++boolean inplace = true
+ 
+ if (inplace) {
+     include ':bie-plugin'
+     project(':bie-plugin').projectDir = new File(settingsDir,'../bie-plugin')
+-}
+\ No newline at end of file
++}
+``` 
+notice that this gets the `../bin-plugin` from your filesystem.
+
+Similar with `ala-hub`:
+``` 
+diff --git a/build.gradle b/build.gradle
+index 91de4bb..01defb5 100644
+--- a/build.gradle
++++ b/build.gradle
+@@ -48,7 +48,7 @@ bootRepackage {
+ // Inplace plugin config
+ 
+ // Set to true it needed only for development
+-boolean inplace = false
++boolean inplace = true
+ 
+ if (inplace) {
+     grails {
+diff --git a/settings.gradle b/settings.gradle
+index cf17166..d114e08 100644
+--- a/settings.gradle
++++ b/settings.gradle
+@@ -2,7 +2,7 @@ rootProject.name='ala-hub'
+ 
+ // Inplace plugin config
+ // Set to true it needed only for development
+-boolean inplace = false
++boolean inplace = true
+ 
+ if (inplace) {
+     include ':biocache-hubs'
+``` 
+
 ## Development configuration
 
 As we mentioned previously your LA module will look to `/data` for configuration properties like in production. So we need to generate some configuration.
