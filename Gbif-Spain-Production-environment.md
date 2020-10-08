@@ -4,7 +4,7 @@ This document tries to document the IT infrastructure of the Spanish Atlas acces
 
 Our main infrastructure is hosted in the [CSIC-IFCA datacenter](https://ifca.unican.es/en-us/about-ifca/infrastructure).
 
-You can get some similar inventories from https://generator.l-a.site/5332d9ba-97d5-4940-b262-c29c1703968d (press Hamburger top menu > Make a copy).
+You can get some similar inventories from https://generator.l-a.site/5332d9ba-97d5-4940-b262-c29c1703968d (press Hamburger top menu > Make a copy > Edit the copy to your needs).
 
 ### Components
 
