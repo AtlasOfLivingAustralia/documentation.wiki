@@ -1,5 +1,3 @@
-*Draft*
-
 ## Intro
 
 This page is a matrix of LA main components running in each LA node.
