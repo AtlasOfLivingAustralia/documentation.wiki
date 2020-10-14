@@ -25,7 +25,9 @@ And restart `nginx` with `sudo service nginx restart`.
 2. Configure sensible defaults for the initial maps (the default is scoped to Australia), on the parameter `map.bounds` at `/data/regions/config/regions-config.properties`, e.g.:
 
 ```
-map.bounds=[38,-9,42,-7]
+map.bounds=[top-left-lat, top-left-lng, bottom-right-lat, bottom-right-lng]
+
+eg. map.bounds=[38,-9,42,-7] or for eg. US-VT map.bounds=[45.5, -74, 42.5, -72]
 ```
 
 3. Configure `menu-config.json` to use new layer in the menu. This file is found in `/data/regions/config`, e.g.
