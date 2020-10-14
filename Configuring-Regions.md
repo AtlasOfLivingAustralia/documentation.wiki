@@ -47,9 +47,11 @@ map.bounds=[38,-9,42,-7]
   }
 ]
 
-To make changes to Regions take effect, restart tomcat with 
+```
+And restart tomcat with 
 
-`systemctl restart tomcat7`, or eg.
+`systemctl restart tomcat7`
+
+or for faster results just restart Regions with eg.
 
 `touch /var/lib/tomcat7/webapps-regions.l-a.site.org/ROOT.war`
-```
