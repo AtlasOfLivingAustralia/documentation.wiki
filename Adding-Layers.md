@@ -24,7 +24,7 @@ In this page we document how to:
         1. Check your layer appears in the layer list: [http://spatial.l-a.site/ws/layers](http://spatial.l-a.site/ws/layers)
         2. Check you field(s) appears in the fields list: [http://spatial.l-a.site/ws/fields](http://spatial.l-a.site/ws/fields)
         3. List the objects in the field [http://spatial.l-a.site/ws/objects/](http://spatial.l-a.site/ws/objects/)`<FIELD_ID>`
-        4. [http://spatial.l-a.site/ws/objects/](http://spatial.l-a.site/ws/objects/)`cl10003`
+         eg. [http://spatial.l-a.site/ws/objects/](http://spatial.l-a.site/ws/objects/)`cl10003`
         5. Retrieve the details of single object [http://spatial.l-a.site/ws/object/](http://spatial.l-a.site/ws/object/)`<OBJECT_ID>`
         6. Download the KML for an object: [http://spatial.l-a.site/ws/shape/kml/](http://spatial.l-a.site/ws/shape/kml/)`<OBJECT_ID>`
         7. Check point intersection works for your field(s) [http://spatial.l-a.site/ws/intersect/](http://spatial.l-a.site/ws/intersect/)`<FIELD_ID>/<LATITUDE>/<LONGITUDE>`
