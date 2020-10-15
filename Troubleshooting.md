@@ -417,7 +417,7 @@ Take into account also that `cassandra` can be more slow starting up that tomcat
 
 #### You get `java.util.NoSuchElementException: None.get` when sampling
 
-This is because the value of `sample.field` was set to `none` in `biocache-config.properties` file aka `sample_field` in your inventory.
+This is because the value of `sample.fields` was set to `none` in `biocache-config.properties` file aka `sample_fields` in your inventory.
 
 ### Ingestion
 
