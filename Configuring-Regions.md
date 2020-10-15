@@ -57,3 +57,5 @@ And restart tomcat with
 or for faster results just restart Regions with eg.
 
 `touch /var/lib/tomcat7/webapps-regions.l-a.site.org/ROOT.war`
+
+And note that any new layers must be sampled and indexed with biocache for all occurrences, followed by swapping SOLR cores. See https://github.com/AtlasOfLivingAustralia/documentation/wiki/Troubleshooting#sampling for that process.
