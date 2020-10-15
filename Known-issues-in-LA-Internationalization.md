@@ -1,5 +1,6 @@
 More that the level of internationalization of each LA module code, this is a list of known enhancement and bug issues related with i18n in LA software: 
 
+* It seems that right-to-left languages are not [supported right now](https://collections.ala.org.au/?lang=he_IL), so LA needs some basic patching to [support it](https://stackoverflow.com/questions/45609733/grails-i18n-not-working-for-locale-he-hebrew).
 * For now, spatial only works well with `ISO-8859-1` layers. See [this thread](https://github.com/AtlasOfLivingAustralia/spatial-service/issues/142#issuecomment-571796518) for a summary of next development steps.
 * There are some `UTF-8` encoding issues in mysql databases (in CAS and specieslists). For new developments this should be fixed thanks to this [PR](https://github.com/AtlasOfLivingAustralia/ala-install/pull/362), but if you deployed your mysql DBs previously to this PR you can be affected.
 * ~There are several tasks to improve the internationalization of ALA. For instance the use of the [ala-i18n debian package](https://github.com/living-atlases/ala-i18n) and  this [related PRs](https://github.com/search?q=is%3Apr+author%3Avjrj+org%3AAtlasOfLivingAustralia+ala-i18n&type=Issues). 
@@ -8,7 +9,7 @@ As soon as these PRs are merged, released and deployed the internationalization 
 
 Many of these i18n functionalities are not necessary per se for ALA node so PRs and translations from other countries with these necessities are welcome.
 
-ALA and Australia occurrences in messages:
+## ALA or Australia occurrences in messages
 
 - alerts: `more.blogsnews.update.message=New ALA blog items have been added.$`
 - alerts: `query.ala.blog.descr=Notify me when ALA Blog items are added.$`
