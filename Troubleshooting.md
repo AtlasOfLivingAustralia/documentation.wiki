@@ -419,6 +419,16 @@ Take into account also that `cassandra` can be more slow starting up that tomcat
 
 This is because the value of `sample.fields` was set to `none` in `biocache-config.properties` file aka `sample_fields` in your inventory.
 
+#### But regions still fails after adding a layer
+
+You need to get that new layer/field into the solr index, and this is not automatic. 
+
+https://github.com/AtlasOfLivingAustralia/documentation/wiki/SOLR-Admin-Tasks#take-into-account-new-fields-in-the-schema
+￼￼
+￼￼But sample only adds that layer info into cassandra. You have you have to reindex to get that spatial info into solr.
+
+More info in [the solr admin page](https://github.com/AtlasOfLivingAustralia/documentation/wiki/SOLR-Admin-Tasks#take-into-account-new-fields-in-the-schema).
+
 ### Ingestion
 
 #### You get an error similar to `Exception in thread "main" java.lang.Exception: Unable to load resourceUid, a primary key value was missing on record 1`
