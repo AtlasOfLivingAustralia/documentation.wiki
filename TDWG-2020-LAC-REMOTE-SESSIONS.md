@@ -30,9 +30,9 @@ Swedish Museum of Natural History
 * Provisioning
 * Configuration management
 * Application deployment
-* Infrastructure as code
+* Infrastructure as code 
 
-# Ansible playbook
+# Ansible (cont)
 
 * Execute configuration, deployment, and orchestration functions.
 * Describe a policy or a set of steps.
