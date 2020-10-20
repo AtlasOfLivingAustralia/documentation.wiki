@@ -32,31 +32,32 @@ Swedish Museum of Natural History
 * Application deployment
 * Infrastructure as code 
 
+--- 
+
 # Ansible (cont)
 
-* Execute configuration, deployment, and orchestration functions.
-* Describe a policy or a set of steps.
-* Manage configurations and deployments 
-* Human-readable, basic text language
+* that means that we setup and maintain any LA Portal with this common code
+* ... that describes the different steps to achieve it
+* ... without manual work in the servers
+* ... and with an human-readable basic text language 
+* ... install this, copy that, etc
 
 --- 
 
-# Ansible roles
-
-* Organize related vars_files, tasks, handlers and other Ansible artifacts
-* Reuse and share
-
 # Ansible inventories
 
-* Inventory file defines the hosts or groups of hosts upon which commands, modules, and tasks in a playbook operate.
-* Configuration variables
+* But to do this we need set up some variables defining each LA portal, 
+* ... these are the ansible inventories
+* ... which provides information about each LA site
+* ... like domain, organization name, name of the servers to use, contact email, etcetera
 
 ---
 
 # Tool: generator-living-atlas
 
+* A utility that helps you to obtain these inventories for your site
 * Simplify the configuration, installation & maintainence
-* Get a functional configuration for the setup using ansible
+* Get a functional configuration for the setup using ansible ala-install
 * Scaffolds necessary ALA inventory files
 * Interactive
 * Possible to rerun to add or update modules
