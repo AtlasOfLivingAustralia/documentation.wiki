@@ -16,9 +16,12 @@ Swedish Museum of Natural History
 
 ### ala-install
 
-* Repository for setting up ALA components
+
+* The repository for the official code to deploy and maintain a LA portal is at: 
 
   https://github.com/atlasoflivingaustralia/ala-install
+
+* Ansible software is used.
 
 --- 
 
