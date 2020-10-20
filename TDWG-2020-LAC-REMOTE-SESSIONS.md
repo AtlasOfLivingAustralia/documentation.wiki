@@ -4,18 +4,6 @@
     paginate: true
 -->
 
-<style>
-  section {
-    background-image: linear-gradient(rgb(120, 181, 120), rgb(113, 177, 113));
-    background-size: 50px 100%;
-    background-repeat: no-repeat;
-    background-color: #FFF;
-    color: #4e565f;
-  }
-  a {color:#4ba2ce;text-decoration:none;}
-  a:focus,a:hover{color:#2c79a1;text-decoration:underline;}
-</style>
-
 # Remote Support Sessions for Living Atlas Portal Deployment
 
 Manash Shah
@@ -147,3 +135,17 @@ Swedish Museum of Natural History
 * All the participants found the session helpful; useful to have an idea about the framework and helped get up to speed with LA installation and configuration
 * recommend newcomers to use these sessions because the explanation was very good and it’s a good way to understand implementation of the software
 * Room for improvement: The virtualized environment we used was already set up, it could be more helpful if the sessions involved setting up the environment.
+
+
+<style>
+  section {
+    background-image: linear-gradient(rgb(120, 181, 120), rgb(113, 177, 113));
+    background-size: 50px 100%;
+    background-repeat: no-repeat;
+    background-color: #FFF;
+    color: #4e565f;
+  }
+  a {color:#4ba2ce;text-decoration:none;}
+  a:focus,a:hover{color:#2c79a1;text-decoration:underline;}
+</style>
+
