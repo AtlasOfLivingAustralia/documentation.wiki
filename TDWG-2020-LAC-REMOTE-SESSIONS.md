@@ -121,7 +121,7 @@ Swedish Museum of Natural History
 * Bootstrapping a new LA portal
 * Test Installation or Production deployments
 * Sessions prepared and conducted remotely
-* [More info](https://tinyurl.com/la-bootstrap-sessions)
+* More info: https://tinyurl.com/la-bootstrap-sessions
 
 ---
 
