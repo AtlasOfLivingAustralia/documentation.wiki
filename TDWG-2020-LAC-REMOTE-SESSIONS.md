@@ -1,8 +1,8 @@
----
-marp: true
-theme: default
-paginate: true
----
+<!--
+    marp: true
+    theme: default
+    paginate: true
+-->
 
 <style>
   section {
@@ -15,8 +15,6 @@ paginate: true
   a {color:#4ba2ce;text-decoration:none;}
   a:focus,a:hover{color:#2c79a1;text-decoration:underline;}
 </style>
-
----
 
 # Remote Support Sessions for Living Atlas Portal Deployment
 
