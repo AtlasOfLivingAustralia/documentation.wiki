@@ -3,6 +3,7 @@
 # Remote Support Sessions for Living Atlas Portal Deployment
 
 Manash Shah
+
 Swedish Museum of Natural History
 
 ---
