@@ -8,7 +8,7 @@ Swedish Museum of Natural History
 
 ---
 
-# Atlas of Living Australia(ALA)
+# Atlas of Living Australia (ALA)
 	
 * Open source IT infrastructure
 * Multiple components
