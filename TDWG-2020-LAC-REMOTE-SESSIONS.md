@@ -8,7 +8,7 @@ Swedish Museum of Natural History
 
 ---
 
-# Atlas of living Australia
+# Atlas of Living Australia(ALA)
 	
 * Open source IT infrastructure
 * Multiple components
@@ -18,7 +18,7 @@ Swedish Museum of Natural History
 
 * Repository for setting up ALA components
 
-https://github.com/atlasoflivingaustralia/ala-install
+  https://github.com/atlasoflivingaustralia/ala-install
 
 --- 
 
@@ -59,6 +59,7 @@ https://github.com/atlasoflivingaustralia/ala-install
 * Possible to rerun to add or update modules
 
     https://github.com/living-atlases/generator-living-atlas
+
     https://www.npmjs.com/package/generator-living-atlas
 
     Web: https://generator.l-a.site/
