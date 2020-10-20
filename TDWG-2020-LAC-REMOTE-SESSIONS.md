@@ -1,5 +1,23 @@
+---
+marp: true
+theme: default
+paginate: true
+---
+
+<style>
+  section {
+    background-image: linear-gradient(rgb(120, 181, 120), rgb(113, 177, 113));
+    background-size: 50px 100%;
+    background-repeat: no-repeat;
+    background-color: #FFF;
+    color: #4e565f;
+  }
+  a {color:#4ba2ce;text-decoration:none;}
+  a:focus,a:hover{color:#2c79a1;text-decoration:underline;}
+</style>
 
 ---
+
 # Remote Support Sessions for Living Atlas Portal Deployment
 
 Manash Shah
@@ -9,19 +27,23 @@ Swedish Museum of Natural History
 ---
 
 # Atlas of Living Australia (ALA)
-	
+![w:200](https://living-atlases.gbif.org/public/images/ALA.png)
+
 * Open source IT infrastructure
 * Multiple components
 * Microservices based architecture
 
+
+---
+
 ### ala-install
 
 
-* The repository for the official code to deploy and maintain a LA portal is at: 
+* The official code to deploy and maintain a Living Atlas (LA) portal: 
 
   https://github.com/atlasoflivingaustralia/ala-install
 
-* Ansible software is used.
+* Ansible software is used
 
 --- 
 
@@ -36,73 +58,89 @@ Swedish Museum of Natural History
 
 # Ansible (cont)
 
-* that means that we setup and maintain any LA Portal with this common code
+* that means that we setup and maintain LA Portals
+* ... with this common ansible `ala-install` ansible code
 * ... that describes the different steps to achieve it
 * ... without manual work in the servers
 * ... and with an human-readable basic text language 
-* ... install this, copy that, etc
+* ... *install this*, *copy that*, *restart that there*, etc
 
 --- 
 
 # Ansible inventories
 
-* But to do this we need set up some variables defining each LA portal, 
-* ... these are the ansible inventories
-* ... which provides information about each LA site
-* ... like domain, organization name, name of the servers to use, contact email, etcetera
+* But to do this we need to set up some variables defining each LA portal
+* These are the **ansible inventories**
+* ... which provides information about each LA site:
+  * name of the servers to use, 
+  * which LA service to install in which servers, 
+  * domain, organization name, contact email,
+  * and other similar variables
 
 ---
 
 # Tool: generator-living-atlas
 
-* A utility that helps you to obtain these inventories for your site
+* An utility that helps you to obtain these inventories for your LA portal
 * Simplify the configuration, installation & maintainence
-* Get a functional configuration for the setup using ansible ala-install
-* Scaffolds necessary ALA inventory files
-* Interactive
+* Get a functional configuration for the setup using ansible
+* Scaffolds necessary ALA inventory files 
+* but other things like a starting branding theme
+
+---
+
+# Tool: generator-living-atlas (cont)
+
+* Web version: https://generator.l-a.site/
+* or interactive Command Line Tool version
+  https://www.npmjs.com/package/generator-living-atlas
 * Possible to rerun to add or update modules
 
-    https://github.com/living-atlases/generator-living-atlas
+---
 
-    https://www.npmjs.com/package/generator-living-atlas
-
-    Web: https://generator.l-a.site/
+![living-atlas generator web](/AtlasOfLivingAustralia/documentation/wiki/img/generator-living-atlas-web.png)
 
 ---
 
-![](yo-living-atlas.gif)
+![generator-living-atlas CLI screenshot](/AtlasOfLivingAustralia/documentation/wiki/img/yo-living-atlas.png)
 
 ---
 
-![](la-generator.png)
+# You need more help?
+
+* We have some tools, helpers, documentation, support forums, etcetera, 
+* But sometimes this is not enough to start
+* In this case we have also the **remote sessions**
 
 ---
 
 # Remote Sessions
 
 * Conducted by Technical coordinator
-* Introduction to LA platform 
-* Bootstrapping a new LA instance
+* Introduction to LA platform
+* Bootstrapping a new LA portal
 * Test Installation or Production deployments
 * Sessions prepared and conducted remotely
+* [More info](https://tinyurl.com/la-bootstrap-sessions)
 
 ---
 
 # Includes
 
-* Using LA generator to create/update the inventory files.
-* Virtual Machine provisioning.
+* Resolution of typical initial doubts
+* Using LA generator to create/update the inventory files
+* Virtual Machine provisioning
 * Installation of modules
 * Post installation steps
-
+* Optionaly, theme customization
 ---
 
 # Where to now...
 
-* Data and content management.
-* Security management.
-* Customization.
-* Scaling and moving to production.
+* Data and content management
+* Security management
+* Customization
+* Scaling and moving to production
 
 ---
 
