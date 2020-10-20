@@ -24,7 +24,7 @@ Swedish Museum of Natural History
 
 ---
 
-# Atlas of living australia
+# Atlas of living Australia
 	
 * Open source IT infrastructure
 * Multiple components
