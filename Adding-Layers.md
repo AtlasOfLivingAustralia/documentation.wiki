@@ -42,7 +42,7 @@ but if instead you get a world image, it's an indication that something is not s
 
 ![](/AtlasOfLivingAustralia/documentation/wiki/img/wrong-layer.png)
 
-One way to fix this is to import your shapefiles into eg. QGIS-desktop, then re-export them with new encoding (ISO-8859-1) and new Coordinate Reference System (EPSG:4326 - WGS 84, or just 'WGS84'):
+One way to fix this is to import your shapefiles into eg. [QGIS-desktop](https://www.qgis.org/en/site/forusers/download.html), then re-export them with new encoding (ISO-8859-1) and new Coordinate Reference System (EPSG:4326 - WGS 84, or just 'WGS84'):
 
 ![](/AtlasOfLivingAustralia/documentation/wiki/img/qgis-export.png)
 
