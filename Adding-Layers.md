@@ -32,6 +32,14 @@ In this page we document how to:
     1. Use “Add to Map > Areas > Gazetteer Polygon”
     2. Use “Add to Map > Areas > Select from Polygon Layer”
 
+### Sympton of a incorrectly uploaded layers 
+
+If add some layer to the map, and you tries to select a region pressing the zoom icon, you should zoom to that region correctly
+![](/AtlasOfLivingAustralia/documentation/wiki/img/correct-layer.png)
+
+but if you instead gets a world image it's an indication of some wrong layer (incorrect projection and/or encoding)
+![](/AtlasOfLivingAustralia/documentation/wiki/img/wrong-layer.png)
+
 ### Copy your new layers to your `biocache-store`
 
 With something like:
