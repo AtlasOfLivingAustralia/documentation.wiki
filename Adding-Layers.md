@@ -32,7 +32,7 @@ In this page we document how to:
     1. Use “Add to Map > Areas > Gazetteer Polygon”
     2. Use “Add to Map > Areas > Select from Polygon Layer”
 
-### Sympton of a incorrectly uploaded layers 
+### Symptom of a incorrectly uploaded layers 
 
 If add some layer to the map, and you tries to select a region pressing the zoom icon, you should zoom to that region correctly:
 
@@ -44,9 +44,9 @@ but if you instead gets a world image it's an indication that something is not s
 
 ### Copy your new layers to your `biocache-store`
 
-With something like:
+With something like from your spatial VM:
 ``` 
-scp -i your-ssh-key spatial.l-a.site:/data/spatial-data/layer/*{shp,dbf,prj,shx} ubuntu@l-a.site:/data/biocache/layers
+scp -i your-ssh-key /data/spatial-data/layer/*{shp,dbf,prj,shx} ubuntu@your-biocache.l-a.site:/data/biocache/layers
 ```
 
 ## Load a grid file into spatial service
