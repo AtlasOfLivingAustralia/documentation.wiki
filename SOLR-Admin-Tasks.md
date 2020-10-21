@@ -105,8 +105,8 @@ When you have added some fields (like new spatial layers), some extras steps sho
 cd /data/solr/data/biocache-reindex-2/conf
 # copy the generated schema in the reindex in the conf directory
 cp ../data/index/conf/schema.xml schema.xml
-# remove the managed-schema.xml so schema.xml is used after core reload.
-rm managed-schema.xml
+# remove the managed-schema so schema.xml is used after core reload.
+rm managed-schema
 ```
 and reload the core to get the new (layers) fields working.
 
