@@ -6,6 +6,8 @@
 
 # Remote Support Sessions for Living Atlas Portal Deployment
 
+## TDWG 2020
+
 Manash Shah
 
 Swedish Museum of Natural History
@@ -19,11 +21,9 @@ Swedish Museum of Natural History
 * Multiple components
 * Microservices based architecture
 
-
 ---
 
 ### ala-install
-
 
 * The official code to deploy and maintain a Living Atlas (LA) portal: 
 
@@ -44,41 +44,45 @@ Swedish Museum of Natural History
 
 # Ansible (cont)
 
-* that means that we setup and maintain LA Portals
-* ... with this common ansible `ala-install` ansible code
-* ... that describes the different steps to achieve it
-* ... without manual work in the servers
-* ... and with an human-readable basic text language 
-* ... *install this*, *copy that*, *restart that there*, etc
+* setup and maintain LA Portals
+* use common ansible `ala-install` code
+* describes the different steps
+* automate the steps
+*  *install this*, *copy that file/folder*, *apply this permission*, *restart*, etc
+* reuse common or similar steps
+* rerun the process in parts or full
+* minimal manual steps in the servers
+* human-readable basic text language
+* share and replicate the process
 
---- 
+---
 
 # Ansible inventories
 
-* But to do this we need to set up some variables defining each LA portal
-* These are the **ansible inventories**
-* ... which provides information about each LA site:
-  * name of the servers to use, 
-  * which LA service to install in which servers, 
-  * domain, organization name, contact email,
-  * and other similar variables
+* Set up configuration variables defining the LA portal
+* The **ansible inventories**
+    * provides information about each LA site
+    * define the servers to use 
+    * which LA service to install in which servers
+    * passwords and security variables
+    * domain, organization name, contact email and other similar variables
 
 ---
 
 # Tool: generator-living-atlas
 
-* An utility that helps you to obtain these inventories for your LA portal
+* An utility that helps to obtain the inventories for the LA portal
 * Simplify the configuration, installation & maintainence
 * Get a functional configuration for the setup using ansible
-* Scaffolds necessary ALA inventory files 
-* but other things like a starting branding theme
+* Scaffolds necessary LA inventory files 
+* Additionally, a branding theme for a start
 
 ---
 
 # Tool: generator-living-atlas (cont)
 
 * Web version: https://generator.l-a.site/
-* or interactive Command Line Tool version
+* Interactive Command Line Tool version
   https://www.npmjs.com/package/generator-living-atlas
 * Possible to rerun to add or update modules
 
@@ -96,17 +100,17 @@ Swedish Museum of Natural History
 
 ---
 
-# You need more help?
+# Need help?
 
-* We have some tools, helpers, documentation, support forums, etcetera, 
-* But sometimes this is not enough to start
+* Tools, helpers, documentation, support forums
+### But sometimes this is not enough to start...
 * In this case we have also the **remote sessions**
 
 ---
 
 # Remote Sessions
 
-* Conducted by Technical coordinator
+* Conducted by LA Technical coordinator
 * Introduction to LA platform
 * Bootstrapping a new LA portal
 * Test Installation or Production deployments
@@ -115,7 +119,7 @@ Swedish Museum of Natural History
 
 ---
 
-# Includes
+# What it includes
 
 * Resolution of typical initial doubts
 * Using LA generator to create/update the inventory files
@@ -125,7 +129,7 @@ Swedish Museum of Natural History
 * Optionaly, theme customization
 ---
 
-# Where to now...
+# The next steps
 
 * Data and content management
 * Security management
@@ -139,17 +143,4 @@ Swedish Museum of Natural History
 * All the participants found the session helpful; useful to have an idea about the framework and helped get up to speed with LA installation and configuration
 * recommend newcomers to use these sessions because the explanation was very good and it’s a good way to understand implementation of the software
 * Room for improvement: The virtualized environment we used was already set up, it could be more helpful if the sessions involved setting up the environment.
-
-
-<style>
-  section {
-    background-image: linear-gradient(rgb(120, 181, 120), rgb(113, 177, 113));
-    background-size: 50px 100%;
-    background-repeat: no-repeat;
-    background-color: #FFF;
-    color: #4e565f;
-  }
-  a {color:#4ba2ce;text-decoration:none;}
-  a:focus,a:hover{color:#2c79a1;text-decoration:underline;}
-</style>
 
