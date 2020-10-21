@@ -32,7 +32,7 @@ In this page we document how to:
     1. Use “Add to Map > Areas > Gazetteer Polygon”
     2. Use “Add to Map > Areas > Select from Polygon Layer”
 
-### Symptom of a incorrectly uploaded layers 
+### Symptom of a incorrectly or incompatible uploaded layer 
 
 If add some layer to the map, and you tries to select a region pressing the zoom icon, you should zoom to that region correctly:
 
