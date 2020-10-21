@@ -34,13 +34,17 @@ In this page we document how to:
 
 ### Symptom of a incorrectly or incompatible uploaded layer 
 
-If add some layer to the map, and you tries to select a region pressing the zoom icon, you should zoom to that region correctly:
+If you add some layer to the map, and you try to select a region by pressing a zoom icon, you should zoom to that region correctly:
 
 ![](/AtlasOfLivingAustralia/documentation/wiki/img/correct-layer.png)
 
-but if you instead gets a world image it's an indication that something is not supported or correct in your layer (like some not supported projection and/or encoding):
+but if instead you get a world image, it's an indication that something is not supported or correct in your layer (like some not supported projection and/or encoding):
 
 ![](/AtlasOfLivingAustralia/documentation/wiki/img/wrong-layer.png)
+
+One way to fix this is to import your shapefiles into eg. QGIS-desktop, then re-export them with new encoding (ISO-8859-1) and new Coordinate Reference System (EPSG:4326 - WGS 84, or just 'WGS84'):
+
+![](/AtlasOfLivingAustralia/documentation/wiki/img/qgis-export.png)
 
 ### Copy your new layers to your `biocache-store`
 
