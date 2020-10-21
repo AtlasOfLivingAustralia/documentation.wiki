@@ -47,6 +47,8 @@ but if you instead gets a world image it's an indication that something is not s
 With something like from your spatial VM:
 ``` 
 scp -i your-ssh-key /data/spatial-data/layer/*{shp,dbf,prj,shx} ubuntu@your-biocache.l-a.site:/data/biocache/layers
+
+TODO: Why do we do this? (Like: 'biocache sample uses layers files for sampling.')
 ```
 
 ## Load a grid file into spatial service
