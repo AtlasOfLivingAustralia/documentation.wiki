@@ -88,6 +88,10 @@ Swedish Museum of Natural History
 
 ---
 
+![living-atlas generator web last step](https://github.com/AtlasOfLivingAustralia/documentation/wiki/img/generator-living-atlas-web-last.png)
+
+---
+
 ![generator-living-atlas CLI screenshot](https://github.com/AtlasOfLivingAustralia/documentation/wiki/img/yo-living-atlas.png)
 
 ---
