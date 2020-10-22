@@ -16,7 +16,12 @@ This process depends upon specific details being properly applied in sequence. I
 
 - Indexing (of biocache) does much more than just process sampled layers, but for sampled layers, indexing duplicates biocache (Cassandra) sampling data in biocache (Solr). The outcome of successful indexing (of biocache) for sampled layers will look something like this (from a Solr query):
 
-    ``
+    `...,`
+    `"cl10001":"England",`
+    `"cl10001":"North Yorkshire",`
+    `"cl10003":"Beast Cliff",`
+    `"cl10004":"OV 0000",`
+    `...,`
 
 ##
 
