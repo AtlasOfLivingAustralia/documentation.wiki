@@ -5,7 +5,7 @@ In this page we document how to:
 - Sample occurrences against layers in biocache (add sampling data to Cassandra).
 - Index biocache sampling data in the biocache SOLR core.
 
-This process depends upon specific details being properly applied in sequence. It is easy to miss or bungle a step, and it can be hard to tell which one caused a problem. To avoid those headaches, testing the outcome of each step can help to troubleshoot. Also, some background information about system configuration provides the administrator with an overview of the process, and will hopefully help to debug issues as they arise. To that end, a synopsis:
+This process depends upon specific details being properly applied in sequence. It is easy to miss or bungle a step, and it can be hard to tell which one caused a problem. To avoid those headaches, [testing the outcome of each step can help to troubleshoot](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Troubleshooting#divide-and-conquer-strategy). Also, some background information about system configuration provides the administrator with an overview of the process, and will hopefully help to debug issues as they arise. To that end, a synopsis:
 
 - Sampling takes each occurrence having geospatial data (lat, lng) in biocache (Cassandra) and references it against each properly-configured layer. The outcome of successful sampling for a single occurrence is a dependent value in biocache (Cassandra) for the column 'cl_p' in the table 'occ'. The value of cl_p will look something like this:
 
