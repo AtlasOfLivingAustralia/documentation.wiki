@@ -13,6 +13,8 @@ This process depends upon specific details being properly applied in sequence. I
 
 where json keys like "cl10001" are layers' field IDs which you identified when you configured layers in the spatial portal. View field IDs directly with eg. `https://spatial.l-a.site/ws/manageLayers/field/cl10001`
 
+##
+
 We'll sample and raster data against some [[added layers|Adding-Layers]].
 
 1. Check the configuration for biocache-store is pointing to sampling URL:
