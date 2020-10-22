@@ -9,9 +9,10 @@ This process depends upon specific details being properly applied in sequence. I
 
 - Sampling takes each occurrence having geospatial data (lat, lng) in biocache (Cassandra DB) and references it against each properly-configured layer. The outcome of successful sampling for a single occurrence is a dependent value in biocache for the column 'cl_p' in the table 'occ'. The value of cl_p will look something like this:
 
-: `cl_p      |      {"cl100001":"England", "cl100002":"North Yorkshire", "cl100003":"Beast Cliff", "cl100004":"OV 0000"}`
+    `cl_p      |      {"cl100001":"England", "cl100002":"North Yorkshire", "cl100003":"Beast Cliff", "cl100004":"OV 0000"}`
 
-: where json keys like "cl10001" are layers' field IDs which you identified when you configured layers in the spatial portal. View field IDs directly with eg. `https://spatial.l-a.site/ws/manageLayers/field/cl10001`
+    where json keys like "cl10001" are layers' field IDs which you identified when you configured layers in the spatial portal. View field IDs directly 
+    with eg. `https://spatial.l-a.site/ws/manageLayers/field/cl10001`
 
 ##
 
