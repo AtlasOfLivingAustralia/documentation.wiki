@@ -14,7 +14,7 @@ This process depends upon specific details being properly applied in sequence. I
     where json keys like "cl10001" are layers' field IDs which you identified when you configured layers in the spatial portal. View field IDs directly 
     with eg. `https://spatial.l-a.site/ws/manageLayers/field/cl10001`
 
-- Indexing does much more than just this, but for sampling layers, indexing duplicates biocache (Cassandra) sampling data in biocache (Solr).
+- Indexing (of biocache) does much more than just process sampled layers, but for sampled layers, indexing duplicates biocache (Cassandra) sampling data in biocache (Solr).
 
 ##
 
