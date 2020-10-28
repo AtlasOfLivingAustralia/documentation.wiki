@@ -46,6 +46,10 @@ One way to fix this is to import your shapefiles into eg. [QGIS-desktop](https:/
 
 ![](/AtlasOfLivingAustralia/documentation/wiki/img/layers-wgs84.png)
 
+Typical utf-8 issue:
+
+![](/AtlasOfLivingAustralia/documentation/wiki/img/layers-utf8-issues.png)
+
 ### Copy your new layers to your `biocache-store`
 
 With something like from your spatial VM:
