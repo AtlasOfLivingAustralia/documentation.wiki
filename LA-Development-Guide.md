@@ -224,11 +224,11 @@ index cf17166..d114e08 100644
 
 As we mentioned previously your LA module will look to `/data` for configuration properties like in production. So we need to generate some configuration.
 
-A fast way to generate many of these configurations is to use `ansible`, locally with the help of the LA `ansible` generator:
+A fast way to generate many of these configurations is to use `ansible`, locally with the help of the LA `ansible` generator and:
 
-https://github.com/living-atlases/generator-living-atlas/wiki/Generating-updated-LA-configuration-properties-files
+https://github.com/living-atlases/la-data-generator
 
-You have to setup where grails will run, with some variable like:
+Later, you'll have to setup where grails will run, with some variable like:
 ```
 grails.serverURL=http://localhost:8080/
 ```
