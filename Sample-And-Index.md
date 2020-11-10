@@ -1,29 +1,13 @@
 ### Sample and Index against layers
+
 ## Introduction
 
 In this page we document how to:
+
 - Sample occurrences against layers in biocache (add sampling data to Cassandra).
 - Index biocache sampling data in a new biocache SOLR core (to be swapped-in later).
 
-Successful sampling/indexing depends upon specific details being properly applied in sequence. It is easy to miss or bungle a step, and it can be hard to tell which one caused a problem. To avoid those headaches, [testing the outcome of each step can help to troubleshoot](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Troubleshooting#divide-and-conquer-strategy). Also, some background information about system configuration provides an overview of the process, and will hopefully help to debug issues as they arise. To that end, a synopsis:
-
-- Sampling takes each occurrence having geospatial data (lat, lng) in biocache (Cassandra) and references it against each [properly-configured layer](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Adding-Layers). The outcome of successful sampling for a single occurrence is a dependent value in biocache (Cassandra) for the column 'cl_p' in the table 'occ'. The value of cl_p will look something like this ([from a Cassandra query](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Troubleshooting#cassandra-test-queries)):
-
-    `cl_p      |      {"cl100001":"England", "cl100002":"North Yorkshire", "cl100003":"Beast Cliff", "cl100004":"OV 0000"}`
-
-    where json keys like "cl10001" are layers' field IDs which you identified when you configured layers in the spatial portal. View field IDs directly 
-    with eg. `https://spatial.l-a.site/ws/manageLayers/field/cl10001`
-
-- Indexing (of biocache) does more than just process sampled layers, but for sampled layers, indexing duplicates biocache (Cassandra) sampling data in a biocache (Solr) index. The outcome of successful indexing (of biocache) for sampled layers will look something like this (from a Solr query):
-
-    `...,
-    "cl10001":"England",
-    "cl10001":"North Yorkshire",
-    "cl10003":"Beast Cliff",
-    "cl10004":"OV 0000",
-    ...,`
-
-##
+## Steps
 
 We'll sample and raster data against some [[added layers|Adding-Layers]].
 
@@ -59,3 +43,22 @@ We'll sample and raster data against some [[added layers|Adding-Layers]].
     3. Test with an Area Report in the Spatial Portal
         1. Search for Gazetteer Polygon e.g. “Queensland”
         2. Tools > Area Report - and follow wizard
+Successful sampling/indexing depends upon specific details being properly applied in sequence. It is easy to miss or bungle a step, and it can be hard to tell which one caused a problem. To avoid those headaches, [testing the outcome of each step can help to troubleshoot](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Troubleshooting#divide-and-conquer-strategy). Also, some background information about system configuration provides an overview of the process, and will hopefully help to debug issues as they arise. To that end, a synopsis:
+
+## Troubleshooting
+
+- **Sampling** takes each occurrence having geospatial data (lat, lng) in biocache (Cassandra) and references it against each [properly-configured layer](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Adding-Layers). The outcome of successful sampling for a single occurrence is a dependent value in biocache (Cassandra) for the column `cl_p` in the table `occ`. The value of `cl_p` will look something like this ([from a Cassandra query](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Troubleshooting#cassandra-test-queries)):
+
+    `cl_p      |      {"cl100001":"England", "cl100002":"North Yorkshire", "cl100003":"Beast Cliff", "cl100004":"OV 0000"}`
+
+    where json keys like "cl10001" are layers' field IDs which you identified when you configured layers in the spatial portal. View field IDs directly 
+    with eg. `https://spatial.l-a.site/ws/manageLayers/field/cl10001`
+
+- **Indexing** (of biocache) does more than just process sampled layers, but for sampled layers, indexing duplicates biocache (Cassandra) sampling data in a biocache (Solr) index. The outcome of successful indexing (of biocache) for sampled layers will look something like this (from a Solr query):
+
+    `...,
+    "cl10001":"England",
+    "cl10001":"North Yorkshire",
+    "cl10003":"Beast Cliff",
+    "cl10004":"OV 0000",
+    ...,`
