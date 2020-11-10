@@ -416,7 +416,7 @@ This is because the value of `sample.fields` was set to `none` in `biocache-conf
 
 You need to get that new layer/field into the solr index, and this is not automatic. Sampling only adds that layer info into cassandra. You have to reindex to get that spatial info into solr.
 
-More info in [the solr admin page](https://github.com/AtlasOfLivingAustralia/documentation/wiki/SOLR-Admin-Tasks#take-into-account-new-fields-in-the-schema).
+More info in the [sample and index page](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Sample-And-Index#troubleshooting) and in [the solr admin page](https://github.com/AtlasOfLivingAustralia/documentation/wiki/SOLR-Admin-Tasks#take-into-account-new-fields-in-the-schema).
 
 ### Ingestion
 
