@@ -292,10 +292,12 @@ You can have a more detailed explaniation of how to create a Pull Request in [th
 
 When doing pull requests (PRs):
 
-- try to follow the current code indentation and style. Avoid unnecessary refactorizations.
-- try send a unique PR per functionality, fix, or enhancement so it's more easy to review and merge. Don't send big PR with different changes (FIXME explain this better).
-- related with i18n, try only to add additions and changes to English typically at `grails/i18n/messages.properties`. Other translations are done via [crowdin](https://crowdin.com/project/ala-i18n) and later synchronized automatically.
-- try to do PR to `develop` branches (if exists) of each module.
+- Try to follow the current code indentation and style. Avoid unnecessary refactorizations.
+- Try send a unique PR per functionality, fix, or enhancement so it's more easy to review and merge. Don't send big PR with different changes (FIXME explain this better).
+- Try to add unit tests where ever possible (or add to existing tests with cases for the change)
+- Create an issue in the same repository and link the PR to the issue. In the issue, describe why the change was made and provide details so someone else can test the functionality, e.g. expected output before change and expected output after applying the PR change.
+- Related with i18n, try only to add additions and changes to English typically at `grails/i18n/messages.properties`. Other translations are done via [crowdin](https://crowdin.com/project/ala-i18n) and later synchronized automatically.
+- Try to do PR to `develop` branches (if exists) of each module.
 - Keep your local forks updated with the ALA repo by [setting your git upstream value](https://help.github.com/en/github/getting-started-with-github/fork-a-repo).
 - Before submitting a PR make sure you `rebase` your local branch.
 
