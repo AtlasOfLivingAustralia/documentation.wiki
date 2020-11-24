@@ -94,6 +94,8 @@ You would the default service configured in:
 `http://auth.l-a.site/cas-management/services/default`
 changing the name, and adding "Delegated Authentication" if you decide to use Google, Github, Facebook, etc authentication services.
 
+![](/AtlasOfLivingAustralia/documentation/wiki/img/cas-delegated-auth.png)
+
 ### Next steps
 
 With `CAS`, `userdetails` and `apikeys` running you should [[create and configure your API Keys|API-Keys]] in your inventories.
