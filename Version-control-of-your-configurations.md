@@ -61,6 +61,11 @@ git init .
 git add --all
 git commit -a -m "First init"
 ```
+In one line you can do it for all services, for instance:
+
+```bash
+git config --global user.email "support@tanbif" ; git config --global user.name "Support tanbif";  for i in `ls -d /data/*/config/` ; do (cd $i; git init . && git add --all &&  git commit -m "First init" && git status); done
+```
 
 You can also add a remote private repo and to have all your config in a central server, so after installing a new, let say, `spatial-hub` you can restore easy the configs of a other `spatial-hub` instance.
 
