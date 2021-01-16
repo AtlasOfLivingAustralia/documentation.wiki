@@ -15,7 +15,3 @@ The main DNS domain used by your LA Project, e.g.: `ala.org.au`, `bioatlas.se`, 
 The default map area is the focused are used by services like `collections`, `regions` and `spatial`, in their main page map.
 
 
-
-
- in their main page."),
-
