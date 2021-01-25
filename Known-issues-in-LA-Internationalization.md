@@ -6,6 +6,7 @@ More that the level of internationalization of each LA module code, this is a li
 * ~There are several tasks to improve the internationalization of ALA. For instance the use of the [ala-i18n debian package](https://github.com/living-atlases/ala-i18n) and  this [related PRs](https://github.com/search?q=is%3Apr+author%3Avjrj+org%3AAtlasOfLivingAustralia+ala-i18n&type=Issues). 
 As soon as these PRs are merged, released and deployed the internationalization of ALA to new languages or of ALA will be quite straightforward and automatized.~
 * It seems that [all properties should be in ISO-8859-1](https://stackoverflow.com/questions/4659929/how-to-use-utf-8-in-resource-properties-with-resourcebundle/4660058#4660058) with [java < 9](https://stackoverflow.com/a/34268213/642847). This affects to i18n properties but also to properties configs. So `/data/*/config/*properties` should be `iso-8859-1` if, for instance, your Organization Name has non latin characters. See [this PR](https://github.com/AtlasOfLivingAustralia/ala-install/pull/382).
+* The message `of the collection` in collectory i18n messages, as Wouter Koch mentions in crowdin: "Combining partial sentences like this one is not going to generate grammatically correct sentences in all languages...". We should refactor this code.
 
 Many of these i18n functionalities are not necessary per se for ALA node so PRs and translations from other countries with these necessities are welcome.
 
