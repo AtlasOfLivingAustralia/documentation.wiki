@@ -38,6 +38,12 @@ On this new page you have a button "Admin Functions", then use "Deleted images".
 
 ![Removing selected images](/AtlasOfLivingAustralia/documentation/wiki/img/removing-images.png)
 
+## Sorl documents deletion:
+
+If you want to delete all the documents from a core (for instance from bie-offline), you can use something like:
+![solr-documents-deletetion.png](/AtlasOfLivingAustralia/documentation/wiki/img/solr-documents-deletion.png)
+thanks to Jason Loomis for the tip and the screenshot.
+
 ## How can delete all data from a demo site?
 
 Depending on the use you did of your demo you'll need to at least:
