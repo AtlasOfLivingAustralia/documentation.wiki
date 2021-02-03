@@ -9,7 +9,7 @@
    * [ssh port redirection](#ssh-port-redirection)
    * [solr admin with apache](#solr-admin-with-apache)
    * [Using nginx to access solr](#using-nginx-to-access-solr)
-* [Whitelist IP address](#whitelist-ip-address)
+* [Allowlist IP address](#allowlist-ip-address)
 * [Other recommendations](#other-recommendations)
 * [Other resources](#other-resources)
 
@@ -164,11 +164,11 @@ service nginx reload
 Configuring a [HTTP Basic Authentication](https://docs.nginx.com/nginx/admin-guide/security-controls/configuring-http-basic-authentication/).
 
 
-## Whitelist IP address
+## Allowlist IP address
 
-Some interfaces have a simple IP address whitelist system to allow some IPs to access to the administrative interface, or to use their API, etc:
+Some interfaces have a simple IP address allowlist system to allow some IPs to access to the administrative interface, or to use their API, etc:
 
-- `logger` IP whitelisting is configurable via its UI interface, follow: https://github.com/AtlasOfLivingAustralia/documentation/wiki/LA-Quick-Start-Guide#logger-basic-configuration
+- `logger` IP allowlisting is configurable via its UI interface, follow: https://github.com/AtlasOfLivingAustralia/documentation/wiki/LA-Quick-Start-Guide#logger-basic-configuration
 - same with `userdetails`, follow: https://github.com/AtlasOfLivingAustralia/documentation/wiki/CAS-postinstall-steps#authorize-ips-to-access-to-user-details
 - in `CAS` service, you can configure `cas_admin_pages_ip` in your inventory (default to `.*`).
 - `image-service` has a `image_service_whitelist` similar ansible variable (default to `''`).
