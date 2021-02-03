@@ -106,7 +106,7 @@ The https://github.com/living-atlases/base-branding is a good start in order to 
 
 ### Logger basic configuration
 
-You should whitelist your IPs in the logger admin interface to allow correct log recollection from that IPs.
+You should allowlisting your IPs in the logger admin interface to allow correct log recollection from that IPs.
 This is done in "Admin > Remote Addresses", that is `/admin/remoteAddress` URL. More info [here](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Logger-service). 
 
 ### Enable CAS and https
