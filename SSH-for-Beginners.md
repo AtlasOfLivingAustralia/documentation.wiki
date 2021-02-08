@@ -32,4 +32,4 @@ In ssh terminology this is a bastion, gateway or proxyjump. You "jump" to one se
 
 Like the classic web http port is `80`, or https `443`, the default port for SSH, is `22`. If on a server you ring the bell `80` the web will answer you, if you touch `443` the secure web will answer you, and if you ring the bell `22`, then ssh answers.
 
-Sometimes port `22` is busy and another port is used. This happens many times when we have internal servers and the external machine uses port `22` for itself. In these cases a different port (for example `22001`) is redirected to the internal machine.
+Sometimes another port is used instead of the default port `22`. This happens many times when we have internal servers and the external machine uses port `22` for itself. In these cases a different port (for example `22001`) is redirected to the internal machine port `22`.
