@@ -26,7 +26,7 @@ Our servers have public and/or [private IP addresses](https://en.wikipedia.org/w
 
 This also affects security. Imagine what a mess if each office gave onto the street, outside. For this reason, many times, it is accessed through a portal, or a security control that then gives you access to the rest of the building. Sometimes you have to go through several security checks until you reach the office you want to enter.
 
-In ssh terminology this is a bastion, gateway or proxyjump. You "jump" to one server to be able to access another typically, an internal server.
+In `ssh` terminology this is a bastion, gateway or proxyjump. You "jump" to one server to be able to access another typically, an internal server.
 
 ### SSH Ports
 
