@@ -28,10 +28,6 @@ This also affects security. Imagine what a mess if each office gave onto the str
 
 In ssh terminology this is a bastion, gateway or proxyjump. You go through one site to be able to go to another typically, an internal server.
 
-### Users
-
-Our servers are multi-user, so that (...)
-
 ### SSH Ports
 
 Like the classic web http port is `80`, or https `443`, the default port for SSH, is `22`. If on a server you ring the bell `80` the web will answer you, if you touch `443` the secure web will answer you, and if you ring the bell `22`, then ssh answers.
