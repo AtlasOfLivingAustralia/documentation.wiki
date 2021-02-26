@@ -12,4 +12,4 @@ The main DNS domain used by your LA Project, e.g.: `ala.org.au`, `bioatlas.se`, 
 
 ### Services default map area
 
-The default map area is the focused are used by services like `collections` (aka `collectory`), `records` (aka `biocache-hub`), `species`, `regions` and `spatial`, in their main page map.
+The default map area is the focused area used by services like `collections` (aka `collectory`), `records` (aka `biocache-hub`), `species`, `regions` and `spatial`, in their main page map.
