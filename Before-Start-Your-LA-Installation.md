@@ -100,8 +100,9 @@ If you using real DNS domains and/or subdomains check that your VMs has correct 
 If not, you will have to configure your [/etc/hosts](https://en.wikipedia.org/wiki/Hosts_(file)) in your local machine, and in your test VMs with the test hostname and address, like:
 
 ```
-123.123.123.123   tanbif.or.tz collectory.tanbif.or.tz records.tanbif.or.tz biocache.tanbif.or.tz images.tanbif.or.tz lists.tanbif.or.tz regions.tanbif.or.tz spatial.tanbif.or.tz auth.tanbif.or.tz 
+123.123.123.123   tanbif.or.tz collectory.tanbif.or.tz records.tanbif.or.tz biocache.tanbif.or.tz images.tanbif.or.tz lists.tanbif.or.tz regions.tanbif.or.tz spatial.tanbif.or.tz auth.tanbif.or.tz index.tanbif.or.tz
 ```
+Note: this is only a sample, adjust this for your site, services and urls.
 
 ## Request SSL certificate/s.
 
