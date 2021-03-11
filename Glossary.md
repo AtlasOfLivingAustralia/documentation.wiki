@@ -17,3 +17,7 @@ The map area is the focused area used by services like `collections` (aka `colle
 #### Map area name
 
 You should give a name for this area, e.g.: 'Australia', 'United Kingdom', 'Vermont', and so on.
+
+## Organization Address
+
+Your organization address (address, postal code, city, state, country, postal code, ...) is used for GBIF data publications (EML) from the collectory and also for provide sources information in the downloads (in biocache).
