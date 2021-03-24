@@ -396,6 +396,8 @@ So, disable the collectory cache.
 
 Despite of that weird message, it seems that for some reason `biocache-service` is not connecting to `solr`/`cassandra` at startup. It's somehow also a start dependency problem.
 
+Verify also that the `solr` cores are correct.
+
 After check that `solr` and `cassandra` are working and accessible from you `biocache-service` VM, you should restart tomcat.
 
 Verify your `DNS` or `/etc/host` and check what you have configured in `/data/biocache/config` for `cassandra` an `solr` and try connect with the same names ports. For instance:
