@@ -175,6 +175,8 @@ Some interfaces have a simple IP address allowlist system to allow some IPs to a
 - `alerts-service` has a `alerts_apikey_whitelist` ansible variable (default to `''`).
 - `ecodata` use the `app_api_whiteList` variable.
 
+[More info](https://github.com/AtlasOfLivingAustralia/ala-ws-security-plugin#external-configuration-properties) about the `/ws/` API allow listing. Take into account that this a insecure measure compared with the use `apikeys` over https.
+
 ## Other recommendations
 
 Use `fail2ban` for prevent brute force in those services (http/s and ssh authentication). If you use wordpress in your node, there is also a good [fail2ban wordpress plugin](https://es.wordpress.org/plugins/wp-fail2ban/) that integrates well with `fail2ban`.
