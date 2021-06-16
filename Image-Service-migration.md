@@ -1,6 +1,6 @@
 Since `1.1` the `image-service` uses `flyway` to do automatic db migrations on upgrades.
 
-But for old running image services, depending on the version you are running you'll need some extra manual steps to migrate to >= `1.1.5.1`.
+But for old running image services, depending on the version you are running you'll need some extra manual steps to migrate to >= `1.1`.
 
 - old image services < `1.0`.
   - stop the image service
