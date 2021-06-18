@@ -490,6 +490,13 @@ drwxr-xr-x  2 tomcat7 tomcat7 4096 Aug  3 18:22 1596470330070
 ```
 and move it with: `mv /data/spatial-data/uploads/1596470330070 /tmp`, and refresh the upload page. The error should gone. Verify that the uploaded layer [[has the correct contents in the zip|Adding-Layers]].
 
+### Flyway
+
+You can enable flyway debug logs adding to `/data/cas/config/log4j2.xml` (or similar in other modules):
+```
+        <AsyncLogger name="org.flywaydb" level="debug" />
+```
+
 ## Other resources:
 
 - https://wiki.apache.org/tomcat/FAQ/Troubleshooting_and_Diagnostics
