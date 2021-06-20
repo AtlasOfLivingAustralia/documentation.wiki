@@ -7,7 +7,6 @@ html: true
 backgroundColor: #fff
 backgroundImage: url('https://raw.githubusercontent.com/living-atlases/artwork/master/hero-background.svg')
 ---
----
 <style>
   section {
     background-image: linear-gradient(rgb(120, 181, 120), rgb(113, 177, 113));
@@ -24,6 +23,7 @@ backgroundImage: url('https://raw.githubusercontent.com/living-atlases/artwork/m
 ![bg left:35% 100%](https://raw.githubusercontent.com/living-atlases/artwork/master/icon.svg)
 
 # Presenting the Living Atlases Toolkit
+
 <sub>*Jun-2021*</sub>
 
 
@@ -169,7 +169,7 @@ _Lets see it in action..._
 
 <!-- _class: lead -->
 
-<video controls muted class="bg" width=800 onclick="this.paused ? this.play() : this.pause(); this.blur()" onpause=""><source src="https://github.com/living-atlases/la-toolkit/blob/master/screenshots/creation.webm?raw=true" type="video/webm">Your browser does not support the video type.</video>
+<video controls muted class="bg" width=800><source src="https://github.com/living-atlases/la-toolkit/blob/master/screenshots/creation.webm?raw=true" type="video/webm">Your browser does not support the video type.</video>
 
 ---
 
@@ -187,7 +187,7 @@ _Lets see it in action..._
 
 <!-- _class: lead -->
 
-<video controls muted class="bg" width=800 onclick="this.paused ? this.play() : this.pause(); this.blur()" onpause=""><source src="https://github.com/living-atlases/la-toolkit/blob/master/screenshots/connectivity.webm?raw=true" type="video/webm">Your browser does not support the video type.</video>
+<video controls muted class="bg" width=800><source src="https://github.com/living-atlases/la-toolkit/blob/master/screenshots/connectivity.webm?raw=true" type="video/webm">Your browser does not support the video type.</video>
 
 ---
 
@@ -205,12 +205,12 @@ _Lets see it in action..._
 
 <!-- _class: lead -->
 
-<video controls muted class="bg" width=800 onclick="this.paused ? this.play() : this.pause(); this.blur()" onpause=""><source src="https://github.com/living-atlases/la-toolkit/blob/master/screenshots/pre-deploy.webm?raw=true" type="video/webm">Your browser does not support the video type.</video>
+<video controls muted class="bg" width=800><source src="https://github.com/living-atlases/la-toolkit/blob/master/screenshots/pre-deploy.webm?raw=true" type="video/webm">Your browser does not support the video type.</video>
 
 ---
 <!-- _class: lead -->
 
-<video controls muted class="bg" width=800 onclick="this.paused ? this.play() : this.pause(); this.blur()" onpause=""><source src="./deploy.webm" type="video/webm">Your browser does not support the video type.</video>
+<video controls muted class="bg" width=800><source src="https://github.com/living-atlases/la-toolkit/blob/master/screenshots/deploy.webm?raw=true" type="video/webm">Your browser does not support the video type.</video>
 
 ---
 
@@ -222,7 +222,7 @@ _Lets see it in action..._
 
 <!-- _class: lead -->
 
-<video controls muted class="bg" width=800 onclick="this.paused ? this.play() : this.pause(); this.blur()" onpause=""><source src="https://github.com/living-atlases/la-toolkit/blob/master/screenshots/templates-small.webm?raw=true" type="video/webm">Your browser does not support the video type.</video>
+<video controls muted class="bg" width=800><source src="https://github.com/living-atlases/la-toolkit/blob/master/screenshots/templates-small.webm?raw=true" type="video/webm">Your browser does not support the video type.</video>
 
 <!-- https://github.com/LearnWebCode/Web-Design-for-Beginners/blob/master/example.webm?raw=true works -->
 
@@ -241,11 +241,11 @@ _Lets see it in action..._
 
 <!-- _class: lead -->
 
-<video controls muted class="bg" width=800 onclick="this.paused ? this.play() : this.pause(); this.blur()" onpause=""><source src="https://github.com/living-atlases/la-toolkit/blob/master/screenshots/monitor-la.webm?raw=true" type="video/webm">Your browser does not support the video type.</video>
+<video controls muted class="bg" width=800><source src="https://github.com/living-atlases/la-toolkit/blob/master/screenshots/monitor-la.webm?raw=true" type="video/webm">Your browser does not support the video type.</video>
 
 ---
 
-# We use it in GBIF.es too
+# We use it in GBIF Spain too
 
 ![bg right](https://raw.githubusercontent.com/living-atlases/la-toolkit/master/web/img/la-toolkit-back.svg)
 
@@ -253,7 +253,7 @@ _Lets see it in action..._
 
 <!-- _class: lead -->
 
-<video controls muted class="bg" width=800 onclick="this.paused ? this.play() : this.pause(); this.blur()" onpause=""><source src="https://github.com/living-atlases/la-toolkit/blob/master/screenshots/monitor-small.webm?raw=true" type="video/webm">Your browser does not support the video type.</video>
+<video controls muted class="bg" width=800><source src="https://github.com/living-atlases/la-toolkit/blob/master/screenshots/monitor-small.webm?raw=true" type="video/webm">Your browser does not support the video type.</video>
 
 ---
 
