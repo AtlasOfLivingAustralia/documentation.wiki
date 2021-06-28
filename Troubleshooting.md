@@ -81,6 +81,7 @@ If some of these services are not running (or you want to restart them) you can:
 - `service cas-management restart`
 - `service akikey restart`
 - `service image-service restart`
+- `service doi-service restart`
 
 ### Some service isn't running?
 
