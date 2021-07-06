@@ -12,7 +12,7 @@ You can have different public and private keys for different uses (work, home, c
 
 You can share the public key in several places (the ideal thing is to have the same lock on all the doors of your house or your car). But the private key, you only share it with your family members (or with members of your team), although it is advisable that each one use their own different keys and locks to enter the same sites.
 
-That is to say, a door can have several locks, and the door can be opened with different keys and here our metaphor gets a bit mixed up, but let's hope it is understood. Imagine that you have a chain and you add several locks chained (see the image). If any neighbour opens their lock with ther key, the chain will open. ![](img/two-padlocks-on-a-chain.jpg)
+That is to say, a door can have several locks, and the door can be opened with different keys and here our metaphor gets a bit mixed up, but let's hope it is understood. Imagine that you have a chain and you add several locks chained (see the image). If any neighbour opens their lock with ther key, the chain will open. ![© Linnaea Mallette, Licence: CC0 Public Domain](img/two-padlocks-on-a-chain.jpg)
 
 The same happens with ssh. You can configure several public keys in a server and account (that is several chainned locks) and any one that have one (private) key of that locks can enter to the server.
 
