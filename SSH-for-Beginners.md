@@ -6,15 +6,17 @@
 
 ### SSH keys
 
-`ssh` uses a system of public and private cryptographic keys. Making a simplistic comparison, think of a key (private key) as the key to your house, and one or more locks (public key) for match that key that you can put in different places and thus open them with the same key.
+`ssh` uses a system of public and private cryptographic keys. Making a simplistic comparison, think of a key (private key) as the key to your house, and one lock (the public key) or more locks for match that key that you can put in different places and thus open them with the same key.
 
 You can have different public and private keys for different uses (work, home, car, bike, etc).
 
 You can share the public key in several places (the ideal thing is to have the same lock on all the doors of your house or your car). But the private key, you only share it with your family members (or with members of your team), although it is advisable that each one use their own different keys and locks to enter the same sites.
 
-That is to say, a door can have several locks, and the door can be opened with different keys and here our metaphor gets a bit mixed up, but let's hope it is understood.
+That is to say, a door can have several locks, and the door can be opened with different keys and here our metaphor gets a bit mixed up, but let's hope it is understood. Imagine that you have a chain and you add several locks chained (see the image). If any neighbour opens their lock with ther key, the chain will open. ![](img/two-padlocks-on-a-chain.jpg)
 
-If the lock is not positioned properly, you will not be able to open that door (and access that server).
+The same happens with ssh. You can configure several public keys in a server and account (that is several chainned locks) and any one that have one (private) key of that locks can enter to the server.
+
+If the lock is not positioned properly, you will not be able to open that door chain (and access that server).
 
 ### Public and Private IP Addresses
 
@@ -33,3 +35,49 @@ In `ssh` terminology this is a bastion, gateway or proxyjump. You "jump" to one 
 Like the classic web http port is `80`, or https `443`, the default port for SSH, is `22`. If on a server you ring the bell `80` the web will answer you, if you touch `443` the secure web will answer you, and if you ring the bell `22`, then ssh answers.
 
 Sometimes another port is used instead of the default port `22`. This happens many times when we have internal servers and the external machine uses port `22` for itself. In these cases a different port (for example `22001`) is redirected to the internal machine port `22`.
+
+### Basic ssh commands
+
+The basic one:
+
+```bash
+ssh jane@1.2.3.4
+```
+
+or specifing the key to use:
+
+```bash
+ssh -i .ssh/my-key jane@1.2.3.4
+```
+
+as this is more a more long a complicate to remember we can edit the `.ssh/config` file to set up this connection for future reuse, adding:
+
+```bash
+Host my_sever
+HostName 1.2.3.4
+IdentityFile ~/.ssh/my-key
+User jane
+```
+
+With this configuration now we can just type:
+
+```bash
+ssh my_server
+```
+
+to connect to that IP address with the user `jane` and using that ssh key.
+
+### ssh using gateways
+
+TODO
+
+### scp, sftp
+
+TODO
+
+### SSH Clients
+
+The remote server you want to access runs a SSH server, but to connect to it, you need a SSH client. There are different versions but as we use openssh in the server side, it's recommend to use openssh in the client side too.
+* Mac or GNU/Linux has openssh out of the box in their terminals.
+* Windows 10 instructions: https://docs.microsoft.com/es-es/windows-server/administration/openssh/openssh_install_firstuse
+* Older Windows versions can use emulators like [cygwin](https://cygwin.com/install.html) or [msys2](https://www.msys2.org/) that includes the [openssh package](https://cygwin.com/packages/summary/openssh.html) [respectively](https://packages.msys2.org/package/openssh).
