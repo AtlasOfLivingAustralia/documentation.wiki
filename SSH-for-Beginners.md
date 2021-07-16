@@ -12,11 +12,31 @@ You can have different public and private keys for different uses (work, home, c
 
 You can share the public key in several places (the ideal thing is to have the same lock on all the doors of your house or your car). But the private key, you only share it with your family members (or with members of your team), although it is advisable that each one use their own different keys and locks to enter the same sites.
 
-That is to say, a door can have several locks, and the door can be opened with different keys and here our metaphor gets a bit mixed up, but let's hope it is understood. Imagine that you have a chain and you add several locks chained (see the image). If any neighbour opens their lock with ther key, the chain will open. ![© Linnaea Mallette, Licence: CC0 Public Domain](img/two-padlocks-on-a-chain.jpg)
+That is to say, a door can have several locks, and the door can be opened with different keys and here our metaphor gets a bit mixed up, but let's hope it is understood. Imagine that you have a chain and you add several locks chained (see the image). If any neighbor opens their lock with their key, the chain will open. ![© Linnaea Mallette, Licence: CC0 Public Domain](img/two-padlocks-on-a-chain.jpg)
 
-The same happens with ssh. You can configure several public keys in a server and account (that is several chainned locks) and any one that have one (private) key of that locks can enter to the server.
+The same happens with ssh. You can configure several public keys in a server and account (that is several chained locks) and any one that have one (private) key of that locks can enter to the server.
 
 If the lock is not positioned properly, you will not be able to open that door chain (and access that server).
+
+### Password access
+
+Yes, you can use a password to access to a server without using SSH keys, like `Abracadabra` to open a magic door, but SSH keys are a more secure option and we prefer to use them.
+
+#### SSH Key Generation
+
+Just typing:
+
+```bash
+ssh-keygen
+```
+
+will ask for some name and password and it will generate a key pair for your with the default values.
+
+You can also specify more options for that key:
+
+```bash
+ssh-keygen -q -t rsa -b 2048 -f .ssh/my-key
+```
 
 ### Public and Private IP Addresses
 
@@ -28,7 +48,7 @@ Our servers have public and/or [private IP addresses](https://en.wikipedia.org/w
 
 This also affects security. Imagine what a mess if each office gave onto the street, outside. For this reason, many times, it is accessed through a portal, or a security control that then gives you access to the rest of the building. Sometimes you have to go through several security checks until you reach the office you want to enter.
 
-In `ssh` terminology this is a bastion, gateway or proxyjump. You "jump" to one server to be able to access another typically, an internal server.
+In `ssh` terminology this is a bastion, gateway or `proxyjump`. You "jump" to one server to be able to access another typically, an internal server.
 
 ### SSH Ports
 
@@ -44,7 +64,7 @@ The basic one:
 ssh jane@1.2.3.4
 ```
 
-or specifing the key to use:
+or specifying the key to use:
 
 ```bash
 ssh -i .ssh/my-key jane@1.2.3.4
@@ -53,10 +73,10 @@ ssh -i .ssh/my-key jane@1.2.3.4
 as this is more a more long a complicate to remember we can edit the `.ssh/config` file to set up this connection for future reuse, adding:
 
 ```bash
-Host my_sever
-HostName 1.2.3.4
-IdentityFile ~/.ssh/my-key
-User jane
+Host my_server
+  HostName 1.2.3.4
+  IdentityFile ~/.ssh/my-key
+  User jane
 ```
 
 With this configuration now we can just type:
@@ -67,9 +87,23 @@ ssh my_server
 
 to connect to that IP address with the user `jane` and using that ssh key.
 
-### ssh using gateways
+### SSH using gateways
 
-TODO
+You can access to an internal server using a bastion/gateway/proxyjump like:
+
+```bash
+ssh -J gateway.l-a.site jane@1.2.3.4
+```
+
+But as this command is a bit difficult to memorize and also it can be longer if you have to specify keys, etcetera, it's recommended to use the `.ssh/config` file instead to do the same:
+
+```bash
+Host my_server
+  HostName 1.2.3.4
+  IdentityFile ~/.ssh/my-key
+  ProxyJump bastion.l-a.site
+  User jane
+```
 
 ### scp, sftp
 
