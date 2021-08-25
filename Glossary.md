@@ -9,7 +9,7 @@ An abbreviation of the Long Name of a LA Project, e.g.: `ALA`, `GBIF.ES`, `NBN`.
 
 ### Directory name
 
-Directory name extensión to use in the generated directories and files of a LA Project, e.g.: `ala`, `gbif_es`, `nbn`. Typically used in inventories generated directories but also in server configurations like `/data/dirName-hub` directories. Should be compesed lowercase characters, numbers and underscore.
+Directory name extensión to use in the generated directories and files of a LA Project, e.g.: `ala`, `gbif_es`, `nbn`. Typically used in inventories generated directories but also in server configurations like `/data/dirName-hub` directories. It should contain lowercase characters, numbers and/or underscores.
 
 ### Domain
 
