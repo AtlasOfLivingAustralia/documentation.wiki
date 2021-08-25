@@ -6,6 +6,11 @@ The long name of a LA Project is the name used in long descriptions of you LA Pr
 
 An abbreviation of the Long Name of a LA Project, e.g.: `ALA`, `GBIF.ES`, `NBN`.
 
+
+### Dir name
+
+Directory name extensión to use in the generated directories and files of a LA Project, e.g.: `ala`, `gbif_es`, `nbn`. Typically used in inventories generated directories but also in server configurations like `/data/dirName-hub` directories. Should be compesed lowercase characters, numbers and underscore.
+
 ### Domain
 
 The main DNS domain used by your LA Project, e.g.: `ala.org.au`, `bioatlas.se`,  `gbif.es`, `gbif.pt`, `nbnatlas.org`, etcetera. You can still have your LA portal home in a subdomain, like `datos.gbif.es` or `dados.gbif.pt`.
