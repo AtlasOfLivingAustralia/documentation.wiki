@@ -1,14 +1,14 @@
 ## Introduction 
 
-This is a simple list of LA components and version constraints.
+This is a simple list of LA components, dependencies and version constraints.
 
 This page specify version numbers and version constraints in a similar way that pub.dev and other [software packages](https://www.debian.org/doc/debian-policy/ch-relationships.html) do.
 
 ## Syntax used
 
 The structure of this list is like this: 
-- some-module-name (version constraint): other-module-name (version constraint), another-module-name (version constraint), ...
-- some-module-name (other version constraint): other-module-name (other version constraint)
+- some-module-name (version constraint): dependency (version constraint), another-dependency (version constraint), ...
+- some-module-name (other version constraint): dependency (other version constraint)
 
 ## Uses
  
@@ -23,12 +23,13 @@ But this information is specially useful also as a source for [software](https:/
 This is the list of known recommended dependencies:
 
 - alerts (>= 1.5.1): regions (>= 3.3.5), biocache-hub (>= 3.2.9), bie-hub (>= 1.5.0)
-- biocache-store (any): biocache-service (< 3.0.0)
-- pipelines (any): biocache-service (>= 3.0.0)
-- pipelines (any): ala-install (here the version where [this PR](https://github.com/AtlasOfLivingAustralia/ala-install/pull/421) is merged)
 - biocache-service (>= 2.5.0): tomcat (>= 9)
 - biocache-service (>= 2.7.0): biocache-store >= (2.6.1)
-- doi (>= 1.1): biocache-service (>= 2.5.0) 
+- biocache-store (any): biocache-service (< 3.0.0)
+- biocache-store (>= 2.4.5): image-service (>= 1.0.7)
+- doi (>= 1.1): biocache-service (>= 2.5.0), regions (>= 3.3.4) 
+- pipelines (any): biocache-service (>= 3.0.0)
+- pipelines (any): ala-install (here the version where [this PR](https://github.com/AtlasOfLivingAustralia/ala-install/pull/421) is merged)
 - (...)
 
 **Feel free to edit** and improve this page!
