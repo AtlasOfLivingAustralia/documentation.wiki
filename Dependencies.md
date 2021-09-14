@@ -10,6 +10,14 @@ The structure of this list is like this:
 - some-module-name (version constraint): dependency (version constraint), another-dependency (version constraint), ...
 - some-module-name (other version constraint): dependency (other version constraint)
 
+### Version constraints syntax
+
+- `any`: any version.
+- `^` followed by a version string. Versions compatible with the version.
+- a series of version parts. Each part can be one of:
+  - A version string like `1.2.3`.
+  - A comparison operator (`<`, `>`, `<=`, or `>=`) followed by a version string.
+
 ## Uses
  
 This list can be used as documentation to give some recommendations during LA portal upgrades. 
