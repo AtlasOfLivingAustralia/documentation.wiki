@@ -10,13 +10,21 @@ The structure of this list is like this:
 - some-module-name (version constraint): dependency (version constraint), another-dependency (version constraint), ...
 - some-module-name (other version constraint): dependency (other version constraint)
 
-### Version constraints syntax
+### Versions constraints syntax
 
 - `any`: any version.
-- `^` followed by a version string. Versions compatible with the version.
+- `^` followed by a version string. Versions compatible with the version. Example: `^1.0.0` allows any version from `1.0.0` to `2.0.0` (but not including `2.0.0`).
 - a series of version parts. Each part can be one of:
   - A version string like `1.2.3`.
   - A comparison operator (`<`, `>`, `<=`, or `>=`) followed by a version string.
+
+Samples of versions:
+- `any`
+- `^0.7.2`
+- `^1.0.0`
+- `1.2.3-SNAPSHOT`
+- `<= 5.1.4`
+- `> 2.0.4 <= 2.4.6`
 
 ## Uses
  
@@ -32,7 +40,7 @@ This is the list of known recommended dependencies:
 
 - alerts (>= 1.5.1): regions (>= 3.3.5), biocache-hub (>= 3.2.9), bie-hub (>= 1.5.0)
 - biocache-service (>= 2.5.0): tomcat (>= 9)
-- biocache-service (>= 2.7.0): biocache-store >= (2.6.1)
+- biocache-service (>= 2.7.0): biocache-store (>= 2.6.1)
 - biocache-store (any): biocache-service (< 3.0.0)
 - biocache-store (>= 2.4.5): image-service (>= 1.0.7)
 - doi (>= 1.1): biocache-service (>= 2.5.0), regions (>= 3.3.4) 
