@@ -26,6 +26,9 @@ This is the list of known recommended dependencies:
 - biocache-store (any): biocache-service (< 3.0.0)
 - pipelines (any): biocache-service (>= 3.0.0)
 - pipelines (any): ala-install (here the version where [this PR](https://github.com/AtlasOfLivingAustralia/ala-install/pull/421) is merged)
+- biocache-service (>= 2.5.0): tomcat (>= 9)
+- biocache-service (>= 2.7.0): biocache-store >= (2.6.1)
+- doi (>= 1.1): biocache-service (>= 2.5.0) 
 - (...)
 
 **Feel free to edit** and improve this page!
