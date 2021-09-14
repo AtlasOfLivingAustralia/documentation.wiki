@@ -12,7 +12,7 @@ But this information is specially useful also as a source for [software](https:/
 
 ![](/AtlasOfLivingAustralia/documentation/wiki/img/la-toolkit-dependencies.png)
 
-This is the list of known recommended dependencies (feel free to edit and improve this page!):
+This is the list of known recommended dependencies (**feel free to edit** and improve this page!):
 
 - alerts (>= 1.5.1): regions (>= 3.3.5), biocache-hub (>= 3.2.9), bie-hub (>= 1.5.0)
 - biocache-store (any): biocache-service (< 3.0.0)
