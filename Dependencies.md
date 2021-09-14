@@ -1,0 +1,16 @@
+This is a simple list of LA components and version constraints.
+
+This page handles version numbers and version constraints in the same way that pub.dev and other [software packages](https://www.debian.org/doc/debian-policy/ch-relationships.html) do.
+
+The structure of this list is like this: 
+- some-module-name (version constraint): other-module-name (version constraint)
+- some-module-name (other version constraint): other-module-name (other version constraint)
+
+This list can be used as documentation but also as a source for [software](https://github.com/living-atlases/la-toolkit/blob/master/lib/models/dependencies.dart) or [packaging dependencies](https://github.com/gbif/pipelines/blob/a93ab74efaf742a002bb500e3cc5bebde862102d/livingatlas/debian/control#L17) specification.
+
+This is the list of known recommended dependencies:
+
+- alerts (>= 1.5.1): regions (>= 3.3.5), biocache-hub (>= 3.2.9), bie-hub (>= 1.5.0)
+- biocache-store (any): biocache-service (< 3.0.0)
+- pipelines (any): biocache-service (>= 3.0.0)
+- pipelines (any): ala-install (here the version where [this PR](https://github.com/AtlasOfLivingAustralia/ala-install/pull/421) is merged)
