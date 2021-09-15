@@ -30,7 +30,7 @@ Samples of versions:
  
 This list can be used as documentation to give some recommendations during LA portal upgrades. 
 
-But this information is specially useful also as a source for [software](https://github.com/living-atlases/la-toolkit/blob/master/lib/models/dependencies.dart) or [packaging dependencies](https://github.com/gbif/pipelines/blob/a93ab74efaf742a002bb500e3cc5bebde862102d/livingatlas/debian/control#L17) specification.
+But this information is specially useful also as a source for [software](https://github.com/living-atlases/la-toolkit/blob/de9af12d1a70c647dbda00e72b618a5c1251f166/lib/models/dependencies.dart#L52) or [packaging dependencies](https://github.com/gbif/pipelines/blob/a93ab74efaf742a002bb500e3cc5bebde862102d/livingatlas/debian/control#L17) specification.
 
 ![](/AtlasOfLivingAustralia/documentation/wiki/img/la-toolkit-dependencies.png)
 
