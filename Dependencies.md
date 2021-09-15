@@ -52,7 +52,7 @@ This is the list of known recommended dependencies:
 
 ### Other dependencies relevant only for the LA Community
 
-This is a list of dependencies only relevant for the LA Community for some reason.
+This is a list of dependencies only relevant for the LA Community for some reason (for instance, because the code is adapted to be used by the LA community outside Australia).
 
 - dashboard (>= 2.2.0): ala-install (>= 2.0.5) 
 - (...)
