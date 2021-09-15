@@ -44,8 +44,16 @@ This is the list of known recommended dependencies:
 - biocache-store (any): biocache-service (< 3.0.0)
 - biocache-store (>= 2.4.5): image-service (>= 1.0.7)
 - doi (>= 1.1): biocache-service (>= 2.5.0), regions (>= 3.3.4) 
+- image-service (>= 1.1): ala-install (>= 2.0.8)
 - pipelines (any): biocache-service (>= 3.0.0)
 - pipelines (any): ala-install (here the version where [this PR](https://github.com/AtlasOfLivingAustralia/ala-install/pull/421) is merged)
 - (...)
+
+### Other dependencies relevant only for the LA Community
+
+This is a list of dependencies only relevant for the LA Community for some reason.
+
+- dashboard (>= 2.2.0): ala-install (>= 2.0.5) 
+- 
 
 **Feel free to edit** and improve this page!
