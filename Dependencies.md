@@ -26,6 +26,19 @@ Samples of versions:
 - `<= 5.1.4`
 - `> 2.0.4 <= 2.4.6`
 
+### Semantic versioning
+
+Please try to use semantic versioning [[https://semver.org/]] in LA releases. So these are valid versions:
+
+- `1.0.0`
+- `0.1.0-SNAPSHOT`
+
+but these are invalid:
+
+- `1.0` 
+- `0.1-SNAPSHOT`
+- `1.0.1.1` 
+
 ## Uses
  
 This list can be used as documentation to give some recommendations during LA portal upgrades. 
