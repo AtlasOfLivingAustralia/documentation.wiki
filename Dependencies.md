@@ -38,6 +38,7 @@ But this information is specially useful also as a source for [software](https:/
 
 This is the list of known recommended dependencies:
 
+- ala-install (>= 2.0.3): ansible (2.10.3)
 - alerts (>= 1.5.1): regions (>= 3.3.5), biocache-hub (>= 3.2.9), bie-hub (>= 1.5.0)
 - biocache-service (>= 2.5.0): tomcat (>= 9)
 - biocache-service (>= 2.7.0): biocache-store (>= 2.6.1)
@@ -54,6 +55,6 @@ This is the list of known recommended dependencies:
 This is a list of dependencies only relevant for the LA Community for some reason.
 
 - dashboard (>= 2.2.0): ala-install (>= 2.0.5) 
-- 
+- (...)
 
 **Feel free to edit** and improve this page!
