@@ -80,7 +80,7 @@ This is the alphabetical list of known recommended dependencies:
 
 This is a list of dependencies only relevant for the LA Community for some reason (for instance, because the code is adapted to be used by the LA community outside Australia).
 
-- dashboard (>= 2.2.0): ala-install (>= 2.0.5) [↗](https://github.com/AtlasOfLivingAustralia/ala-install/releases/tag/v2.0.5)
+- dashboard (>= 2.2): ala-install (>= 2.0.5) [↗](https://github.com/AtlasOfLivingAustralia/ala-install/releases/tag/v2.0.5)
 - (...)
 
 **Feel free to edit** and improve this page!
