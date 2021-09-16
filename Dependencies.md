@@ -49,16 +49,16 @@ But this information is specially useful also as a source for [software](https:/
 
 ## Dependencies list
 
-This is the list of known recommended dependencies:
+This is the alphabetical list of known recommended dependencies:
 
-- ala-install (>= 2.0.3): ansible (2.10.3)
-- alerts (>= 1.5.1): regions (>= 3.3.5), biocache-hub (>= 3.2.9), bie-hub (>= 1.5.0)
+- ala-install (>= 2.0.3): ansible (2.10.3) [↗](https://github.com/AtlasOfLivingAustralia/ala-install/releases/tag/v2.0.3)
+- alerts (>= 1.5.1): regions (>= 3.3.5), biocache-hub (>= 3.2.9), bie-hub (>= 1.5.0) [↗](https://github.com/AtlasOfLivingAustralia/alerts/issues/57)
 - biocache-service (>= 2.5.0): tomcat (>= 9)
-- biocache-service (>= 2.7.0 < 3.0.0): biocache-store (>= 2.6.1)
-- biocache-store (any): biocache-service (< 3.0.0)
-- biocache-store (>= 2.4.5): image-service (>= 1.0.7)
-- doi (>= 1.1): biocache-service (>= 2.5.0), regions (>= 3.3.4) 
-- image-service (>= 1.1): ala-install (>= 2.0.8)
+- biocache-service (>= 2.7.0): biocache-store (>= 2.6.1) [↗](https://github.com/AtlasOfLivingAustralia/biocache-service/releases/tag/2.7.0)
+- biocache-store (any): biocache-service (< 3.0.0) 
+- biocache-store (>= 2.4.5): image-service (>= 1.0.7) [↗](https://github.com/AtlasOfLivingAustralia/biocache-store/releases/tag/2.4.5)
+- doi (>= 1.1): biocache-service (>= 2.5.0), regions (>= 3.3.4) [↗](https://github.com/AtlasOfLivingAustralia/doi-service/releases/tag/1.1)
+- image-service (>= 1.1): ala-install (>= 2.0.8) [↗](https://github.com/AtlasOfLivingAustralia/ala-install/releases/tag/v2.0.8)
 - pipelines (any): biocache-service (>= 3.0.0)
 - pipelines (any): ala-install (here the version where [this PR](https://github.com/AtlasOfLivingAustralia/ala-install/pull/421) is merged)
 - (...)
@@ -67,7 +67,7 @@ This is the list of known recommended dependencies:
 
 This is a list of dependencies only relevant for the LA Community for some reason (for instance, because the code is adapted to be used by the LA community outside Australia).
 
-- dashboard (>= 2.2.0): ala-install (>= 2.0.5) 
+- dashboard (>= 2.2.0): ala-install (>= 2.0.5) [↗](https://github.com/AtlasOfLivingAustralia/ala-install/releases/tag/v2.0.5)
 - (...)
 
 **Feel free to edit** and improve this page!
