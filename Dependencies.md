@@ -23,6 +23,8 @@ But this information is also specially useful as a source for [software](https:/
 
 ![](/AtlasOfLivingAustralia/documentation/wiki/img/la-toolkit-dependencies.png)
 
+![](/AtlasOfLivingAustralia/documentation/wiki/img/la-toolkit-dependencies-2.png)
+
 ## Syntax used
 
 The structure of this list is like this: 
