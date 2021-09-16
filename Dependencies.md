@@ -28,7 +28,7 @@ Samples of versions:
 
 ### Semantic versioning
 
-Please try to use semantic versioning [[https://semver.org/]] in LA releases. So these are valid versions:
+Please try to use semantic versioning [[https://semver.org/]] in future LA releases. So these are valid versions:
 
 - `1.0.0`
 - `0.1.0-SNAPSHOT`
