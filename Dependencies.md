@@ -1,3 +1,14 @@
+## TOC 
+
+* [Introduction](#introduction)
+* [Uses](#uses)
+* [Syntax used](#syntax-used)
+   * [Versions constraints syntax](#versions-constraints-syntax)
+   * [Semantic versioning](#semantic-versioning)
+* [Dependencies list](#dependencies-list)
+   * [Other dependencies relevant only for the LA Community](#other-dependencies-relevant-only-for-the-la-community)
+* [End](#end)
+
 ## Introduction 
 
 This is a simple list of LA components, dependencies and version constraints.
