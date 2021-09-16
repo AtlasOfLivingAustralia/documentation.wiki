@@ -4,6 +4,14 @@ This is a simple list of LA components, dependencies and version constraints.
 
 This page specify version numbers and version constraints in a similar way that pub.dev and other [software packages](https://www.debian.org/doc/debian-policy/ch-relationships.html) do.
 
+## Uses
+ 
+This list can be used as documentation to give some recommendations during LA portal upgrades. 
+
+But this information is also specially useful as a source for [software](https://github.com/living-atlases/la-toolkit/blob/de9af12d1a70c647dbda00e72b618a5c1251f166/lib/models/dependencies.dart#L52) or [packaging dependencies](https://github.com/gbif/pipelines/blob/a93ab74efaf742a002bb500e3cc5bebde862102d/livingatlas/debian/control#L17) specification.
+
+![](/AtlasOfLivingAustralia/documentation/wiki/img/la-toolkit-dependencies.png)
+
 ## Syntax used
 
 The structure of this list is like this: 
@@ -38,14 +46,6 @@ but these are invalid:
 - `1.0` 
 - `0.1-SNAPSHOT`
 - `1.0.1.1` 
-
-## Uses
- 
-This list can be used as documentation to give some recommendations during LA portal upgrades. 
-
-But this information is specially useful also as a source for [software](https://github.com/living-atlases/la-toolkit/blob/de9af12d1a70c647dbda00e72b618a5c1251f166/lib/models/dependencies.dart#L52) or [packaging dependencies](https://github.com/gbif/pipelines/blob/a93ab74efaf742a002bb500e3cc5bebde862102d/livingatlas/debian/control#L17) specification.
-
-![](/AtlasOfLivingAustralia/documentation/wiki/img/la-toolkit-dependencies.png)
 
 ## Dependencies list
 
