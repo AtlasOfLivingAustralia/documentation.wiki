@@ -54,7 +54,7 @@ This is the list of known recommended dependencies:
 - ala-install (>= 2.0.3): ansible (2.10.3)
 - alerts (>= 1.5.1): regions (>= 3.3.5), biocache-hub (>= 3.2.9), bie-hub (>= 1.5.0)
 - biocache-service (>= 2.5.0): tomcat (>= 9)
-- biocache-service (>= 2.7.0): biocache-store (>= 2.6.1)
+- biocache-service (>= 2.7.0 < 3.0.0): biocache-store (>= 2.6.1)
 - biocache-store (any): biocache-service (< 3.0.0)
 - biocache-store (>= 2.4.5): image-service (>= 1.0.7)
 - doi (>= 1.1): biocache-service (>= 2.5.0), regions (>= 3.3.4) 
