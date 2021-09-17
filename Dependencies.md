@@ -74,6 +74,7 @@ This is the alphabetical list of known recommended dependencies:
 - image-service (>= 1.1): ala-install (>= 2.0.8) [↗](https://github.com/AtlasOfLivingAustralia/ala-install/releases/tag/v2.0.8)
 - pipelines (any): biocache-service (>= 3.0.0)
 - pipelines (any): ala-install (here the version where [this PR](https://github.com/AtlasOfLivingAustralia/ala-install/pull/421) is merged)
+- spatial-hub (0.3.12): spatial-service (> 0.3.12) [↗](https://github.com/AtlasOfLivingAustralia/spatial-hub/releases/tag/0.3.12)
 - (...)
 
 ### Other dependencies relevant only for the LA Community
