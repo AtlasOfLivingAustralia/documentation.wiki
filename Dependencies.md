@@ -82,7 +82,6 @@ This is a list of dependencies only relevant for the LA Community for some reaso
 - alerts (>= 1.5.1): regions (>= 3.3.5), biocache-hub (>= 3.2.9), bie-hub (>= 1.5.0) [↗](https://github.com/AtlasOfLivingAustralia/alerts/issues/57)
 - dashboard (>= 2.2): ala-install (>= 2.0.5) [↗](https://github.com/AtlasOfLivingAustralia/ala-install/releases/tag/v2.0.5)
 - doi (>= 1.1): biocache-service (>= 2.5.0), regions (>= 3.3.4) [↗](https://github.com/AtlasOfLivingAustralia/doi-service/releases/tag/1.1)
-
 - (...)
 
 **Feel free to edit** and improve this page!
