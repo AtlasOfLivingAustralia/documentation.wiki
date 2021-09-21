@@ -23,7 +23,7 @@ But this information is also specially useful as a source for [software](https:/
 
 ![](/AtlasOfLivingAustralia/documentation/wiki/img/la-toolkit-dependencies.png)
 
-![](/AtlasOfLivingAustralia/documentation/wiki/img/la-toolkit-dependencies-sw-sel.png)
+![](/AtlasOfLivingAustralia/documentation/wiki/img/la-toolkit-dependencies-sw-sel-big.png)
 
 ## Syntax used
 
