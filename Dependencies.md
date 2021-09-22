@@ -39,7 +39,7 @@ The structure of this list is like this:
   - A version string like `1.2.3`.
   - A comparison operator (`<`, `>`, `<=`, or `>=`) followed by a version string.
 
-Samples of versions:
+Examples of versions:
 - `any`
 - `^0.7.2`
 - `^1.0.0`
