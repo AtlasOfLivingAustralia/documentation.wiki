@@ -19,7 +19,7 @@ This page specify version numbers and version constraints in a similar way that 
  
 This list can be used as documentation to give some recommendations during LA portal upgrades. 
 
-But this information is also specially useful as a source for [software](https://github.com/living-atlases/la-toolkit/blob/master/lib/models/dependencies.dart#L61) or [packaging dependencies](https://github.com/gbif/pipelines/blob/a93ab74efaf742a002bb500e3cc5bebde862102d/livingatlas/debian/control#L17) specification. Some screenshots from the [la-toolkit](https://github.com/living-atlases/la-toolkit):
+But this information is also specially useful as a source for [software](https://github.com/living-atlases/la-toolkit/blob/master/lib/models/dependencies.dart#L65) or [packaging dependencies](https://github.com/gbif/pipelines/blob/a93ab74efaf742a002bb500e3cc5bebde862102d/livingatlas/debian/control#L17) specification. Some screenshots from the [la-toolkit](https://github.com/living-atlases/la-toolkit):
 
 ![](/AtlasOfLivingAustralia/documentation/wiki/img/la-toolkit-dependencies.png)
 
