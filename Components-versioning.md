@@ -59,7 +59,7 @@ First of all your ansible inventories and ala-install default values should spec
 But if you want to check this in runtime, there are different ways to check it:
 
 1. Services with url many times have a `meta` field with the `app.version` on it, like: `<meta name="app.version" content="1.5.0"/>`
-1. also many services have a `/buildInfo` url that exposes versions and other software relevant info.
+1. also many services have a `/buildInfo` url that exposes versions and other software relevant info (as you can see in the above table).
 1. Other option is to search the ALA nexus by checking the `sha1` of a war/jar, for instance:
 ```
 $ sha1sum /var/lib/tomcat9/webapps-records-your-l-a.site/ROOT.war 
