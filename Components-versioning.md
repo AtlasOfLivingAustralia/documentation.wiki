@@ -52,8 +52,17 @@
 |                                                                                                                     |                                                  |                                               | E                                                            |                                            |                                                     |                                                   |                                         |                                                 |                                                        |                                          |                                    |                                        |                                   |                                        |                                 |                                       |                                                  |                                         |                                    |                             |   |
 <!--tends-->
 
-## Cassandra
+## Which versions we are using in our portal?
 
-### Schemas migration
+First of all your ansible inventories and ala-install default values should specify the module versions that should be running in your portal.
 
-From [time](https://github.com/AtlasOfLivingAustralia/ala-install/commit/127f0d9388f286f759eac6094f4bcc2b2f0d5d06#diff-bcc68e4707423d31c813b2c91e505563) to [time](https://github.com/AtlasOfLivingAustralia/ala-install/commit/7794e32df2e75027e116c5efb0e1ad1eeafb6c6f) our cassandra schema changes. We can use `ALTER TABLE` statements to update it, however the `biocache-store` detects missing fields and adds them automatically.
+But if you want to check this in runtime, there are different ways to check it:
+
+1. Services with url many times have a `meta` field with the `app.version` on it, like: `<meta name="app.version" content="1.5.0"/>`
+1. also many services have a `/buildInfo` url that exposes versions and other software relevant info.
+1. Other option is to search the ALA nexus by checking the `sha1` of a war/jar, for instance:
+```
+$ sha1sum /var/lib/tomcat9/webapps-records-your-l-a.site/ROOT.war 
+fd18adf5b8108179d65b495f5a9af9fed3773cd4  /var/lib/tomcat9/webapps-records-your-l-a.site/ROOT.war
+```
+and https://nexus.ala.org.au/#nexus-search;checksum~fd18adf5b8108179d65b495f5a9af9fed3773cd4 shows that this is `2.5.1` or `biocache-service`.
