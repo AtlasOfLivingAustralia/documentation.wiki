@@ -288,6 +288,50 @@ This is what [@angelicalleite](https://github.com/angelicalleite) did [in this P
 
 You can have a more detailed explaniation of how to create a Pull Request in [this howto](https://opensource.com/article/19/7/create-pull-request-github).
 
+### Dealing with forks and Pull Requests
+
+You can follow this workfrow to send patches to ALA. Try to have two remotes, your fork and the upstream ALA repo:
+
+```
+$ git remote -v
+origin  git@github.com:vjrj/ala-install.git (fetch)
+origin  git@github.com:vjrj/ala-install.git (push)
+upstream        git@github.com:AtlasOfLivingAustralia/ala-install.git (fetch)
+upstream        git@github.com:AtlasOfLivingAustralia/ala-install.git (push)
+```
+
+From time to time keep in sync your fork:
+
+```
+$ git fetch --all          # I'm in origin/master and I want to update with upstream
+Fetching upstream
+Fetching origin
+```
+
+and pull/rebase your fork:
+
+```
+$ git pull --rebase upstream master
+From github.com:AtlasOfLivingAustralia/ala-install
+ * branch              master     -> FETCH_HEAD
+Already up to date.
+Current branch master is up to date.
+```
+
+When you want to send a PR:
+
+```
+$ git checkout -b some-new-feature    # I create a local branch to add something
+Switched to a new branch 'some-new-feature'
+```
+Do some fix/enhancement in "whatever" file and commit it:
+
+```
+$ git commit whatever
+$ git push origin some-new-feature
+```
+some this branch is pushed to your remote fork and you can send the PR from the github interface. Verify that the PR only have this whatever change.
+
 ## General ALA development/contribution recommendations
 
 When doing pull requests (PRs):
