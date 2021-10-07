@@ -44,13 +44,9 @@ You should authorized that public key in your server adding it to `/home/your-us
 
 This is like to put the new lock in your chain. 
 
-To do that you can :
-1) Use ssh-cp-id https://explainshell.com/explain?cmd=ssh-copy-id+-i+key.pub to copy the public key to your user/server (recommended):
-```
-ssh-copy-id -i .ssh/my-key jane@1.2.3.4
-```
-(lets say that your user is `jane` and `1.2.3.4` is the IP of your server.
-2) edit manually `.ssh/authorized_keys` accessing by ssh to your user/server:
+To do that you can:
+1. Use `ssh-cp-id` ([more details](https://explainshell.com/explain?cmd=ssh-copy-id+-i+key.pub)) to copy the public key to your user/server (recommended) `ssh-copy-id -i .ssh/my-key jane@1.2.3.4` (lets say that your user is `jane` and `1.2.3.4` is the IP of your server.
+1. or edit manually `.ssh/authorized_keys` accessing by ssh to your user/server (more risky if you don't know well what you are doing):
 ```
 ssh jane@1.2.3.4
 nano .ssh/authorized_keys2 
