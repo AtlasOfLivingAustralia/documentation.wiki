@@ -38,7 +38,7 @@ You can also specify more options for that key:
 ssh-keygen -q -t rsa -b 2048 -f .ssh/my-key
 ```
 
-### Adding your public key to some user/server to authorized
+### Adding your public key to some user/server to authorized it
 
 You should authorized that public key in your server adding it to `/home/your-user/.ssh/authorized_keys`
 
