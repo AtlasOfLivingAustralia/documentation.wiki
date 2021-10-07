@@ -38,6 +38,28 @@ You can also specify more options for that key:
 ssh-keygen -q -t rsa -b 2048 -f .ssh/my-key
 ```
 
+### Adding your public key to some user/server to authorized
+
+You should authorized that public key in your server adding it to `/home/your-user/.ssh/authorized_keys`
+
+This is like to put the new lock in your chain. 
+
+To do that you can :
+1) Use ssh-cp-id https://explainshell.com/explain?cmd=ssh-copy-id+-i+key.pub to copy the public key to your user/server (recommended):
+```
+ssh-copy-id -i .ssh/my-key jane@1.2.3.4
+```
+(lets say that your user is `jane` and `1.2.3.4` is the IP of your server.
+2) edit manually `.ssh/authorized_keys` accessing by ssh to your user/server:
+```
+ssh jane@1.2.3.4
+nano .ssh/authorized_keys2 
+# add there the contents or .ssh/my-key.pub and save the file
+```
+so the next time you access to your server you can use that key instead of the user/server password:
+```
+ssh -i .ssh/my-key jane@1.2.3.4
+```
 ### Public and Private IP Addresses
 
 Not all of our servers are directly connected to the Internet. Our data centers are like an office building in which not all offices have a door to the street, to the outside.
