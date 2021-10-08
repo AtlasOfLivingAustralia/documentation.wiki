@@ -28,3 +28,7 @@ Now you're ready to start the actual installation of the ALA portal.
 
 ## Tested environment
 * Vagrant 1.6.2 + VirtualBox v4.3.12 r93733 + Ansible 1.6.1 on Mac OS X 10.8.5.
+
+## Pipelines requirements
+
+Big datasets, anything over 2 million will be super slow with spark embedded for interpretation so a spark cluster is recommended. ALA itself runs datasets over 300k on the spark cluster. Over 300k it degrades for spark embedded in a non-linear fashion. (source Dave Martin).
