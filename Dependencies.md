@@ -64,7 +64,7 @@ but these are invalid:
 
 This is the alphabetical list of known recommended dependencies:
 
-- ala-install (>= 2.0.3): ansible (2.10.3) [↗](https://github.com/AtlasOfLivingAustralia/ala-install/releases/tag/v2.0.3)
+- ala-install (>= 2.0.3): ansible (2.10.3) [↗](https://github.com/AtlasOfLivingAustralia/ala-install/releases/tag/v2.0.3), ubuntu (>= 18.04)
 - biocache-service (>= 2.5.0): tomcat (>= 9)
 - biocache-service (>= 2.7.0): biocache-store (>= 2.6.1) [↗](https://github.com/AtlasOfLivingAustralia/biocache-service/releases/tag/2.7.0)
 - biocache-store (any): biocache-service (< 3.0.0) 
@@ -74,6 +74,9 @@ This is the alphabetical list of known recommended dependencies:
 - pipelines (any): ala-install (>= 2.1.0) [↗](https://github.com/AtlasOfLivingAustralia/ala-install/releases/tag/v2.1.0)
 - pipelines (any): ala-namematching-service (> 1.0.0) [↗](https://github.com/AtlasOfLivingAustralia/biocache-service/commit/b91602e9d914ceee3ea41ba7656dd1c73e95662a#commitcomment-57637779)
 - spatial-hub (>= 0.3.12): spatial-service (> 0.3.12) [↗](https://github.com/AtlasOfLivingAustralia/spatial-hub/releases/tag/0.3.12)
+- spark (^2.4.5): java (^8)
+- hadoop(^2.8.2): java (^8)
+- solr (^8) + zoekeeper: java (^11)
 - (...)
 
 ### Other dependencies relevant only for the LA Community
