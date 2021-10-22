@@ -76,7 +76,7 @@ This is the alphabetical list of known recommended dependencies:
 - spatial-hub (>= 0.3.12): spatial-service (> 0.3.12) [↗](https://github.com/AtlasOfLivingAustralia/spatial-hub/releases/tag/0.3.12)
 - spark (^2.4.5): java (^8)
 - hadoop(^2.8.2): java (^8)
-- pipelines (any): java (^8)
+- pipelines (any): java (^8) [↗](https://github.com/gbif/pipelines/issues/611)
 - solr (^8) + zookeeper: java (^11)
 - (...)
 
