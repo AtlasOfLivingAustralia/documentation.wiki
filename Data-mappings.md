@@ -1,4 +1,5 @@
 * [Introduction](#introduction)
+* [Overview](#overview)
 * [STEP 1: Find DwC-A Provider Values (institutionCode and collectionCode) in occurrence dataset](#step-1-find-dwc-a-provider-values-institutioncode-and-collectioncode-in-occurrence-dataset)
   * [Option 1: Using a spreadsheet (<em>solution use on GBIF France portal</em>)](#option-1-using-a-spreadsheet-solution-use-on-gbif-france-portal)
   * [Option 2: Using the command line](#option-2-using-the-command-line)
@@ -19,7 +20,13 @@ To form these links we map `institutionCode` and `collectionCode` acronym values
 
 NOTE: Here, we refer to Institutions and Collections collectively as ‘Providers’, which are not the same as and should not be confused with LA ‘dataProviders’.
 
-Overview:
+These links are all optional:
+
+- Some Living Atlases are not using Data Providers 
+- LAs which are largely connecting specimen data, and similarly some Living Atlases which are largely observational aren't using Institutions…
+
+## Overview
+
 1. Create LA Provider Codes from Provider values in incoming DwC-A datasets
 2. Create target LA Providers (Institutions and Collections having UIDs in your LA)
 3. Map incoming Provider Codes to target LA Providers using LA Provider Maps
