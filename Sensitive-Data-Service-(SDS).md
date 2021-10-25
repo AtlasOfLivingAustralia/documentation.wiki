@@ -16,4 +16,4 @@ In biocache config, (eg. /data/biocache/config/biocache-config.properties) set t
 
 `sds.enabled=true`
 
-`sds.url=https://sds.vtatlasoflife.org`
+`sds.url=https://sds.living-atlas.org`
