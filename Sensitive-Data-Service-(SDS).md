@@ -14,5 +14,6 @@ More discussion about SDS is found here: https://confluence.csiro.au/display/CIU
 
 In biocache config, (eg. /data/biocache/config/biocache-config.properties) set these values:
 
-`sds.enabled=true
-sds.url=https://sds.vtatlasoflife.org`
+`sds.enabled=true`
+
+`sds.url=https://sds.vtatlasoflife.org`
