@@ -10,6 +10,4 @@
 
 ### Plugins requirements
 
-Follow the role README:
-https://github.com/AtlasOfLivingAustralia/ala-install/tree/master/ansible/roles/pipelines_jenkins#readme
-to install some jenkins plugins dependencies.
+Follow the role [README](https://github.com/AtlasOfLivingAustralia/ala-install/tree/master/ansible/roles/pipelines_jenkins#readme) to install some jenkins plugins dependencies.
