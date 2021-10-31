@@ -57,3 +57,8 @@ In addition to the core components, the following components can be setup to enh
 * Regions
 * Dashboard
 * Sandbox
+
+### Additional requirements
+
+* [spark](https://spark.apache.org/docs/0.9.1/hardware-provisioning.html)
+* [zookeeper](https://zookeeper.apache.org/doc/r3.3.3/zookeeperAdmin.html#Single+Machine+Requirements)
