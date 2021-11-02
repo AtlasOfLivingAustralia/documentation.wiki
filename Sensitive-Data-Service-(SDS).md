@@ -8,6 +8,8 @@ More discussion about SDS is found here: https://confluence.csiro.au/display/CIU
 
 ## Configure Sensitive Data Service (SDS)
 
+In some installations (ToDo: verify) probably where sds and bioacache are intalled on different servers, sds.spatial.layers must be configured in /data/sds/config/sds-config.properties:
+
 `sds.spatial.layers=cl1,cl2,...,cln` (NOTE: These values must be **Layer IDs**, not Field IDs. Same as Field IDs, Layer IDs need the 'cl' prefix.)
 
 ## Configure Biocache to Invoke the Sensitive Data Service
@@ -18,7 +20,7 @@ In biocache config, (eg. /data/biocache/config/biocache-config.properties) set t
 
 `sds.url=https://sds.living-atlas.org`
 
-In some installations (TODO: verify) probably where sds and biocache reside on the same server or older versions of biocache, sds.spatial.layers must be configured in /data/biocache/config/biocache-config.properties)
+In some installations (TODO: verify) probably where sds and biocache reside on the same server or older versions of biocache, sds.spatial.layers must be configured in /data/biocache/config/biocache-config.properties:
 
 `sds.spatial.layers=cl1,cl2,...,cln` (NOTE: These values must be **Layer IDs**, not Field IDs. Same as Field IDs, Layer IDs need the 'cl' prefix.)
 
