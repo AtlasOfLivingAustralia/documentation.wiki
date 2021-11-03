@@ -35,6 +35,8 @@ Probably ALA uses `biocache` and `biocache/ws/` in different servers (same with 
 
 So we have some Pull Request ([368](https://github.com/AtlasOfLivingAustralia/ala-install/pull/368) and [370](https://github.com/AtlasOfLivingAustralia/ala-install/pull/370)) to `ala-install` to improve both situations with some extra ansible vars.
 
+If you're using CAS, make sure to set `auth_cookie_domain=` to the highest level common part of the domain in your inventory. For example, set it to `la.domain.come` when using `biocache.la.domain.com` and `collections.la.domain.com` ..., but to `domain.com` if using e.g. `la-collection.domain.com` and `la.domain.com/records`.
+
 ## Help!, I don't have access to my Collectory Admin section, e.g. `https://collections.my.site/admin/`
 
 First, check that you have the correct roles assigned to your user, see [User-Roles-and-Services](https://github.com/AtlasOfLivingAustralia/documentation/wiki/User-Roles-and-Services). Adding only the `ADMIN` role is actually not enough to get admin rights to manage the `collectory`.
