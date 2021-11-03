@@ -43,6 +43,8 @@ Some ALA modules are build with maven (like `biocache-store`):
 
 ```bash
 sudo apt install maven
+
+mvn --version
 ```
 
 ## Clone the ALA module you are interested in
@@ -63,6 +65,8 @@ grep grailsVersion gradle.properties
 # Doing this in our cloned module ala-bie shows that nowadays grailsVersion=3.2.11 so:
 
 sdk install grails 3.2.11
+
+grails --version
 ```
 
 ## Basic build
