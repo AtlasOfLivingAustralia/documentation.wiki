@@ -114,7 +114,7 @@ Run Intellij from Ubuntu "Activities" and choose default options, like suggested
 
 In our example, as `ala-bie` is a grails project, check the Intellij documentation about [Creating Grails Application from Existing Code﻿](https://www.jetbrains.com/help/idea/creating-grails-application-from-existing-code.html).
 
-For Maven projects, see IntelliJ documentation about [Importing Maven Project from Existing Code] (https://www.jetbrains.com/help/idea/maven-importing.html). To begin, 'Open' a 'pom.xml' file.
+For Maven projects, see IntelliJ documentation about [Importing Maven Project from Existing Code](https://www.jetbrains.com/help/idea/maven-importing.html). To begin, 'Open' a 'pom.xml' file.
 
 Select "Import project" in main Intellij dialog:
 
