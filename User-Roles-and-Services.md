@@ -33,6 +33,8 @@ Note: When this wiki table is completed, would be great to update the table `use
 
 ## First ROLE_ADMIN user after installing CAS
 
+Note: that these steps were needed prior to [this PR](https://github.com/AtlasOfLivingAustralia/ala-install/pull/460) was merged. So now this is done by the `ala-install`. 
+
 After the first install of CAS you should register a new user using:
 https://auth.example.com/userdetails/registration/createAccount
 If you have used the generator, you can check my-la-cas-inventory.yml file for the mysql root username, and my-la-local-passwords.yml to get the corresponding password. SSH to the server you are running CAS on, and look up your `userid` in mysql `emmet` database:
