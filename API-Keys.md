@@ -44,8 +44,8 @@ You should request and configure (via, for instance, your ansible inventories) s
 - Maxmind (the company providing the geoip database): https://dev.maxmind.com/geoip/geoipupdate/ (`maxmind_account_id` and `maxmind_license_key` ansible variable). You need to create and [account here](https://www.maxmind.com/en/geolite2/signup) and later your license key and also set `geoip_enabled=true` in your inventories to download it.
 - JournalMap (used by spatial-service): https://www.journalmap.org/developer/documentation/1-0 (`journalmap.api_key` variable
 
-If you want to use external authentication via CAS (like Google, Github, Facebook, etc authentication):
-- https://apereo.github.io/cas/5.1.x/installation/OAuth-OpenId-Authentication.html
+#### CAS
+If you want to use external **authentication via CAS** (like Google, Github, Facebook, etc authentication): you will need keys from the providers you want to use. Some examples are in the [[local-extras inventory template|https://github.com/living-atlases/generator-living-atlas/blob/master/generators/app/templates/quick-start-local-extras.ini#L161]]. See also the [[OAuth-OpenId-Authentication Documentation|https://apereo.github.io/cas/5.1.x/installation/OAuth-OpenId-Authentication.html]]. 
 
 ### ALA new keys
 
