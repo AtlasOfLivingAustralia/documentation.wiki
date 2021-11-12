@@ -61,7 +61,7 @@ Sample logs:
 ```
 ## CAS external authentication service keys
 If you want to use external authentication providers (like Google, Github, Facebook), you will need keys from the providers you want to use. Some examples are in the [[local-extras inventory template|https://github.com/living-atlases/generator-living-atlas/blob/master/generators/app/templates/quick-start-local-extras.ini#L161]]. See also the [[OAuth-OpenId-Authentication Documentation|https://apereo.github.io/cas/5.1.x/installation/OAuth-OpenId-Authentication.html]]. 
-Once CAS is running you will also need to enable those providers in cas-management, see [[below|]].
+Once CAS is running you will also need to enable those providers in cas-management, see [[below|https://github.com/AtlasOfLivingAustralia/documentation/wiki/CAS-postinstall-steps#configure-cas-management]].
 
 ## Restart of services after first run
 
