@@ -33,5 +33,8 @@ Postfix:
 Others:
 - `/data/doi-service/logs/doi-service.log`
 - `/var/log/elasticsearch/`
+- `/var/log/zookeeper/zookeeper.log`
+- `/data/spark/logs/`
+- `/data/hadoop/logs/`
 
 TODO: Add info about how to increase logs level
