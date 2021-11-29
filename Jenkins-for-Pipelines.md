@@ -2,7 +2,7 @@
 
 [pipelines playbook](https://github.com/AtlasOfLivingAustralia/ala-install/blob/master/ansible/pipelines.yml) includes a role to install configure and use jenkins for pipelines data processing jobs.
 
-![](img/pipelines-jenkins.png)
+![](img/pipelines-jenkins-2.png)
 
 
 ## Additional steps
