@@ -73,7 +73,7 @@ This is the alphabetical list of known recommended dependencies:
 - pipelines (any): biocache-service (>= 3.0.0)
 - pipelines (any): ala-install (>= 2.1.0) [↗](https://github.com/AtlasOfLivingAustralia/ala-install/releases/tag/v2.1.0)
 - pipelines (any): ala-namematching-service (> 1.0.0) [↗](https://github.com/AtlasOfLivingAustralia/biocache-service/commit/b91602e9d914ceee3ea41ba7656dd1c73e95662a#commitcomment-57637779)
-- pipelines (any) image-service (>= 1.1.0) [↗](https://github.com/AtlasOfLivingAustralia/image-service/releases/tag/1.1.0) 
+- pipelines (any) image-service (>= 1.1.7.1) [↗](https://github.com/AtlasOfLivingAustralia/image-service/releases/tag/1.1.0) 
 - spatial-hub (>= 0.3.12): spatial-service (> 0.3.12) [↗](https://github.com/AtlasOfLivingAustralia/spatial-hub/releases/tag/0.3.12)
 - spark (^2.4.5): java (^8)
 - hadoop(^2.8.2): java (^8)
