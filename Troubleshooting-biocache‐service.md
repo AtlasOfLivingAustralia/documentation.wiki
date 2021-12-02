@@ -1,6 +1,12 @@
 ##  Table of Contents
 
 <!--ts-->
+  * [Intro](#intro)
+  * [is solr running?](#is-solr-running)
+  * [Are the solr cores created?](#are-the-solr-cores-created)
+  * [if you use biocache-store, is cassandra running?](#if-you-use-biocache-store-is-cassandra-running)
+  * [Other services that biocache-service needs](#other-services-that-biocache-service-needs)
+  * [Start order](#start-order)
 <!--te-->
 
 ## Intro
