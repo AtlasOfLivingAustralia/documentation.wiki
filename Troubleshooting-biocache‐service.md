@@ -16,9 +16,9 @@ This wiki page tries to help you to fix this startup error with different checks
 
 ## is solr running? 
 
-In this example of commands, solr is installed in ala-install-test-2 and biocache-service in ala-install-test-1.
+In this example of commands, `solr` is installed in `ala-install-test-2` and `biocache-service` in `ala-install-test-1`.
 
-Check the solr service status, it should look like:
+Check the `solr` service status, it should look like:
 
 ```
 root@ala-install-test-2:~# service solr status
@@ -49,7 +49,7 @@ COMMAND   PID USER   FD   TYPE    DEVICE SIZE/OFF NODE NAME
 java    29838 solr  137u  IPv6 757352331      0t0  TCP ala-install-test-2:8983 (LISTEN
 ```
 
-If **not**, check the memory of the VM and the [logs](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Logs-location) to verify why solr is not running.
+If **not**, check the memory of the VM and the [logs](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Logs-location) to verify why `solr` is not running.
 
 If it's running, check if is accessible from the `biocache-service` VM (in our example `ala-install-test-1`):
 
@@ -83,11 +83,11 @@ root@ala-install-test-1:~# getent ahosts index-es.l-a.site
 10.10.10.152    DGRAM  
 10.10.10.152    RAW    
 ```
-and if you have some firewall between the VMs allow the traffic for solr (8983/tcp) and/or zookeeper (2181/tcp).
+and if you have some firewall between the VMs allow the traffic for `solr` (`8983/tcp`) and/or `zookeeper` (`2181/tcp`).
 
-## Were the solr cores created?
+## Are the solr cores created?
 
-You have to verify that the solr cores were created by `ala-install`:
+You have to verify that the `solr` cores were created by `ala-install`:
 ```
 root@ala-install-test-2:~# ls -l /data/solr/data/
 total 20
@@ -97,11 +97,11 @@ drwxr-xr-x 4 solr solr 4096 Dec  2 10:53 biocache
 -rw-r----- 1 solr solr 2180 Dec  2 10:51 solr.xml
 -rw-r----- 1 solr solr  975 Dec  2 10:51 zoo.cfg
 ```
-You can verify the cores in the solr interface using the solr admin interface that [should be protected](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Secure-your-LA-infrastructure#protect-you-solr-admin-interface).
+You can verify the cores in the `solr` interface using the `solr` admin interface that [should be protected](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Secure-your-LA-infrastructure#protect-you-solr-admin-interface).
 
 ## if you use biocache-store, is cassandra running?
 
-You should check similar things with cassandra, in our example is running in `ala-install-test-3`:
+You should check similar things with `cassandra`, in our example is running in `ala-install-test-3`:
 
 ```
 root@ala-install-test-3:~# service cassandra status
@@ -146,54 +146,54 @@ If not, check again dns resolution and firewall rules to allow this tcp traffic.
 
 ## Other services that biocache-service needs
 
-Let's check is a quick way if other services more than solr and cassandra are up an reacheable:
+Let's check is a quick way if other services more than `solr` and `cassandra` are up an reacheable:
 
 ```
 root@ala-install-test-1:~# for i in $(grep https /data/biocache/config/biocache-config.properties  | cut -d "=" -f 2 | grep -v zip | sort | uniq) ; do echo; echo $i ----; curl --write-out '%{http_code}' --silent --output /dev/null $i; done
 
-https://auth-es.l-a.site/userdetails ----
+https://auth.l-a.site/userdetails ----
 302
 https://auth.ala.org.au/apikey/ws/check?apikey ----
 200
-https://colecciones-es.l-a.site/ws ----
+https://collections.l-a.site/ws ----
 200
-https://colecciones-es.l-a.site/ws/citations ----
+https://collections.l-a.site/ws/citations ----
 200
-https://colecciones-es.l-a.site/ws/collection ----
+https://collections.l-a.site/ws/collection ----
 200
 https://dataquality.ala.org.au/ ----
 000
-https://doi-es.l-a.site ----
+https://doi.l-a.site ----
 200
-https://doi-es.l-a.site/api/ ----
+https://doi.l-a.site/api/ ----
 302
-https://doi-es.l-a.site/doi/ ----
+https://doi.l-a.site/doi/ ----
 200
-https://doi-es.l-a.site/myDownloads ----
+https://doi.l-a.site/myDownloads ----
 302
-https://espacial-es.l-a.site/geoserver ----
+https://spatial.l-a.site/geoserver ----
 302
-https://espacial-es.l-a.site/ws ----
+https://spatial.l-a.site/ws ----
 302
-https://espacial-es.l-a.site/ws/fields ----
+https://spatial.l-a.site/ws/fields ----
 200
-https://especies-ws-es.l-a.site ----
+https://species-ws.l-a.site ----
 200
-https://imagenes-es.l-a.site ----
+https://images.l-a.site ----
 200
-https://listas-es.l-a.site ----
+https://lists.l-a.site ----
 302
-https://logger-es.l-a.site/service/logger/ ----
+https://logger.l-a.site/service/logger/ ----
 200
-https://registros-es.l-a.site ----
+https://records.l-a.site ----
 200
-https://registros-es.l-a.site/download/doi?doi ----
+https://records.l-a.site/download/doi?doi ----
 302
-https://registros-ws-es.l-a.site ----
+https://records-ws.l-a.site ----
 200
-https://registros-ws-es.l-a.site/biocache-download ----
+https://records-ws.l-a.site/biocache-download ----
 301
-https://registros-ws-es.l-a.site/biocache-media/ ----
+https://records-ws.l-a.site/biocache-media/ ----
 404
 ```
 
