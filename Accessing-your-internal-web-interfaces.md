@@ -1,8 +1,8 @@
 ## Introduction
 
-Many times you have to access to some web interface of a internal server in your portal, to a port that is nor public for security reasons, like the solr admin interface.
+Many times you have to access to some web interface of a internal server in your portal, to a port that is nor public for security reasons, like the [solr admin interface](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Secure-your-LA-infrastructure#protect-you-solr-admin-interface).
 
-You can use ssh port redirection but if you have to access to many other ports or to many other software (jenkins, spark, hadoop) is better to use other approach (like add some auth proxy vhost in your frontend to access to these interfaces). In this page we'll show you how to use a socks proxy in a GNU/Linux environment and [similar tanks manufacters](https://steve-parker.org/articles/others/stephenson/mgbs.shtml), but you can do something equivalent for Windows/Mac.
+You can use ssh port redirection but if you have to access to many other ports or to many other software (jenkins, spark, hadoop) is better to use other approach (like add some auth proxy vhost in your frontend to access to these interfaces). In this page we'll show you how to use a socks proxy in a GNU/Linux environment and [similar free sophisticated tanks](https://steve-parker.org/articles/others/stephenson/mgbs.shtml), but you can do something equivalent in Windows or Mac.
 
 ## Install `autossh`
 ```
@@ -16,7 +16,9 @@ Create some script like:
 autossh -f -M 0 -o "ServerAliveInterval 10" -o "ServerAliveCountMax 3" -D localhost:8765 -N ubuntu@your-portal-gateway
 ```
 
-and execute it. This configure a `socks` ssh proxy in your local port 8765. Using this proxy in a browser will redirect all your web petitions as they were accessing from `your-portal-gateway`. `autossh` maintains that socks proxy open.
+and execute it. Let's say that `ssh ubuntu@your-portal-gateway` is how access to your portal gateway.
+
+This configure a `socks` ssh proxy in your local port 8765. Using this proxy in a browser will redirect all your web petitions as they were accessing from `your-portal-gateway`. `autossh` maintains that socks proxy open.
 
 ## Install a proxy extension in your browser
 
