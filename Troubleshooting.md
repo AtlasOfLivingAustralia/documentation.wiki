@@ -412,6 +412,8 @@ Connection to index.l-a.site 8983 port [tcp/*] succeeded!
 ```
 Take into account also that `cassandra` can be more slow starting up that tomcat `biocache-service`, so this can happen if you start your different servers at the same time and `biocache-service` starts before your `cassandra`.
 
+Here you can read more info about [how to troubleshoot this biocache-service issue](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Troubleshooting-biocache%E2%80%90service).
+
 ### Sampling
 
 #### You get `java.util.NoSuchElementException: None.get` when sampling
