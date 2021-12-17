@@ -30,4 +30,8 @@ Now we'll configure the extension to automatic use the socks ssh proxy for some 
 
 ![](/AtlasOfLivingAustralia/documentation/wiki/img/2021-09-17-09-06-09-SwitchyOmega-2.png)
 
+With this you can access to these internal interfaces using your proxy and not for the rest of webs.
+
 ![](/AtlasOfLivingAustralia/documentation/wiki/img/2021-09-17-09-06-09-Proxy-1.png)
+
+![](/AtlasOfLivingAustralia/documentation/wiki/img/2021-09-17-09-06-09-Proxy-2.png)
