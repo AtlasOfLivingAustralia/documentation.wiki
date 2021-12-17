@@ -2,7 +2,7 @@
 
 Many times you have to access to some web interface of a internal server in your portal, to a port that is nor public for security reasons, like the [solr admin interface](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Secure-your-LA-infrastructure#protect-you-solr-admin-interface).
 
-You can use ssh port redirection but if you have to access to many other ports or to many other software (jenkins, spark, hadoop) is better to use other approach (like add some auth proxy vhost in your frontend to access to these interfaces). In this page we'll show you how to use a socks proxy in a GNU/Linux environment and [similar free sophisticated tanks](https://steve-parker.org/articles/others/stephenson/mgbs.shtml), but you can do something equivalent in Windows or Mac.
+You can use ssh port redirection but if you have to access to many other ports or to many other software (jenkins, spark, hadoop) is better to use other approach (like add some auth proxy vhost in your frontend to access to these interfaces). In this page we'll show you how to use a socks proxy in a GNU/Linux environment or [similar free sophisticated tanks](https://steve-parker.org/articles/others/stephenson/mgbs.shtml), but you can do something equivalent in Windows or Mac.
 
 ## Install `autossh`
 ```
