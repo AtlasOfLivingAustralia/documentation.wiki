@@ -16,7 +16,7 @@ Create some script like:
 autossh -f -M 0 -o "ServerAliveInterval 10" -o "ServerAliveCountMax 3" -D localhost:8765 -N ubuntu@your-portal-gateway
 ```
 
-to configure a `socks` proxy in your local port 8765. Using this proxy in a browser will redirect all your web petitions as they were accessing from `your-portal-gateway`. `autossh` maintains that socks proxy open.
+and execute it. This configure a `socks` ssh proxy in your local port 8765. Using this proxy in a browser will redirect all your web petitions as they were accessing from `your-portal-gateway`. `autossh` maintains that socks proxy open.
 
 ## Install a proxy extension in your browser
 
