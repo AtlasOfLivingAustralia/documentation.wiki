@@ -41,6 +41,10 @@ If you don't need a complicated firewall configuration you can use this [ansible
 
 ## Protect you SOLR admin interface
 
+### Access to the SOLR admin interface using SOCKs
+
+You can configure a [ssh socks proxy to access your solr admin interface](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Accessing-your-internal-web-interfaces)
+
 ### ssh port redirection
 
 When you need to access to the `solr` admin interface (or similarly to `mongo` `mysql` or `postgresql` ports) from your computer, you can temporarily use ssh port redirection with something like:
