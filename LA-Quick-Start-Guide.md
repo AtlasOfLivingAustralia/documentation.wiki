@@ -24,7 +24,7 @@
    * [Configure the Spatial Portal](#configure-the-spatial-portal)
    * [Build a name index](#build-a-name-index)
    * [Configure some Species pages and species level traits](#configure-some-species-pages-and-species-level-traits)
-   * [(Optionally) Configure your SDS service](#optionally-configure-your-sds-service)
+   * [Configure your SDS service](#configure-your-sds-service)
 * [Any problem?](#any-problem)
    * [Other useful links](#other-useful-links)
 
@@ -218,7 +218,7 @@ Also probably you should [[configure your species subgroups]].
 
 As a last step for a basic LA usage you can [[configure some Species pages and species level traits|Species-pages-and-species-level-traits]].
 
-### (Optionally) Configure your SDS service
+### Configure your SDS service
 
 If you have installed the Sensitive Data Service [[configure it|Sensitive-Data-Service-(SDS)]].
 
