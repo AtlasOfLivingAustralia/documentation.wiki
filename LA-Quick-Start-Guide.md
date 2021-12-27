@@ -217,6 +217,10 @@ Also probably you should [[configure your species subgroups]].
 
 As a last step for a basic LA usage you can [[configure some Species pages and species level traits|Species-pages-and-species-level-traits]].
 
+### (Optionally) Configure your SDS service
+
+If you have installed the Sensitive Data Service [[configure it|Sensitive-Data-Service-(SDS)]].
+
 ## Any problem?
 
 Have a look to our [[troubleshooting]] page, our [[FAQ]] and if it's not enough, try to [[search for support|LA-Netiquette.-Asking-the-smart-way]].
