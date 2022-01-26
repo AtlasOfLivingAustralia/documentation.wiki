@@ -27,8 +27,8 @@ From [time](https://github.com/AtlasOfLivingAustralia/ala-install/commit/127f0d9
 
 ## Migration notes
 
-- https://github.com/AtlasOfLivingAustralia/documentation/wiki/Image-Service-migration
-- https://github.com/AtlasOfLivingAustralia/documentation/wiki/Logger-Service-migration
+- [[image-service migration|Image-Service-migration]]
+- [[logger-Service migration|Logger-Service-migration]]
 
 ## And remember
 
