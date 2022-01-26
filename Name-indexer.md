@@ -43,6 +43,8 @@ Now, to create a name index, for instance:
 
 Notice that here the 'dwca-col-mammals' is a directory extracted from dwca-col-mammals.zip. If you are working on your own checklist in DwC-A format, make sure you extract it before fire the nameindexer. Do `$ nameindexer -help` for more information.
 
+## Nameindex test search 
+
 Test search to see if the name index has been built successfully:
 
     $ sudo nameindexer -testSearch "Macropus rufus"
