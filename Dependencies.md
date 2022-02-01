@@ -79,8 +79,8 @@ This is the alphabetical list of known recommended dependencies:
 - hadoop(^2.8.2): java (^8)
 - pipelines (any): java (^8) [↗](https://github.com/gbif/pipelines/issues/611)
 - solr (^8) + zookeeper: java (^11) both
-- ala-namematching-service (>= 0.4.0): lucene 8 indexes
-- ala-namematching-service (< 0.4.0): lucene 6 indexes
+- ala-namematching-service (with ala-name-matching >= 0.4.0): lucene 8 indexes
+- ala-namematching-service (with ala-name-matching < 0.4.0): lucene 6 indexes
 - ala-sensitive-data-service: lucene 6 indexes
 - bie-index: nameindex (lucene 6 indexes)
 - species-list (< 4.0): nameindex (lucene 6 indexes)
