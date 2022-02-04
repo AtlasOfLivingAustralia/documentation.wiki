@@ -437,7 +437,7 @@ identifyarecord` is configured correctly:
 
 #### Wrong number of records in collections after ingestion
 
-This is usually a [[mapping issue|Data-mappings]]. But sometimes if numbers don't match can be a wrong data. For instance after renaming some faulty `occurrences.txt to `occurrences.csv` and loading it with `libreoffice` we see:
+This is usually a [[mapping issue|Data-mappings]]. But sometimes if numbers don't match can be an incorrect tabulated data. For instance after renaming some faulty `occurrences.txt` to `occurrences.csv` and loading it with `libreoffice` we see:
 
 ![](/AtlasOfLivingAustralia/documentation/wiki/img/wrong-occurrences.png)
 
