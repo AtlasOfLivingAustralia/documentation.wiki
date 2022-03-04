@@ -32,10 +32,21 @@ In some installations (TODO: verify) probably where sds and biocache reside on t
 
 `sds.spatial.layers=cl1,cl2,...,cln` (NOTE: These values must be **Layer IDs**, not Field IDs. Same as Field IDs, Layer IDs need the 'cl' prefix.)
 
+## Configure the zones
+
+Provide a custom zone files (see the [default one](https://github.com/AtlasOfLivingAustralia/ala-install/blob/master/ansible/roles/sds/files/sensitivity-zones.xml)) in your inventories:
+
+```
+sensitivity_zones_file = "{{ inventory_dir }}/files/custom-sensitivity-zones.xml"
+```
+
+Be careful of [this issue](https://github.com/AtlasOfLivingAustralia/sds/issues/35).
+
 ## Some sds services
 
 - https://sds.ala.org.au/
 - https://sds.biodiversityatlas.at/
 - https://sds.biodiversitydata.se/
 - https://sds.gbif.es/
+- https://sds.nbnatlas.org/
 - https://sds.vtatlasoflife.org/
