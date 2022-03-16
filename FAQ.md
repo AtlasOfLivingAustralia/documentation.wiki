@@ -22,10 +22,10 @@ With more samples:
 1. `https://biocache.l-a.site/` and `https://biocache-ws.l-a.site/` (for the biocache webservices)
 1. or `https://biocache.l-a.site/ and https://biocache.l-a.site/ws/` or even `https://l-a.site/biocache/` and `https://l-a.site/biocache/ws/`
 
-However, nowadays both options have some minor issue that we are trying to solve:
+The subdomains method tends to be better supported generally. Probably because ALA uses this method mostly. However, nowadays both options have some minor issue that we are trying to solve:
 1. if you use always subdomains for every LA module, you'll have to pay attention to the [[CORS configuration]]
 1. when you use  `/paths/` and you install several LA modules in the same server with the same hostname via `ansible`, the `nginx_vhost` role, it will overwrite previous vhosts configurations that use the same hostname.
-See [ala-install#256](https://github.com/AtlasOfLivingAustralia/ala-install/issues/256).
+See [ala-install#256](https://github.com/AtlasOfLivingAustralia/ala-install/issues/256). Also at quite some places default config assumes subdomains and you might have to dig around and manually configure more.  
 
 In other words, if you deploy `https://biocache.l-a.site/` and later `https://biocache.l-a.site/ws/` in the same server, at the end `ningx_vhost` ansible role will only configure the last one (because the first is overwritten). After [PR368](https://github.com/AtlasOfLivingAustralia/ala-install/pull/368) you can workaround this setting the new variable `vhost_with_appname_conf` to `true`.
 
