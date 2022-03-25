@@ -157,6 +157,17 @@ For instance, in case of German we have:
 
 This is important also because there are [some references to the national node in the translations](https://github.com/AtlasOfLivingAustralia/bie-plugin/blob/e02b359066123de4b0bd1bfc34a1057e5124034a/grails-app/i18n/messages_es.properties#L2) that you should adapt. We are trying to remove this references from the translations and move them to the configurations.
 
+### Addapt some extra configurations
+
+#### Charts
+
+You can edit the charts configuration to adapt for your needs (like translate to your main language or add/remove values). Find the configurations in:
+
+- `/data/ala-collectory/config/charts.json`
+- or `/data/collectory/config/charts.json`
+- `/data/ala-hub/config/charts.json`
+- `/data/ala-bie/config/charts.json`
+
 ## Usage of your LA modules
 
 ### Urls of your LA node
