@@ -19,3 +19,20 @@ Follow the role [README](https://github.com/AtlasOfLivingAustralia/ala-install/t
 
 (...)
 
+## Script approvals
+
+Some of these preconfigured jobs will need some extra script approval during their first Run:
+
+Navigate to jenkins > Manage jenkins > In-process Script Approval
+
+![](img/pipelines-jenkins-3a-approval.png)
+
+![](img/pipelines-jenkins-3-approval.png)
+
+![](img/pipelines-jenkins-4-approval.png)
+
+## Verify master label
+
+![](img/pipelines-jenkins-5-labels.png)
+
+Navigate to jenkins > Manage jenkins > Configure > Labels and verify that your jenkins has a correct Label that match your spark and pipelines node name
