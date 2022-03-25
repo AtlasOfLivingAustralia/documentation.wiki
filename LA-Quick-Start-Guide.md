@@ -15,6 +15,8 @@
    * [Configure properly sending mails](#configure-properly-sending-mails)
    * [Backup of your platform and version control of your configurations](#backup-of-your-platform-and-version-control-of-your-configurations)
    * [Localize the software to your local language/s](#localize-the-software-to-your-local-languages)
+   * [Adapt some extra configurations](#adapt-some-extra-configurations)
+* [Charts](#charts)
 * [Usage of your LA modules](#usage-of-your-la-modules)
    * [Urls of your LA node](#urls-of-your-la-node)
    * [Layers of your Spatial service](#layers-of-your-spatial-service)
