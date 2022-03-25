@@ -170,6 +170,8 @@ You can edit the charts configuration to adapt for your needs (like translate to
 - `/data/ala-hub/config/charts.json`
 - `/data/ala-bie/config/charts.json`
 
+More [info](https://github.com/AtlasOfLivingAustralia/ala-charts-plugin/).
+
 ## Usage of your LA modules
 
 ### Urls of your LA node
