@@ -8,7 +8,7 @@ In this page we document how to:
 
 1. Using a browser go to your: [http://spatial.l-a.site/ws](http://spatial.l-a.site/ws)
 2. Upload shapefile (SHP) in zip file using the “Manage layer uploads”. Your shapefile should be zipped and contain at least `SHP`, `DBF`, `PRJ` and `SHX` files with a `ISO-8859-1` DBF charset (you can convert DBF charset [using libreoffice calc](https://gis.stackexchange.com/a/3663)), [more info](https://github.com/AtlasOfLivingAustralia/spatial-service/issues/142#issuecomment-571796518) about this charset issue and future support of other charsets. Verify that the DBF have some field with unique values (and if not, add it with QGis or similar). You can download an example shapefile [here](https://spatial.ala.org.au/ws/layers/view/more/a2000_global) or [here](https://drive.google.com/open?id=1PEZbm03yWBeC-PRzhKJYaAACXGz-Sf79). Also a `WGS84` `CSR` is highly recommended.
-3. Create the “Layer” using the UI
+3. Wait until the upload is complete, create the “Layer” using the UI, and once the layer is loaded, continue with the next steps (verify the jobs in `/ws/` > `Background tasks`. 
 4. View the `DBF` fields of the Shapefile by clicking on the map (this requires the `PRJ` file to included) - view the layers and click “edit layer”
 5. Define one or “Fields” for your layer. These are the properties used in sampling. Make sure to:
     1. Select a sensible field from the layer. For this you use `libreoffice calc` to open the DBF and see the fields aka column names and values, so you can choose something like a region or country name, as is what name the user will see in each region of the layer. You can also use `qgis` and select some region to see the properties (field names and values).
