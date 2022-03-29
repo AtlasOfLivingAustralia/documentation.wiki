@@ -172,6 +172,19 @@ You can edit the charts configuration to adapt for your needs (like translate to
 
 More [info](https://github.com/AtlasOfLivingAustralia/ala-charts-plugin/).
 
+#### GBIF Account in collectory
+
+In order to use the GBIF API in the collectory (useful tu use the [repatriation tools](https://github.com/AtlasOfLivingAustralia/collectory-plugin/pull/185),...) configure an user/password in you inventories and reconfigure your collectory.
+
+```
+[collectory:vars]
+gbif_api_user = your-gbif-user
+gbif_api_password = your-gbif-password
+gbif_registration_enabled = true
+gbif_use_doi = true
+gbif_registration_dry_run = false
+```
+
 ## Usage of your LA modules
 
 ### Urls of your LA node
