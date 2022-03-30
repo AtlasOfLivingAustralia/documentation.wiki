@@ -49,7 +49,7 @@ It's quite common to rerun `ansible` with `ala-install` from time to time, for i
 
 In general you repeat the same tasks. If you changed some variable in your inventories, it will reconfigure your service using it. If you update `ala-install` you will use new versions and/or configuration variables.
 
-The only exception are probably `solr`, `cassandra` (this is `biocache backend`) and `nameindex`:
+The only exception are probably `solr`, `cassandra` (this is `biocache backend`), `geoserver`, and `nameindex`:
 - `solr`: because `ala-install` tries to create the cores and fails. Use `--skip` (see below)
 - `cassandra`:  because recently old versions [removed the cassandra data](https://github.com/AtlasOfLivingAustralia/ala-install/pull/385) so it's better to skip if you already ingested data (this is done because if you have a cluster, you have to start from zero in [new cassandra nodes](https://docs.datastax.com/en/ddac/doc/datastax_enterprise/production/DDACsingleDCperWorkloadType.html)). It's safe to rerun it if you are using a recent version of ala-install.
 - `nameindex`: you repeat the same task (download, unzip, backup previous `namedindex`) and at the end you are out of disk because `/data/lucene` is full of `nameindex` copies.
