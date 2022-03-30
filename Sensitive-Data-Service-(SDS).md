@@ -14,7 +14,7 @@ As described in the [SDS service README (lists section)](https://github.com/Atla
 
 ## Configure Sensitive Data Service (SDS)
 
-Also following the [SDS service README (SDS section)](https://github.com/AtlasOfLivingAustralia/sds/#list-tool-requirements), you should configure your regions zones, categories, editing the xml files in `/data/sds`.
+Also following the [SDS service README (SDS section)](https://github.com/AtlasOfLivingAustralia/sds/#list-tool-requirements), you should configure your regions zones, categories, editing the xml files in `/data/sds`. Be careful using latin1 characters in the ids of the zones file.
  
 In some installations (ToDo: verify) probably where sds and bioacache are installed on different servers, sds.spatial.layers must be configured in /data/sds/config/sds-config.properties:
 
