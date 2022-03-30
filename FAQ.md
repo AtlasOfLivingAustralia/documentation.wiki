@@ -53,8 +53,9 @@ The only exception are probably `solr`, `cassandra` (this is `biocache backend`)
 - `solr`: because `ala-install` tries to create the cores and fails. Use `--skip` (see below)
 - `cassandra`:  because recently old versions [removed the cassandra data](https://github.com/AtlasOfLivingAustralia/ala-install/pull/385) so it's better to skip if you already ingested data (this is done because if you have a cluster, you have to start from zero in [new cassandra nodes](https://docs.datastax.com/en/ddac/doc/datastax_enterprise/production/DDACsingleDCperWorkloadType.html)). It's safe to rerun it if you are using a recent version of ala-install.
 - `nameindex`: you repeat the same task (download, unzip, backup previous `namedindex`) and at the end you are out of disk because `/data/lucene` is full of `nameindex` copies.
+- `geoserver` (in `spatial`): password is not set correctly on reinstall , causing geoserver not to start up, see [issue 556](https://github.com/AtlasOfLivingAustralia/ala-install/issues/556). Workaround in this case in new LA portals is to remove `/data/geoserver`. 
 
-So better `--skip nameindex,solr7_create_cores,cassandra` if you are using `ansible-playbook` or `--skip=nameindex,solr7_create_cores,cassandra` if you are using the LA generator `ansiblew` wrapper.
+So better `--skip nameindex,solr7_create_cores,cassandra,geoserver` if you are using `ansible-playbook` or `--skip=nameindex,solr7_create_cores,cassandra,geoserver` if you are using the LA generator `ansiblew` wrapper.
 
 Also you can use `--tags properties` with `ansible-playbook` (or `-p` with `ansiblew` wrapper) if you only want to propagate new properties variable changes. This will not work with `CAS` and `Spatial` because the way these playbooks are written including roles, see [tag inheritance](https://docs.ansible.com/ansible/2.6/user_guide/playbooks_tags.html#tag-inheritance).
 
