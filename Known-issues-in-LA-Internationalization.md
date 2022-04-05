@@ -20,8 +20,7 @@ Many of these i18n functionalities are not necessary per se for ALA node so PRs 
 
 ## bie-index issues
 
-- [ ] 
-![image](https://user-images.githubusercontent.com/180085/161718195-814b1e27-67cb-40ad-99f2-dfecdd83be62.png)
+- [ ] ![image](https://user-images.githubusercontent.com/180085/161718195-814b1e27-67cb-40ad-99f2-dfecdd83be62.png)
 [source:](
 https://github.com/AtlasOfLivingAustralia/bie-index/blob/e9e6685c6902ee3f4cf5f3b1a2aee87edd691e64/grails-app/services/au/org/ala/bie/SearchService.groovy#L129)
 
