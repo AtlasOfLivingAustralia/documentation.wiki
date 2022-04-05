@@ -5,10 +5,25 @@ More that the level of internationalization of each LA module code, this is a li
 * There are some `UTF-8` encoding issues in mysql databases (in CAS and specieslists). For new developments this should be fixed thanks to this [PR](https://github.com/AtlasOfLivingAustralia/ala-install/pull/362), but if you deployed your mysql DBs previously to this PR you can be affected.
 * ~There are several tasks to improve the internationalization of ALA. For instance the use of the [ala-i18n debian package](https://github.com/living-atlases/ala-i18n) and  this [related PRs](https://github.com/search?q=is%3Apr+author%3Avjrj+org%3AAtlasOfLivingAustralia+ala-i18n&type=Issues). 
 As soon as these PRs are merged, released and deployed the internationalization of ALA to new languages or of ALA will be quite straightforward and automatized.~
-* It seems that [all properties should be in ISO-8859-1](https://stackoverflow.com/questions/4659929/how-to-use-utf-8-in-resource-properties-with-resourcebundle/4660058#4660058) with [java < 9](https://stackoverflow.com/a/34268213/642847). This affects to i18n properties but also to properties configs. So `/data/*/config/*properties` should be `iso-8859-1` if, for instance, your Organization Name has non latin characters. See [this PR](https://github.com/AtlasOfLivingAustralia/ala-install/pull/382).
-* The message `of the collection` in collectory i18n messages, as Wouter Koch mentions in crowdin: "Combining partial sentences like this one is not going to generate grammatically correct sentences in all languages...". We should refactor this code.
+* ~It seems that [all properties should be in ISO-8859-1](https://stackoverflow.com/questions/4659929/how-to-use-utf-8-in-resource-properties-with-resourcebundle/4660058#4660058) with [java < 9](https://stackoverflow.com/a/34268213/642847). This affects to i18n properties but also to properties configs. So `/data/*/config/*properties` should be `iso-8859-1` if, for instance, your Organization Name has non latin characters. See [this PR](https://github.com/AtlasOfLivingAustralia/ala-install/pull/382).~
 
 Many of these i18n functionalities are not necessary per se for ALA node so PRs and translations from other countries with these necessities are welcome.
+
+## Current collectory i18n issues
+
+- [ ] The message `of the collection` in collectory i18n messages, as Wouter Koch mentions in crowdin: "Combining partial sentences like this one is not going to generate grammatically correct sentences in all languages...". We should refactor [this code](https://github.com/AtlasOfLivingAustralia/collectory/blob/ea44f6217cbf94df6f052daf2eec37efdc309bae/grails-app/views/public/showCollection.gsp#L119), adding `{0}` args.
+
+## Current ala-hub / biocache / records i18n issues
+
+- [ ] ![image](https://user-images.githubusercontent.com/180085/161717274-7e8e9648-3970-44dc-9dd1-60f3a187f927.png)
+[url:](https://registros.gbif.es/occurrences/search?q=taxa%3A%22ilex%22&lang=es&disableQualityFilter=occurrence-status&fq=-occurrence_status%3Aabsent&disableQualityFilter=dates-post-1700&fq=-year%3A%5B*+TO+1700%5D#tab_mapView) 
+
+## bie-index issues
+
+- [ ] 
+![image](https://user-images.githubusercontent.com/180085/161718195-814b1e27-67cb-40ad-99f2-dfecdd83be62.png)
+[source:](
+https://github.com/AtlasOfLivingAustralia/bie-index/blob/e9e6685c6902ee3f4cf5f3b1a2aee87edd691e64/grails-app/services/au/org/ala/bie/SearchService.groovy#L129)
 
 ## ALA or Australia occurrences in messages
 
