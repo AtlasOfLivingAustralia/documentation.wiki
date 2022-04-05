@@ -16,12 +16,12 @@ Many of these i18n functionalities are not necessary per se for ALA node so PRs 
 ## Current ala-hub / biocache / records i18n issues
 
 - [ ] ![image](https://user-images.githubusercontent.com/180085/161717274-7e8e9648-3970-44dc-9dd1-60f3a187f927.png)
-[url:](https://registros.gbif.es/occurrences/search?q=taxa%3A%22ilex%22&lang=es&disableQualityFilter=occurrence-status&fq=-occurrence_status%3Aabsent&disableQualityFilter=dates-post-1700&fq=-year%3A%5B*+TO+1700%5D#tab_mapView) 
+[url](https://registros.gbif.es/occurrences/search?q=taxa%3A%22ilex%22&lang=es&disableQualityFilter=occurrence-status&fq=-occurrence_status%3Aabsent&disableQualityFilter=dates-post-1700&fq=-year%3A%5B*+TO+1700%5D#tab_mapView) 
 
-## bie-index issues
+## Current bie-index issues
 
 - [ ] ![image](https://user-images.githubusercontent.com/180085/161718195-814b1e27-67cb-40ad-99f2-dfecdd83be62.png)
-[source:](
+[source](
 https://github.com/AtlasOfLivingAustralia/bie-index/blob/e9e6685c6902ee3f4cf5f3b1a2aee87edd691e64/grails-app/services/au/org/ala/bie/SearchService.groovy#L129)
 
 ## ALA or Australia occurrences in messages
