@@ -42,9 +42,11 @@ You should request and configure (via, for instance, your ansible inventories) s
 - Trove API Key (used by species): https://help.nla.gov.au/trove/building-with-trove/api (`trove_api_key` ansible variable)
 - BHL API key (used also by species): https://www.biodiversitylibrary.org/getapikey.aspx (`bhl_api_key` variable)
 - Maxmind (the company providing the geoip database): https://dev.maxmind.com/geoip/geoipupdate/ (`maxmind_account_id` and `maxmind_license_key` ansible variable). You need to create and [account here](https://www.maxmind.com/en/geolite2/signup) and later your license key and also set `geoip_enabled=true` in your inventories to download it.
-- JournalMap (used by spatial-service): https://www.journalmap.org/developer/documentation/1-0 (`journalmap.api_key` variable
+- JournalMap (used by spatial-service): https://www.journalmap.org/developer/documentation/1-0 (`journalmap.api_key` variable)
+- Scistarter (used by ecodata): https://scistarter.org/API (`scistarter_api_key` variable)
 
 #### CAS
+
 If you want to use external **authentication via CAS** (like Google, Github, Facebook, etc authentication): you will need keys from the providers you want to use. Some examples are in the [[local-extras inventory template|https://github.com/living-atlases/generator-living-atlas/blob/master/generators/app/templates/quick-start-local-extras.ini#L161]]. See also the [[OAuth-OpenId-Authentication Documentation|https://apereo.github.io/cas/5.1.x/installation/OAuth-OpenId-Authentication.html]]. 
 
 ### ALA new keys
