@@ -4,6 +4,7 @@ Although sometimes outdated, here you have some documentation resources related 
 * https://github.com/AtlasOfLivingAustralia/volunteer-portal/wiki/Setting-up-a-dev-environment
 * [Alerts service local development environment](https://github.com/AtlasOfLivingAustralia/alerts#dev-environment-set-up)
 * [Biocache service local development environment](https://github.com/AtlasOfLivingAustralia/biocache-service/wiki)
+* [Biocollect development environment setup](https://github.com/AtlasOfLivingAustralia/biocollect/blob/develop/setup.md)
 
 ## Main ALA repositories
 
