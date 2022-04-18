@@ -50,6 +50,7 @@ Anyway, the use of sentry is optional, so if `grails.plugin.sentry.dsn` is not c
 
 ### header/footer branding integration
 
+- https://github.com/GBIFes/gbifes-branding-es6/blob/master/app/js/sentry.js
 - https://docs.sentry.io/platforms/javascript/
 
 ### Other integrations 
