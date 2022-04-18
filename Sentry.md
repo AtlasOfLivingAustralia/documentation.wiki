@@ -6,11 +6,11 @@ sentry can be easily integrated with github to create or link to issues. But it 
 
 A typical summary of errors (in this case js errors):
 
-![img/sentry-1.png]
+![sentry error list](img/sentry-1.png)
 
 And some js error (5 similar events in 3 users):
 
-![img/sentry-1.png]
+![setry error](img/sentry-1.png)
 
 In the LA software ecosystem, can be used via a grails plugin for server side exceptions, and via a js sentry library in the ALA header/footer branding to catch client side js errors.   
 
