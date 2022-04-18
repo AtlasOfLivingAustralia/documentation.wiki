@@ -18,7 +18,7 @@ A self-hosted sentry server can be easily deployed via: [https://github.com/gets
 
 ### Grails integration
 
-Just adding a grails plugin: 
+Just adding a [grails plugin](https://plugins.grails.org/plugin/agorapulse/sentry):
 
 ```
    compile 'org.grails.plugins:sentry:11.7.25'
