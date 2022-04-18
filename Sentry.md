@@ -1,5 +1,3 @@
-## Sentry
-
 [sentry.io](https://sentry.io) is a cross-platform monitoring application with a focus on error reporting. Can be used to catch and track client and server errors and send it to a sentry server instance. There you can analyze, merge similar issues, get stats, obtain client side info (browser, operating system), alerts, etc. 
 
 sentry can be easily integrated with github to create or link to issues. But it has a lot of [other integrations](https://sentry.io/integrations/).
