@@ -20,7 +20,7 @@ A self-hosted sentry server can be easily deployed via: [https://github.com/gets
 
 ### Grails integration
 
-Adding a grails plugin, 
+Just adding a grails plugin: 
 
 ```
    compile 'org.grails.plugins:sentry:11.7.25'
@@ -56,7 +56,7 @@ Anyway, the use of sentry is optional, so if `grails.plugin.sentry.dsn` is not c
 
 ### Other integrations 
 
-We can integrate also sentry in java projects like pipelines via:
+Maybe, we can integrate also sentry in java projects like `pipelines` via:
 
 - https://docs.sentry.io/platforms/java/
 
