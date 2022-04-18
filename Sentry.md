@@ -10,7 +10,7 @@ A typical summary of errors (in this case js errors):
 
 And some js error (5 similar events in 3 users):
 
-![setry error](img/sentry-1.png)
+![setry error](img/sentry-2.png)
 
 In the LA software ecosystem, can be used via a grails plugin for server side exceptions, and via a js sentry library in the ALA header/footer branding to catch client side js errors.   
 
