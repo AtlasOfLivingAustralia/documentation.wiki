@@ -24,6 +24,11 @@ Many of these i18n functionalities are not necessary per se for ALA node so PRs 
 [source](
 https://github.com/AtlasOfLivingAustralia/bie-index/blob/e9e6685c6902ee3f4cf5f3b1a2aee87edd691e64/grails-app/services/au/org/ala/bie/SearchService.groovy#L129)
 
+## Current bie-hub / ala-bie-hub issues
+
+- [ ] ![image](https://user-images.githubusercontent.com/180085/166232702-3d8bf3f0-fa3d-463d-b548-255a2d958183.png)
+[source](https://github.com/AtlasOfLivingAustralia/ala-bie-hub/blob/c658f4758fd630b5e80cd6b0c988d14016d93803/grails-app/views/species/search.gsp#L24)
+
 ## ALA or Australia occurrences in messages
 
 - alerts: `more.blogsnews.update.message=New ALA blog items have been added.$`
