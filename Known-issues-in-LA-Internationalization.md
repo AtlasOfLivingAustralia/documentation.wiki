@@ -12,8 +12,7 @@ Many of these i18n functionalities are not necessary per se for ALA node so PRs 
 ## Current collectory i18n issues
 
 - [ ] The message `of the collection` in collectory i18n messages, as Wouter Koch mentions in crowdin: "Combining partial sentences like this one is not going to generate grammatically correct sentences in all languages...". We should refactor [this code](https://github.com/AtlasOfLivingAustralia/collectory/blob/ea44f6217cbf94df6f052daf2eec37efdc309bae/grails-app/views/public/showCollection.gsp#L119), adding `{0}` args.
-- [ ] 
-![image](https://user-images.githubusercontent.com/180085/166661691-b49ac1dd-12d6-4d18-9a2a-9e135236b176.png)
+- [ ] ![image](https://user-images.githubusercontent.com/180085/166661691-b49ac1dd-12d6-4d18-9a2a-9e135236b176.png)
 
 ## Current ala-hub / biocache / records i18n issues
 
