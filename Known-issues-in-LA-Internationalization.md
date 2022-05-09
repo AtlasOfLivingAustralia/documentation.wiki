@@ -13,6 +13,9 @@ Many of these i18n functionalities are not necessary per se for ALA node so PRs 
 
 - [ ] The message `of the collection` in collectory i18n messages, as Wouter Koch mentions in crowdin: "Combining partial sentences like this one is not going to generate grammatically correct sentences in all languages...". We should refactor [this code](https://github.com/AtlasOfLivingAustralia/collectory/blob/ea44f6217cbf94df6f052daf2eec37efdc309bae/grails-app/views/public/showCollection.gsp#L119), adding `{0}` args.
 - [ ] ![image](https://user-images.githubusercontent.com/180085/166661691-b49ac1dd-12d6-4d18-9a2a-9e135236b176.png)
+- [ ] Wrong sentence with number argument (at least in Spanish). Code: `public.map3.link.showall`.
+![image](https://user-images.githubusercontent.com/180085/167403625-4a86f686-7755-43d7-9d07-cc091db70a67.png)
+
 
 ## Current ala-hub / biocache / records i18n issues
 
