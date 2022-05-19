@@ -10,6 +10,7 @@
      * [Configure the facet fields](#configure-the-facet-fields)
      * [CORS configuration](#cors-configuration)
      * [Allow Data Hub IP address](#allow-data-hub-ip-address)
+     * [Location of configurations](#location-of-configurations)
   * [Customizations](#customizations)
   * [More information](#more-information)
 
