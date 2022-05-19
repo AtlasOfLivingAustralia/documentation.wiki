@@ -193,6 +193,42 @@ As you will request data from your main LA deployment, you'll need to allow your
 You have to add the IP of the userdetails to your list of authorized systems to
 `https://auth.your-l-a.site/userdetails/admin/authorisedSystem/list`
 - - -
+
+### Location of configurations
+
+The above sample inventories generate the configurations in `/data` like:
+
+```
+$ ls  -1 /data/
+ala-bie
+ala-hub
+regions
+```
+the same location as your main biocache/bie/regions.
+
+But if you configure some ansible variables you can setup in a different location (as for instance, the la-toolkit generates inventories does):
+
+```
+biocache_hub = sample-hub
+biocache_hub_artifact = ala-hub
+bie_hub = sample-bie-hub
+bie_hub_artifact = ala-bie
+regions = sample-regions
+regions_artifact = regions
+```
+
+it will produce:
+```
+$ ls -l /data/
+sample-hub
+sample-bie-hubdemo
+sample-regions
+```
+
+And configurations like `/data/sample-hub/config/sample-hub-config.properties"`.
+
+But in this case you will need a custom grails hub app (and artifact) to read the configuration from this locations. See for instance the [OZCAM hub](https://github.com/AtlasOfLivingAustralia/ozcam-hub/blob/8f51f44fe079ab3f11eaf5289adac7754cb4493d/grails-app/conf/backup#L5). The [generic-hub](https://github.com/AtlasOfLivingAustralia/generic-hub) is a starting project for this kind of grails biocache hubs.
+
 ## Customizations
 
 See [this page](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Cases-of-customisations) for info about hubs customizations.
