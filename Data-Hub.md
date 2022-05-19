@@ -207,7 +207,7 @@ regions
 ```
 the same location as your main biocache/bie/regions.
 
-But if you configure some ansible variables you can setup in a different location (as for instance, the la-toolkit generates inventories does):
+But if you configure some ansible variables (as for instance, the la-toolkit generates inventories does) you can set up a different location:
 
 ```
 biocache_hub = sample-hub
