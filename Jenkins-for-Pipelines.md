@@ -27,7 +27,7 @@ Navigate to jenkins > Manage jenkins > In-process Script Approval
 
 ![](img/pipelines-jenkins-5-labels.png)
 
-Navigate to jenkins > Manage jenkins > Configure > Labels and verify that your jenkins has a correct Label that match your spark and pipelines node name
+Navigate to jenkins > Manage jenkins > Configure > Labels and verify that your jenkins has a correct Label that match your spark and pipelines node name, and `master`.
 
 ### Add your SSH credential configured in the pipelines jobs
 
