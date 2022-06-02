@@ -81,7 +81,8 @@ This is the alphabetical list of known recommended dependencies:
 - solr (^8) + zookeeper: java (^11) both
 - ala-namematching-service (with ala-name-matching >= 0.4.0): lucene 8 indexes
 - ala-namematching-service (with ala-name-matching < 0.4.0): lucene 6 indexes
-- ala-sensitive-data-service: lucene 6 indexes
+- ala-sensitive-data-service (< 1.4.7): lucene 6 indexes
+- ala-sensitive-data-service (>= 1.4.7): lucene 8 indexes
 - bie-index: nameindex (lucene 6 indexes)
 - species-list (< 4.0): nameindex (lucene 6 indexes)
 - species-list (>= 4.0): namematching-ws service (so lucene 8 indexes) [↗](https://github.com/AtlasOfLivingAustralia/specieslist-webapp/issues/199)
