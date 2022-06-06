@@ -39,6 +39,18 @@ Manage Jenkins > Manage credentials > Jenkins (global) > Global credantials > Ad
 
 ![](img/pipelines-jenkins-slaves.png)
 
+### Migrate uuid job
+
+You will need several things to run this job. In your production cassandra:
+
+1. Create this directory
+```
+# mkdir /data/uuid-exports/
+# chown jenkins:jenkins /data/uuid-exports/
+```
+2. copy in `/data/uuid-exports/uuid-export.sh` this [script](https://github.com/gbif/pipelines/blob/dev/livingatlas/migration/scripts/uuid-export.sh) and give execution permissions.
+3. Be sure that you can connect passwordless from your jenkins to your cassandra as spark user. 
+
 ### Datasets copy
 
 Copy some of your datasets to test `data/dwca-export` like this:
