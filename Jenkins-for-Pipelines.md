@@ -46,10 +46,10 @@ You will need several things to run this job. In your production cassandra:
 1. Create this directory
 ```
 # mkdir /data/uuid-exports/
-# chown jenkins:jenkins /data/uuid-exports/
+# chown someuser:someuser /data/uuid-exports/ # optionally
 ```
 2. copy in `/data/uuid-exports/uuid-export.sh` this [script](https://github.com/gbif/pipelines/blob/dev/livingatlas/migration/scripts/uuid-export.sh) and give execution permissions.
-3. Be sure that you can connect passwordless from your jenkins to your cassandra as spark user. 
+3. Be sure that you can connect ssh passwordless from your pipelines jenkins to your cassandra, from the spark user to `someuser` in cassandra  that can run the previous script. 
 
 ### Datasets copy
 
