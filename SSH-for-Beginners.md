@@ -119,7 +119,7 @@ But as this command is a bit difficult to memorize and also it can be longer if 
 Host my_server
   HostName 1.2.3.4
   IdentityFile ~/.ssh/my-key
-  ProxyJump bastion.l-a.site
+  ProxyJump gateway.l-a.site
   User jane
 ```
 
