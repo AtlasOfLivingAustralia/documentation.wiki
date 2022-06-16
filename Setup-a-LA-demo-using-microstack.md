@@ -44,7 +44,7 @@ Access it with `ssh -i /home/youruser/snap/microstack/common/.ssh/id_microstack 
 You can also visit the OpenStack dashboard at https://10.20.20.1:443
 ```
 
-We'll use this ssh key `id_microstack` to access this VM from our la-toolkit.
+We'll use the ssh key `id_microstack` to access this VM from our la-toolkit.
 
 8) Check that the VM is running (`Active`) and annotate the IP of the VM (in this example: `10.20.20.74`)
 
@@ -56,7 +56,7 @@ https://10.20.20.1/project/key_pairs/
 
 ![](img/microstack/microstack-4.png)
 
-10) copy this **Public key** string to a text file `id_microstack.pub` and the above private key `/home/youruser/snap/microstack/common/.ssh/id_microstack` to your la-toolkit ssh keys directory:
+10) Copy this **Public Key** string to a text file `id_microstack.pub` and the above private key `/home/youruser/snap/microstack/common/.ssh/id_microstack` to your la-toolkit ssh keys directory:
 
 ```
 $ ls -lrta /data/la-toolkit/ssh/id_microstack*
@@ -87,7 +87,7 @@ $ ls -lrta /data/la-toolkit/ssh/id_microstack*
 
 ![](img/microstack/microstack-10.png)
 
-16) If you this works, you can start deploying the services:
+16) If this works, you can start deploying the services:
 
 ![](img/microstack/microstack-11.png)
 
