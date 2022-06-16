@@ -73,21 +73,21 @@ $ ls -lrta /data/la-toolkit/ssh/id_microstack*
 
 ![](img/microstack/microstack-6.png)
 
-14) Select the mandatory services and assign them to that VM. In this example we only select these basic services. If you want to test more services, probably you'll need more VMs a resources: 
+13) Select the mandatory services and assign them to that VM. In this example we only select these basic services. If you want to test more services, probably you'll need more VMs a resources: 
 
 ![](img/microstack/microstack-7.png)
 
-15) Configure the above ssh key and the IP to your server:
+14) Configure the above ssh key and the IP to your server:
 
 ![](img/microstack/microstack-8.png)
 
 ![](img/microstack/microstack-9.png)
 
-16) Save your project and Test the connectivity:
+15) Save your project and Test the connectivity:
 
 ![](img/microstack/microstack-10.png)
 
-17) If you this works, you can start deploying the services:
+16) If you this works, you can start deploying the services:
 
 ![](img/microstack/microstack-11.png)
 
