@@ -22,7 +22,17 @@ $ microstack.openstack flavor list
 +----+-----------+-------+------+-----------+-------+-----------+
 ```
 
-4) Now create a VM with enought resources (you can create more if you want to test more services, but in this example we'll create only one): 
+4) Test you can access to microstack UI at https://10.20.20.1/
+
+5) Download some ubuntu 18.04 (and optionally 20.04) images from, for instance [bionic-server-cloudimg-amd64.img](https://cloud-images.ubuntu.com/bionic/current/bionic-server-cloudimg-amd64.img)  from https://cloud-images.ubuntu.com/bionic/current/
+
+6) Create the images in https://10.20.20.1/admin/images
+
+![](img/microstack/microstack-1.png)
+
+![](img/microstack/microstack-2.png)
+
+7) Now create a VM with that image and choosing a flavor with enough resources (you can create more if you want to test more services, but in this example we'll create only one): 
 
 ```
 $ microstack launch ubuntu-18.04 -n la-test-1 --flavor 4 
@@ -36,19 +46,36 @@ You can also visit the OpenStack dashboard at https://10.20.20.1:443
 
 We'll use this ssh key `id_microstack` to access this VM from our la-toolkit.
 
-![](img/microstack/microstack-1.png)
-
-![](img/microstack/microstack-2.png)
-
 ![](img/microstack/microstack-3.png)
+
+8) Access to your key pairs and copy the public ssh key string:
+
+https://10.20.20.1/project/key_pairs/
 
 ![](img/microstack/microstack-4.png)
 
+9) copy this public key string to a text file `id_microstack.pub` and the above private key `/home/youruser/snap/microstack/common/.ssh/id_microstack` to your la-toolkit ssh keys directory:
+
+```
+$ ls -lrta /data/la-toolkit/ssh/id_microstack*
+-rw------- 1 youruser youruser 1678 jun 14 14:32 /data/la-toolkit/ssh/id_microstack
+-rw-rw-r-- 1 youruser youruser  399 jun 14 14:33 /data/la-toolkit/ssh/id_microstack.pub
+```
+
+
+10) In the `la-toolkit` reload your keys to see that reads this new pair of keys
+
 ![](img/microstack/microstack-5.png)
+
+11) Create a New LA Project: 
 
 ![](img/microstack/microstack-6.png)
 
+12) Add the name of the VM you created above:
+
 ![](img/microstack/microstack-7.png)
+
+13) Select and assign some basic LA services to that VM. In this example we only select these basic services. If you want to test more services, probably you'll need more VMs a resources: 
 
 ![](img/microstack/microstack-8.png)
 
@@ -59,3 +86,5 @@ We'll use this ssh key `id_microstack` to access this VM from our la-toolkit.
 ![](img/microstack/microstack-11.png)
 
 ![](img/microstack/microstack-12.png)
+
+Continue testing your with the [[LA Quick Start Guide]]
