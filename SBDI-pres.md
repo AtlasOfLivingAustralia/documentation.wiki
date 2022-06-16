@@ -26,7 +26,7 @@ backgroundImage: url('https://raw.githubusercontent.com/living-atlases/artwork/m
 
 ![bg left:25% 100%](https://raw.githubusercontent.com/living-atlases/artwork/master/icon.svg)
 
-<sub>_SBDI-LA developer workshop, 09-10 June, 2022_</sub>
+<sub>_SBDI-LA workshop, Gothenburg 09-10 June, 2022_</sub>
 
 Vicente J. Ruiz Jurado
 <sub>_LA Technical Coordinator_
@@ -52,7 +52,7 @@ marp --html Presenting-the-La-Toolkit.md
 Mainly:
 
 * I try to give support in our slack channel to all questions
-* I Introduce new Living Atlases (LA) developers to our community and best practices
+* I introduce new Living Atlases (LA) developers to our community and best practices
 * I take care of our documentation
 
 ---
@@ -84,10 +84,10 @@ Mainly:
 
 ## My code contributions to the ALA repositories
 
-* gbif.es probably has ≈5 lines of customized code (easy to maintain)
+* gbif.es probably has only ≈5 lines of customized code (easy to maintain)
 * Instead, I did ≈[350 Pull Requests](https://github.com/search?p=1&q=org%3AAtlasOfLivingAustralia+involves%3Avjrj+is%3Apr&type=Issues) to ALA since I joined this community 3 years ago, 
 * many of them are not big functionalities,
-* mainly they resolve issues useful for the LA community  
+* mainly they resolve issues useful for the LA community.
 * In other words, less problems that others have to solve in their LA Portals
 
 ---
@@ -96,7 +96,7 @@ Mainly:
 
 * That sometimes some issues were solved by other LA portals previously,
 * but didn’t send back their fixes to ALA codebase
-* For instance: Other portals installed previously some services than us (alerts, sds, …) but didn’t return back how they did it, and how they patched ALA
+* For instance: Other portals installed previously some services than us (alerts, sds, …) but didn’t return back how they did it or how they patched ALA
 
 ---
 
@@ -106,7 +106,7 @@ Mainly:
 
 ---
 
-## Eric who? In 1 min:
+## Eric who? ESR in 1 min:
 
 <iframe width="100%" height="100%" src="https://www.youtube.com/embed/jw8K460vx1c" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
@@ -115,10 +115,11 @@ Mainly:
 ## … the problem about forking, IMHO
 
 * ALA is a **huge** 12 years software project …
-* ... that it's maintained by a **huge** technical team (≈1X members)
+* … that it's maintained by a **huge** technical team (≈1X members)
 * Custom code changes are sometimes quite **easy to do**, but quite **hard to maintain**
 * Other non Australian LA technical teams are **quite small**
-* Many like gbif.es, has only 1 IT person (well I’m ½), or even they don't have an IT permanent team (like Canadensys or Andorra)
+* Many like gbif.es, has only one IT person (well I’m ½), or even they don't have an IT permanent team (like Canadensys or Andorra)
+* These small IT teams cannot maintain well a customized version of the ALA code 
 
 ---
 
@@ -139,7 +140,7 @@ they forked the Linux kernel for Android, but:
 ## Maintenance problems arose later
 
 * Some LA portals has serious issues updating their portals because of their old customizations,
-* their customizations are difficult to rebase/merge, to test (again), even to justify the effort
+* their customizations are difficult to rebase/merge, to test (again), even to justify the effort,
 * they are trying to come back to the ALA codebase
 
 ---
@@ -154,23 +155,41 @@ they forked the Linux kernel for Android, but:
 
 ---
 
+## A google docs anecdote
+
+* Some years ago we were preparing a request for fundings using google docs
+* Two days before the deadline some colleague send us via email a document with her modifications (she was quiet during all the writing process)
+* [Horror song] we couldn't identify and merge her modifications
+* The same happens in our community sometimes using git:
+* someone forks a ALA module, and some months (or years) later, they say, "here I am with my version!"
+
+---
+
 ## ... instead of just forking I recommend
 
-* Fork, but try to generalize your software customizations and **send Pull Requests to ALA repositories**
+* Fork, but try to generalize your software customizations and **send Pull Requests to ALA repositories** ASAP
 * Try to **make things configurable** via variables, instead of hardcoding local requirements
-* so your code can be useful to other LA nodes (and also the code is maintained by all of us), we use and try to improve the same code every time,...
-* that is, let’s share our improvements with the rest of the community, 
-* We fight the wind in rotating turns 
+* so your code can be useful to other LA nodes 
+* and also the code is maintained by all of us, 
+* and we use and try to improve the same code every time,...
+
+---
+
+## that is, 
+
+* Let’s share our improvements with the rest of the community, 
+* Let's fight the wind in rotating turns
 
 ---
 
 ## Preparing the ground for others
 
 If I solve an issue in gbif.es or I achieve to install or update some service:
+
 * I think in the rest of the LA community 
-* and I try to figure out what can I do so others do the same job more easily
+* and I try to imagine what I can do to make others do the same job without much effort
 * For instance, I spent a pair of months trying to figure out how to install CAS5 in gbif.es, 
-* but now it’s something that anyone can deploy in few minutes
+* but now it’s something that anyone can deploy in 5 minutes
 
 ---
 
@@ -188,10 +207,10 @@ If I solve an issue in gbif.es or I achieve to install or update some service:
 
 * The [official ALA devops](https://github.com/AtlasOfLivingAustralia/ala-install) repository to automatic deploy and maintain LA portals
 * In other words: this code installs automatically the ALA software
-* ≈ 10,000 admin tasks to automatically deploy a small LA portal
+* ≈ 10,000 admin tasks to deploy a small LA portal
 * You can deploy and maintain your LA portal with the same deployment code that ALA and other LA portals use
 * It uses [ansible](https://en.wikipedia.org/wiki/Ansible_(software)) under the hood 
-* I test ala-install to detect issues (via a jenkins jobs that installed ~500 LA testing portals so far)
+* I test ala-install to detect issues (via a jenkins job that installed ~600 LA testing portals so far)
 
 ---
 
@@ -201,27 +220,27 @@ If I solve an issue in gbif.es or I achieve to install or update some service:
 
 ## LA Ansible Generator
 
-* if `ala-instal`l are the cooking recipes, the inventories are your local ingredients 
-* **Before**: we have to write our ansible inventories from scratch or ask someone for a sample
-* **Now**: we can autogenerate all these inventories and some helper to run it, but also maintain the inventories with new versions of the generator and ala-install. Si your LA configuration keeps updated with new releases
-* It's a comand line tool but I did also a web version
+* if `ala-install` are the cooking recipes, `ansible` your cooking robot, the inventories are your local ingredients 
+* **Before**: we have to write our ansible inventories from scratch or ask someone for a sample and adapt it (quite effort)
+* **Now**: with a wizard, we can autogenerate all these inventories and some helper to run `ansible`. But also maintain these inventories with new versions of the generator and `ala-install`. So your LA configuration keeps updated with [new software releases](https://github.com/living-atlases/generator-living-atlas/blob/master/CHANGELOG.md).
+* It's a command line tool but I did also a web version
 * [More](https://github.com/living-atlases/generator-living-atlas)
 
 ---
 
 ## LA Data Generator
 
-* gets the ala-install + some inventories and generate the typical `/data` configurations of a Portal
-* useful for development but also for docker based LA portals
+* It gets the `ala-install` + some inventories and generates the typical `/data` configurations of a LA Portal
+* useful for development but also for `docker` based LA portals
 * [More](https://github.com/living-atlases/la-data-generator/)
 
 ---
 
 ## ala-i18n packaging
 
-* **Before**: we had to send Pull Requests with our translations to LA, get merged, be released, install the new war with our translations
+* **Before**: we had to send Pull Requests with our translations to ALA, get merged, be released, install the new release with our translations
 * **Now**: we'll do the translations in crowdin, and automatically a new ala-i18n debian package is built and released, so we can install this new package in our servers. 
-* The new i18n messages are also automatically uploaded to crowdin, so the translator can do their job on each new software release
+* The new i18n messages are also automatically uploaded to crowdin, so translators can do their job on each new release
 * I’ve just added support for biocollect/ecodata
 * [More info](https://github.com/living-atlases/ala-i18n)
 
@@ -231,12 +250,12 @@ If I solve an issue in gbif.es or I achieve to install or update some service:
 
 Brandings for new LA deployments. Goals:
 
-* Well integration with ALA modules trying to avoid js libs conflicts and similar
+* Well integration with ALA modules trying to avoid javascript libs conflicts and similar
 * Well integration with `CAS` Authentication
 * Multilingual
 * Modern javascript code without lost compatibility with old browsers (`npm install somedep`!)
 * Many sample themes
-* SBDI uses it as a base for their branding
+* SBDI uses it as a base for its branding
 
 ---
 
@@ -252,15 +271,15 @@ Brandings for new LA deployments. Goals:
 * `apt install la-pipelines`
 * `apt install ala-namematching-service`
 * `apt install ala-sensitive-data-service`
-* So ansible ala-install based portals and docker based one can use the same [debian] install code.
+* `apt install ipt # wait this is not ALA`
+* So ansible `ala-install` based portals and `docker` based ones (as SBDI) can use the same [debian] install code.
 
 ---
 
 ## But this was not enough
 
-
 * The deployment is still difficult for newcomers
-* It requires some GNU/Linux deployment environment with all the tools (like ansible) well configured
+* It requires some GNU/Linux deployment environment with all the tools (like `ansible`) well configured
 * There are many options
 * It requires some sysadmin knowledge
 * It's not so clear how to maintain or upgrade a LA portal
@@ -269,16 +288,18 @@ Brandings for new LA deployments. Goals:
 
 ## LA Toolkit
 
+---
+
 <iframe src="https://toolkit.gbif.es/" style="border:0px #ffffff none;" name="myiFrame" scrolling="yes" frameborder="1" marginheight="0px" marginwidth="0px" height="100%" width="100%" allowfullscreen></iframe>
 
 ---
 
 ## About GBIF.ES deployment & maintenance
 
-* Deployed using ala-install (without local changes)
-* with inventories created and maintained with the living-atlas ansible generator and now with the la-toolkit
+* Deployed using `ala-install` (without local changes)
+* with inventories created and maintained with the living-atlas ansible generator and now with the `la-toolkit`
 * As a result: our ALA software versions are quite updated following ALA releases
-* We are open to use docker or other deployment solutions in the future, but only when docker is more supported by ALA
+* We are open to use `docker` or other deployment solutions in the future, but only when `docker` is supported by ALA
 
 ---
 
@@ -287,8 +308,7 @@ Brandings for new LA deployments. Goals:
 * ALA team install and maintain biocollect/ecodata with `ala-install` as the rest of their infraestructure
 * Recently I gave support to biocollect/ecodata in the LA Toolkit and related (although we don’t use biocollect in gbif.es nowadays)
 * The past week, some newcomer started to install a testing LA Portal
-* 3 days later he deployed biocollect/ecodata successfully
-* This is quite fast and this is because we share the software, the deployment code and tools in a generalized way (easy to adapt to other countries' needs).
+* 3 days later he had biocollect/ecodata and the rest of ALA modules deployed successfully
 
 ---
 
