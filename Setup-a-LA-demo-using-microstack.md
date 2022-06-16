@@ -46,15 +46,17 @@ You can also visit the OpenStack dashboard at https://10.20.20.1:443
 
 We'll use this ssh key `id_microstack` to access this VM from our la-toolkit.
 
+8) Check that the VM is running (`Active`) and annotate the IP of the VM (in this example: `10.20.20.74`)
+
 ![](img/microstack/microstack-3.png)
 
-8) Access to your key pairs and copy the public ssh key string:
+9) Access to your key pairs and copy the public ssh key string:
 
 https://10.20.20.1/project/key_pairs/
 
 ![](img/microstack/microstack-4.png)
 
-9) copy this public key string to a text file `id_microstack.pub` and the above private key `/home/youruser/snap/microstack/common/.ssh/id_microstack` to your la-toolkit ssh keys directory:
+10) copy this *Public key** string to a text file `id_microstack.pub` and the above private key `/home/youruser/snap/microstack/common/.ssh/id_microstack` to your la-toolkit ssh keys directory:
 
 ```
 $ ls -lrta /data/la-toolkit/ssh/id_microstack*
@@ -63,25 +65,29 @@ $ ls -lrta /data/la-toolkit/ssh/id_microstack*
 ```
 
 
-10) In the `la-toolkit` reload your keys to see that reads this new pair of keys
+11) In the `la-toolkit` reload your ssh keys (Upper-left drawer > SSH keys > Reload ) to see that reads this new pair of keys:
 
 ![](img/microstack/microstack-5.png)
 
-11) Create a New LA Project: 
+12) Create a New LA Project and add the name of the VM you created above:
 
 ![](img/microstack/microstack-6.png)
 
-12) Add the name of the VM you created above:
+14) Select the mandatory services and assign them to that VM. In this example we only select these basic services. If you want to test more services, probably you'll need more VMs a resources: 
 
 ![](img/microstack/microstack-7.png)
 
-13) Select and assign some basic LA services to that VM. In this example we only select these basic services. If you want to test more services, probably you'll need more VMs a resources: 
+15) Configure the above ssh key and the IP to your server:
 
 ![](img/microstack/microstack-8.png)
 
 ![](img/microstack/microstack-9.png)
 
+16) Save your project and Test the connectivity:
+
 ![](img/microstack/microstack-10.png)
+
+17) If you this works, you can start deploying the services:
 
 ![](img/microstack/microstack-11.png)
 
