@@ -56,7 +56,7 @@ https://10.20.20.1/project/key_pairs/
 
 ![](img/microstack/microstack-4.png)
 
-10) copy this *Public key* string to a text file `id_microstack.pub` and the above private key `/home/youruser/snap/microstack/common/.ssh/id_microstack` to your la-toolkit ssh keys directory:
+10) copy this **Public key** string to a text file `id_microstack.pub` and the above private key `/home/youruser/snap/microstack/common/.ssh/id_microstack` to your la-toolkit ssh keys directory:
 
 ```
 $ ls -lrta /data/la-toolkit/ssh/id_microstack*
