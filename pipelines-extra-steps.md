@@ -4,6 +4,26 @@
 
 If you have a medium or big size LA portal is recommend to use the [pipelines jenkins service](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Jenkins-for-Pipelines). 
 
+### API auth 
+
+pipelines needs to call some API services (collectory, images) with authentication via an API call. The la-toolkit + ala-install generates and configure for you this API keys, but you can configure them also manually. At the end your generated local extras should look like:
+
+```
+(...)
+collectory:
+  wsUrl: https://collections.l-a.site/ws/
+  httpHeaders:
+    Authorization: XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX
+
+imageService:
+  wsUrl: https://images.l-a.site
+  httpHeaders:
+    apiKey: XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX
+(...)
+
+```
+and these API keys should be valid. Verify them in your `auth.l-a.site/apikey` service.
+
 ### Tune your pipelines/spark cluster size
 
 The inventories are generated with the default values of a typical production pipelines cluster, but you should adapt these values to your cluster size and hardware. This can be done using ansible and customizing some variables. Typically copy the values of the spark and pipelines section of your inventories in your `local-extra` inventory so have precedence and adapt this section.
@@ -103,9 +123,9 @@ Do a tar with your layers and put in a public website. Configure your inventorie
 (...)
 geocode_state_province_layer = provincias
 geocode_state_province_field = nameunit
-pipelines_shapefiles_extra_url = https://datos.gbif.es/others/layers/extra-layers.tgz
+pipelines_shapefiles_extra_url = https://l-a.site/others/layers/extra-layers.tgz
 pipelines_shapefiles_extra_checksum = sha1:1f04efd7b03690f9bc5c27e42315d3be69cadbb1
-sds_layers_with_bitmaps_url =  https://datos.gbif.es/others/layers/extra-layers.tgz
+sds_layers_with_bitmaps_url =  https://l-a.site/others/layers/extra-layers.tgz
 sds_layers_with_bitmaps_checksum = sha1:1f04efd7b03690f9bc5c27e42315d3be69cadbb1
 ```
 
