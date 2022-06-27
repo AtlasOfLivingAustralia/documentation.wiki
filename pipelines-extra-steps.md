@@ -119,6 +119,13 @@ The same with the SDS layers
 
 ### stateProvincesCenterPoints.txt
 
+This file is a csv (tab delimiter) with the name of your state or provinces, the centroid latitud, the longitud and 4 more values with the bounder box of the province/state.
+
+A typical [stateProvince centroids file](https://github.com/gbif/pipelines/blob/dev/livingatlas/pipelines/src/main/resources/stateProvinceCentrePoints.txt) and the bbox (Marker of the centroid in blue, SW in black, NE in red): 
+![img/stateProvinceCenterPoints.png].
+
+FIXME: add a snippet to calculate the centroid and the bbox using a table of provinces/states and their geojson.
+
 ```
 [pipelines:vars]
 (...)
@@ -154,5 +161,3 @@ sampling:
   
   
 ```
-
-to overwrite the ALA conf. But I didn't test it since one month ago... The package is quite updated https://apt.gbif.es/pool/main/l/la-pipelines/
