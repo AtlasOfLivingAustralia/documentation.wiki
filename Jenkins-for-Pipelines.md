@@ -31,7 +31,7 @@ Navigate to jenkins > Manage jenkins > Configure > Labels and verify that your j
 
 ### Add your SSH credential configured in the pipelines jobs
 
-Manage Jenkins > Manage credentials > Jenkins (global) > Global credantials > Add Credential
+Manage Jenkins > Manage credentials > Jenkins (global) > Global credentials > Add Credential
 
 ![](img/pipelines-jenkins-6-ssh.png)
 
