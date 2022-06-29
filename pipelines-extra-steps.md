@@ -1,10 +1,10 @@
-## Extra steps to setup a pipelines cluster
+This page describe some extra steps to setup a pipelines cluster (but also useful if you want to run pipelines locally).
 
-### Jenkins
+## Jenkins
 
 If you have a medium or big size LA portal is recommend to use the [pipelines jenkins service](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Jenkins-for-Pipelines). 
 
-### API auth 
+## API auth 
 
 `pipelines` needs to call some API services (`collectory`, `images`) with authentication via an API call. The `la-toolkit` + `ala-install` generates and configure for you this API keys, but you can configure them also manually. At the end your generated local extras should look like:
 
@@ -24,7 +24,7 @@ imageService:
 ```
 and these API keys should be valid. Verify them in your `auth.l-a.site/apikey` service.
 
-### Tune your pipelines/spark cluster size
+## Tune your pipelines/spark cluster size
 
 The inventories are generated with the default values of a typical production `pipelines` cluster, but you should adapt these values to your cluster size and hardware. This can be done using ansible and customizing some variables. Typically copy the values of the `spark` and `pipelines` section of your inventories in your `local-extras` inventory so have precedence and adapt this section.
 
@@ -114,7 +114,7 @@ If you are using cassandra in your LA portal and you want to migrate to use pipe
 4. Adapt the migration-uuid job to fit to your infrastructure and users
 5. Copy the migration jar to your pipelines master. Currently this is a WIP. See [this issue](https://github.com/AtlasOfLivingAustralia/ala-install/issues/584).
 
-### Your layers
+## Your layers
 
 Do a tar with your layers and put in a public website. Configure your inventories to use them:
 
@@ -129,15 +129,15 @@ sds_layers_with_bitmaps_url =  https://l-a.site/others/layers/extra-layers.tgz
 sds_layers_with_bitmaps_checksum = sha1:1f04efd7b03690f9bc5c27e42315d3be69cadbb1
 ```
 
-### State/provinces layers and bitmaps
+## State/provinces layers and bitmaps
 
 We use [bitmaps of layers](https://github.com/gbif/pipelines/issues/250) to decrease the number of WS call. See [this PR](https://github.com/gbif/pipelines/pull/744) and [this script](https://github.com/gbif/pipelines/blob/dev/livingatlas/bitmap/scripts/la-pipelines-bitmap) about how to generate them.
 
-### SDS layers bitmaps
+## SDS layers bitmaps
 
 The same with your SDS layers
 
-### stateProvincesCenterPoints.txt
+## stateProvincesCenterPoints.txt
 
 This file is a csv (tab delimiter) with the name of your state or provinces, the centroid latitude, the longitude and 4 more values with the bounding box of the province/state.
 
