@@ -176,6 +176,10 @@ Configure later like this in your inventories:
 state_province_centre_points_file = {{inventory_dir}}/files/stateProvinceCentrePoints.txt
 ```
 
+## Assertions and Cassandra 
+
+TODO, FIXME: how to do this part in new and existing biocache-store portals.
+
 ## Running locally
 
 You can install in your computer the la-pipelines package, https://github.com/AtlasOfLivingAustralia/documentation/wiki/Testing-Debian-Packaging#testing-la-pipelines-package
@@ -202,6 +206,4 @@ speciesListService:
 sampling:
   baseUrl: https://spatial.l-a.site/ws/
 
-  
-  
 ```
