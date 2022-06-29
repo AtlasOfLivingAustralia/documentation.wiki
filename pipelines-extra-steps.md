@@ -154,6 +154,7 @@ The same with your SDS layers
 This file is a csv (tab delimiter) with the name of your state or provinces, the centroid latitude, the longitude and 4 more values with the bounding box of the province/state.
 
 A typical [stateProvince centroids file](https://github.com/gbif/pipelines/blob/dev/livingatlas/pipelines/src/main/resources/stateProvinceCentrePoints.txt) and the bbox (Marker of the centroid in blue, SW in black, NE in red): 
+
 ![Australian centroids and bbox](img/stateProvinceCenterPoints.png).
 
 A node js snippet to generate your `stateProvinceCentrePoints.txt`:
