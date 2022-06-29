@@ -144,8 +144,31 @@ This file is a csv (tab delimiter) with the name of your state or provinces, the
 A typical [stateProvince centroids file](https://github.com/gbif/pipelines/blob/dev/livingatlas/pipelines/src/main/resources/stateProvinceCentrePoints.txt) and the bbox (Marker of the centroid in blue, SW in black, NE in red): 
 ![Australian centroids and bbox](img/stateProvinceCenterPoints.png).
 
-FIXME: add a snippet to calculate the centroid and the bbox using a table of provinces/states and their geojson.
+A node js snippet to generate `stateProvinceCentrePoints.txt`:
 
+```
+const shapefileToGeojson = require("shapefile-to-geojson");
+const bbox = require('geojson-bbox');
+const centroid = require('@turf/centroid').default;
+const { stringify } = require('csv-stringify/sync');
+
+const provinces = [];
+
+shapefileToGeojson.parseFiles("/data/pipelines-shp/provincias.shp", "/data/pipelines-shp/provincias.dbf").then((geoJSON) => {
+  for (let prov of geoJSON.features) {
+    let bounds =  bbox(prov.geometry);
+    let cent = centroid(prov.geometry).geometry.coordinates;
+    let name = prov.properties.NAMEUNIT;
+    provinces.push([name, cent[1], cent[0], bounds[3], bounds[2], bounds[1], bounds[0]]);
+  }
+
+  // Warn: the delimiter is a TAB
+  const output = stringify(provinces, { delimiter: "	"});
+  console.log(output);
+});
+```
+
+Configure later like this in your inventories:
 ```
 [pipelines:vars]
 (...)
