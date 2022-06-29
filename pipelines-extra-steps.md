@@ -6,7 +6,7 @@ If you have a medium or big size LA portal is recommend to use the [pipelines je
 
 ### API auth 
 
-pipelines needs to call some API services (collectory, images) with authentication via an API call. The la-toolkit + ala-install generates and configure for you this API keys, but you can configure them also manually. At the end your generated local extras should look like:
+`pipelines` needs to call some API services (`collectory`, `images`) with authentication via an API call. The `la-toolkit` + `ala-install` generates and configure for you this API keys, but you can configure them also manually. At the end your generated local extras should look like:
 
 ```
 (...)
@@ -26,7 +26,7 @@ and these API keys should be valid. Verify them in your `auth.l-a.site/apikey` s
 
 ### Tune your pipelines/spark cluster size
 
-The inventories are generated with the default values of a typical production pipelines cluster, but you should adapt these values to your cluster size and hardware. This can be done using ansible and customizing some variables. Typically copy the values of the spark and pipelines section of your inventories in your `local-extra` inventory so have precedence and adapt this section.
+The inventories are generated with the default values of a typical production `pipelines` cluster, but you should adapt these values to your cluster size and hardware. This can be done using ansible and customizing some variables. Typically copy the values of the `spark` and `pipelines` section of your inventories in your `local-extras` inventory so have precedence and adapt this section.
 
 For instance:
 
@@ -135,16 +135,16 @@ We use [bitmaps of layers](https://github.com/gbif/pipelines/issues/250) to decr
 
 ### SDS layers bitmaps
 
-The same with the SDS layers
+The same with your SDS layers
 
 ### stateProvincesCenterPoints.txt
 
-This file is a csv (tab delimiter) with the name of your state or provinces, the centroid latitud, the longitud and 4 more values with the bounder box of the province/state.
+This file is a csv (tab delimiter) with the name of your state or provinces, the centroid latitude, the longitude and 4 more values with the bounding box of the province/state.
 
 A typical [stateProvince centroids file](https://github.com/gbif/pipelines/blob/dev/livingatlas/pipelines/src/main/resources/stateProvinceCentrePoints.txt) and the bbox (Marker of the centroid in blue, SW in black, NE in red): 
 ![Australian centroids and bbox](img/stateProvinceCenterPoints.png).
 
-A node js snippet to generate `stateProvinceCentrePoints.txt`:
+A node js snippet to generate your `stateProvinceCentrePoints.txt`:
 
 ```
 const shapefileToGeojson = require("shapefile-to-geojson");
@@ -158,6 +158,7 @@ shapefileToGeojson.parseFiles("/data/pipelines-shp/provincias.shp", "/data/pipel
   for (let prov of geoJSON.features) {
     let bounds =  bbox(prov.geometry);
     let cent = centroid(prov.geometry).geometry.coordinates;
+    // The name of the field in your DBF with the state or provinces names (in our case NAMEUNIT)
     let name = prov.properties.NAMEUNIT;
     provinces.push([name, cent[1], cent[0], bounds[3], bounds[2], bounds[1], bounds[0]]);
   }
