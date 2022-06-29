@@ -151,3 +151,27 @@ personal-digest-preferences SHA256
 cert-digest-algo SHA256
 ```
 so you'll generate a [gpg key compatible with apt](https://blog.hboeck.de/archives/751-How-to-create-a-PGPGPG-key-free-of-SHA-1.html).
+
+## Build a debian package using docker (useful for Mac and other distro users)
+
+If for some reason, you need to build a deb package and you are not using debian or ubuntu as development environment, you can use these steps: 
+
+```
+# Clone this repo:
+git clone --depth=1 https://github.com/tsaarni/docker-deb-builder
+cd docker-deb-builder 
+# Create an image with the desired ubuntu version
+docker build -t docker-deb-builder:20.04 -f Dockerfile-ubuntu-20.04 .
+# Build your deb for some ALA debian source
+./build -i docker-deb-builder:20.04 -o /tmp /home/your-user/ala-sensitive-data-service/
+# You'll build the deb package in /tmp
+ls -l /tmp/*deb                                                                                       
+-rw-r--r-- 1 your-user your-user 56893756 jun 29 08:02 /tmp/ala-sensitive-data-service_1.1-1_all.deb
+``` 
+For pipelines you'll need an extra step: to create the link described in https://github.com/gbif/pipelines/blob/dev/livingatlas/debian/README.md#build
+This is because we don't have the `debian` directory in the standard location, the root of the code, as we only package the living-atlases pipelines part.
+
+
+
+
+
