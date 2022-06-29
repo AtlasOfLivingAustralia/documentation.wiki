@@ -182,6 +182,12 @@ shapefileToGeojson.parseFiles("/data/pipelines-shp/provincias.shp", "/data/pipel
 });
 ```
 
+You can verify the generated `stateProvinceCentrePoints.txt` using for instance https://mobisoftinfotech.com/tools/plot-multiple-points-on-map/ and pasting the result of:
+```
+cat stateProvinceCentrePoints.txt | awk -F"	" '{print $2","$3",blue,marker,\""$1" Center\"\n"$4","$5",red,square,\""$1" NE\"\n"$6","$7",black,square,\""$1" SW\"" }' 
+```
+Again, the delimiter (-F) is a TAB.
+
 Configure later like this in your inventories:
 ```
 [pipelines:vars]
