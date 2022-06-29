@@ -2,6 +2,9 @@
 
 This howto explains how to deploy a LA demo portal using `microstack` and the `la-toolkit`.
 
+Quoting the microstack requirements:
+> You will need a multi-core processor and at least 8 GiB of memory and 100 GiB of disk space. MicroStack has been tested on x86-based physical and virtual (KVM) machines running either Ubuntu 18.04 LTS or Ubuntu 20.04 LTS.
+
 For that, 
 
 1) Install the `la-toolkit` in your computer: https://github.com/living-atlases/la-toolkit#prerequisites
