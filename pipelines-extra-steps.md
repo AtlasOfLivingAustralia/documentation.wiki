@@ -1,3 +1,15 @@
+* [Jenkins](#jenkins)
+* [API auth](#api-auth)
+* [Tune your pipelines/spark cluster size](#tune-your-pipelinesspark-cluster-size)
+* [Migrate uuid job](#migrate-uuid-job)
+* [Your layers](#your-layers)
+* [State/provinces layers and bitmaps](#stateprovinces-layers-and-bitmaps)
+* [SDS layers bitmaps](#sds-layers-bitmaps)
+* [stateProvincesCenterPoints.txt](#stateprovincescenterpointstxt)
+* [Assertions and Cassandra](#assertions-and-cassandra)
+* [Running locally](#running-locally)
+* [End](#end)
+
 This page describe some extra steps to setup a pipelines cluster (but also useful if you want to run pipelines locally).
 
 ## Jenkins
@@ -97,7 +109,7 @@ Common problems if you don't do this part correctly:
 - When a job is configured with too much resources that your workers have the job not starts never and stay in "WAITING". 
 - If you configure spark with too much memory, the jobs are killed by the kernel with OOM. You have to low the memory used by spark for this job or similar.
  
-### Migrate uuid job
+## Migrate uuid job
 
 If you are using cassandra in your LA portal and you want to migrate to use pipelines, you'll want to preserver the occurrences UUIDs. For that there is a jenkins job, but you will need several things to run this job. In your production cassandra:
 
