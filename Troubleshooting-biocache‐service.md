@@ -12,12 +12,13 @@
 ## Intro
 
 `biocache-service` does not start correctly when they dependencies are not running or reacheable. A typical error message looks like:
-```
-{
+> {
 "message": "Error creating bean with name 'qidCacheDao' defined in file [/var/lib/tomcat7/webapps-records-ws.l-a.site/ROOT/WEB-INF/classes/au/org/ala/biocache/dao/QidCacheDAOImpl.class]: Instantiation of bean failed; nested exception is org.springframework.beans.BeanInstantiationException: Failed to instantiate [au.org.ala.biocache.dao.QidCacheDAOImpl]: Constructor threw exception; nested exception is java.lang.NoClassDefFoundError: Could not initialize class au.org.ala.biocache.Config$",
 "errorType": "Server error"
 }
-```
+
+This is the ALA equivalent to the [blue screen of death](https://en.wikipedia.org/wiki/Blue_screen_of_death) :-)
+
 This wiki page tries to help you to fix this startup error with different checks.
 
 ## is solr running? 
