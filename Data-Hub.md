@@ -34,6 +34,8 @@ Notable examples of hubs:
 - ALA hub of [The Australasian Virtual Herbarium](https://avh.ala.org.au/)
 - ALA hub of [Murray-Darling Basin Authority](https://mdba.ala.org.au/)
 - ALA hub of [Online Zoological Collections of Australian Museums](https://ozcam.ala.org.au/)
+- ALA hub of [The Australian Seed Bank](https://asbp.ala.org.au/)
+
 - UK [NBN Atlas](https://nbnatlas.org/) has 4 regional portals: [NBN Atlas Northern Ireland](https://isleofman.nbnatlas.org/), [NBN Atlas Scotland](https://scotland.nbnatlas.org/) and [NBN Atlas Wales](https://wales.nbnatlas.org/).
 - [GBIF Togo](http://portail.togo.gbif.fr/)
 - - -
