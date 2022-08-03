@@ -29,6 +29,7 @@ From [time](https://github.com/AtlasOfLivingAustralia/ala-install/commit/127f0d9
 
 - [[image-service migration|Image-Service-migration]]
 - [[logger-service migration|Logger-Service-migration]]
+- [cas service upgrade notes](https://github.com/AtlasOfLivingAustralia/ala-cas-5/blob/develop/UPGRADE.MD)
 
 ## And remember
 
