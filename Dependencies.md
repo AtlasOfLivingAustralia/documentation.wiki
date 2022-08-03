@@ -87,6 +87,10 @@ This is the alphabetical list of known recommended dependencies:
 - species-list (< 4.0): nameindex (lucene 6 indexes)
 - species-list (>= 4.0): namematching-ws service (so lucene 8 indexes) [↗](https://github.com/AtlasOfLivingAustralia/specieslist-webapp/issues/199)
 - sds: nameindex (lucene 6 indexes)
+- ala-cas-5 (>= 6.5.6-3): cas-management (>= 6.5.5-2), userdetails (>= 3.0.1), apikey (>= 1.7.0)
+- cas-management (>= 6.5.5-2): ala-cas-5 (>= 6.5.6-3), userdetails (>= 3.0.1), apikey (>= 1.7.0)
+- ala-cas-5 (>= 6.5.6-3): ala-cas-5 (>= 6.5.6-3), cas-management (>= 6.5.5-2),  apikey (>= 1.7.0)
+- apikey (>= 1.7.0): ala-cas-5 (>= 6.5.6-3): cas-management (>= 6.5.5-2), userdetails (>= 3.0.1)
 - (...)
 
 ### Other dependencies relevant only for the LA Community
