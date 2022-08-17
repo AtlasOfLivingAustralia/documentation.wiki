@@ -11,7 +11,7 @@ Many of these i18n functionalities are not necessary per se for ALA node so PRs 
 
 ## Current collectory i18n issues
 
-- [ ] Unclassified sholud be translated as "Sin clasificar" in "Estadísticas de uso" tab. I can't find it in Crowdin. 
+- [ ] Unclassified should be translated as "Sin clasificar" in "Estadísticas de uso" tab. I can't find it in Crowdin. 
 ![image](https://user-images.githubusercontent.com/99327523/185072266-5c421e3b-1c5f-4e58-a753-e658f86d4de5.png)
 
 - [ ] Testing should be translated as "pruebas" in "Estadísticas de uso" tab. It is already translated in Crowdin: https://crowdin.com/translate/ala-i18n/310/en-es?filter=basic&value=0#q=Testing
