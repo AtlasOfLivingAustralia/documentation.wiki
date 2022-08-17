@@ -10,7 +10,19 @@ As soon as these PRs are merged, released and deployed the internationalization 
 Many of these i18n functionalities are not necessary per se for ALA node so PRs and translations from other countries with these necessities are welcome.
 
 ## Current collectory i18n issues
-- Dowloads should be translated as "descargas" in https://colecciones.gbif.es/public/show/co82?lang=es, in"Estadísticas de uso" tab.
+
+- [ ] Unclassified sholud be translated as "Sin clasificar" in "Estadísticas de uso" tab. I can't find it in Crowdin. 
+![image](https://user-images.githubusercontent.com/99327523/185072266-5c421e3b-1c5f-4e58-a753-e658f86d4de5.png)
+
+- [ ] Testing should be translated as "pruebas" in "Estadísticas de uso" tab. It is already translated in Crowdin: https://crowdin.com/translate/ala-i18n/310/en-es?filter=basic&value=0#q=Testing
+![image](https://user-images.githubusercontent.com/99327523/185071585-75ab7974-7606-4252-ae66-c6f80c1687c4.png)
+
+
+- [ ] Conservation management/planning should be translated as "gestión de conservación/planificación" in "Estadísticas de uso" tab. It is already translated in Crowdin: https://crowdin.com/translate/ala-i18n/310/en-es?filter=basic&value=0#q=Conservation%20management/planning
+![image](https://user-images.githubusercontent.com/99327523/185070925-729731fc-b814-43e1-9deb-a57feac49af1.png)
+
+
+- [ ] Dowloads should be translated as "descargas" in https://colecciones.gbif.es/public/show/co82?lang=es, in"Estadísticas de uso" tab.
 ![image](https://user-images.githubusercontent.com/99327523/185068525-9fd1b216-0702-493f-b6ce-71989539b562.png)
 
 
