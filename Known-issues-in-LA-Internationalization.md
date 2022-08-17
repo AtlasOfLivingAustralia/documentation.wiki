@@ -11,6 +11,9 @@ Many of these i18n functionalities are not necessary per se for ALA node so PRs 
 
 ## Current collectory i18n issues
 
+- [ ] The sentence "Mostrar todo 111 colecciones" in the button "Todas las colecciones" in Collectory main page (https://colecciones.gbif.es/?lang=es) should be translated "Mostrar 111 colecciones". It is not present in Crowdin.
+![image](https://user-images.githubusercontent.com/99327523/185095227-9aaf52d6-a253-414e-8dac-79f35d7babda.png)
+
 - [ ] The sentence "Actualmente solo las colecciones de GBIF.ES se muestran los socios" in Collectory main page (https://colecciones.gbif.es/?lang=es) should be translated as it is registered in Crowdin (https://crowdin.com/translate/ala-i18n/3/en-es?filter=basic&value=0#q=partners): "Actualmente sólo se muestran las colecciones de los socios del Portal de Datos".
 ![image](https://user-images.githubusercontent.com/99327523/185093064-14525d8f-9a42-4db8-a151-8f370b6c052b.png)
 
