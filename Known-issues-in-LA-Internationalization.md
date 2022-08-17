@@ -11,6 +11,9 @@ Many of these i18n functionalities are not necessary per se for ALA node so PRs 
 
 ## Current collectory i18n issues
 
+- [ ] The sentence "227,948 records puede ser accedido a través de Portal de Datos de GBIF.ES" in "Registros" tab (https://colecciones.gbif.es/public/show/co82?lang=es) is not in Crowdin. It should be translated as "Se puede accedee a 227,948 registros a través del Portal de Datos de GBIF.ES"
+![image](https://user-images.githubusercontent.com/99327523/185092184-33a3800d-358b-493d-8f94-3350a79e3839.png)
+
 - [ ] Unclassified should be translated as "Sin clasificar" in "Estadísticas de uso" tab. I can't find it in Crowdin. 
 ![image](https://user-images.githubusercontent.com/99327523/185072266-5c421e3b-1c5f-4e58-a753-e658f86d4de5.png)
 
