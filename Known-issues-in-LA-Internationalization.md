@@ -10,6 +10,8 @@ As soon as these PRs are merged, released and deployed the internationalization 
 Many of these i18n functionalities are not necessary per se for ALA node so PRs and translations from other countries with these necessities are welcome.
 
 ## Current collectory i18n issues
+- [ ] A message is shown in English about the number of collections when clicking on an institution pin on the map at Collectory main page (https://colecciones.gbif.es/?lang=es). It is desirable to get it in Spanish. 
+![image](https://user-images.githubusercontent.com/99327523/185866105-dd71d3fc-e68f-4921-a6e7-2a87781f4cd2.png)
 
 - [ ] The sentence "Mostrar todo 111 colecciones" in the button "Todas las colecciones" in Collectory main page (https://colecciones.gbif.es/?lang=es) should be translated as "Mostrar 111 colecciones". It is not present in Crowdin.
 ![image](https://user-images.githubusercontent.com/99327523/185095227-9aaf52d6-a253-414e-8dac-79f35d7babda.png)
