@@ -11,6 +11,11 @@ Many of these i18n functionalities are not necessary per se for ALA node so PRs 
 
 ## Current collectory i18n issues
 
+- [ ] In the section "Por información de datos" in the tab "Registros", the word "assertions" is not translated as (aserciones). This word is shown when the arrow of the mouse is one any bar of the bar graph.
+![image](https://user-images.githubusercontent.com/99327523/185904376-74cc8524-3333-4436-9579-731aee63d02e.png)
+
+
+
 - [ ] There is not map legend/key explaning the meaning of the colours and shape of locations.
 ![image](https://user-images.githubusercontent.com/99327523/185875760-ff424cf2-6543-4bda-8076-02e89de44633.png)
 It could be useful to add a text clarifiying that the numbers on the circles correspond to number of instituions and not number of collections.
