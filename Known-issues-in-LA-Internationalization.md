@@ -11,6 +11,11 @@ Many of these i18n functionalities are not necessary per se for ALA node so PRs 
 
 ## Current collectory i18n issues
 
+- [ ] When there is no data to display in the sections included in "Registros" tab "No data to display" is shown. It should be written in Spanish ("Sin datos que mostrar"). I can't find it in Crowdin.
+![image](https://user-images.githubusercontent.com/99327523/185906153-bba0426b-1a2b-473b-ab7c-de67b7c91723.png)
+
+
+
 - [ ] In the section "Por información de datos" in the tab "Registros", the word "assertions" is not translated as (aserciones). This word is shown when the arrow of the mouse is one any bar of the bar graph.
 ![image](https://user-images.githubusercontent.com/99327523/185904376-74cc8524-3333-4436-9579-731aee63d02e.png)
 
