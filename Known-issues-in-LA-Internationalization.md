@@ -13,17 +13,22 @@ Many of these i18n functionalities are not necessary per se for ALA node so PRs 
 - [ ] A message is shown in English about the number of collections when clicking on an institution pin on the map at Collectory main page (https://colecciones.gbif.es/?lang=es). It is desirable to get it in Spanish. 
 ![image](https://user-images.githubusercontent.com/99327523/185866105-dd71d3fc-e68f-4921-a6e7-2a87781f4cd2.png)
 
+
 - [ ] The sentence "Mostrar todo 111 colecciones" in the button "Todas las colecciones" in Collectory main page (https://colecciones.gbif.es/?lang=es) should be translated as "Mostrar 111 colecciones". It is not present in Crowdin.
 ![image](https://user-images.githubusercontent.com/99327523/185095227-9aaf52d6-a253-414e-8dac-79f35d7babda.png)
+
 
 - [ ] The sentence "Actualmente solo las colecciones de GBIF.ES se muestran los socios" in Collectory main page (https://colecciones.gbif.es/?lang=es) should be translated as it is registered in Crowdin (https://crowdin.com/translate/ala-i18n/3/en-es?filter=basic&value=0#q=partners): "Actualmente sólo se muestran las colecciones de los socios del Portal de Datos".
 ![image](https://user-images.githubusercontent.com/99327523/185093064-14525d8f-9a42-4db8-a151-8f370b6c052b.png)
 
+
 - [ ] The sentence "227,948 records puede ser accedido a través de Portal de Datos de GBIF.ES" in "Registros" tab (https://colecciones.gbif.es/public/show/co82?lang=es) is not in Crowdin. It should be translated as "Se puede accedee a 227,948 registros a través del Portal de Datos de GBIF.ES"
 ![image](https://user-images.githubusercontent.com/99327523/185092184-33a3800d-358b-493d-8f94-3350a79e3839.png)
 
+
 - [ ] Unclassified should be translated as "Sin clasificar" in "Estadísticas de uso" tab. I can't find it in Crowdin. 
 ![image](https://user-images.githubusercontent.com/99327523/185072266-5c421e3b-1c5f-4e58-a753-e658f86d4de5.png)
+
 
 - [ ] Testing should be translated as "pruebas" in "Estadísticas de uso" tab. It is already translated in Crowdin: https://crowdin.com/translate/ala-i18n/310/en-es?filter=basic&value=0#q=Testing
 ![image](https://user-images.githubusercontent.com/99327523/185071585-75ab7974-7606-4252-ae66-c6f80c1687c4.png)
