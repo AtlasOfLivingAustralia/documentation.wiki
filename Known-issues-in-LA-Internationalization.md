@@ -11,6 +11,11 @@ Many of these i18n functionalities are not necessary per se for ALA node so PRs 
 
 ## Current collectory i18n issues
 
+- [ ] There is not map legend/key explaning the meaning of the colours and shape of locations.
+![image](https://user-images.githubusercontent.com/99327523/185875760-ff424cf2-6543-4bda-8076-02e89de44633.png)
+It could be useful to add a text clarifiying that the numbers on the circles correspond to number of instituions and not number of collections.
+
+
 - [ ] If there is not collection corresponding to one of the categories shown in the left buttons, the text "Haga clic en el nombre de la colección para ver más detalles, incluyendo los registros de especímenes digitalizados para la colección. Las colecciones no mostradas en el mapa (debido a la falta de información de ubicación) están marcadas" should not be present in the heading of "Lista" tab.
 e.g.: Microorganismos
 ![image](https://user-images.githubusercontent.com/99327523/185873800-c5779615-5985-4334-bcd9-68b9880c831b.png)
