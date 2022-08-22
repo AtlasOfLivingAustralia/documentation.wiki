@@ -11,6 +11,11 @@ Many of these i18n functionalities are not necessary per se for ALA node so PRs 
 
 ## Current collectory i18n issues
 
+- [ ] If there is not collection corresponding to one of the categories shown in the left buttons, the text "Haga clic en el nombre de la colección para ver más detalles, incluyendo los registros de especímenes digitalizados para la colección. Las colecciones no mostradas en el mapa (debido a la falta de información de ubicación) están marcadas" should not be present in the heading of "Lista" tab.
+e.g.: Microorganismos
+![image](https://user-images.githubusercontent.com/99327523/185873800-c5779615-5985-4334-bcd9-68b9880c831b.png)
+
+
 - [ ] In a specific collection, in the tab that shows the registers digitalized available ("Registros") in the section "Por información de datos" (https://colecciones.gbif.es/public/show/co76?lang=es), "Not supplied" should be translated as "No facilitado / Sin datos". 
 ![image](https://user-images.githubusercontent.com/99327523/185870540-c18f2022-1186-4c57-9390-30dff66c1b8e.png)
 
