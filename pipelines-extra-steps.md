@@ -124,7 +124,7 @@ If you are using cassandra in your LA portal and you want to migrate to use pipe
 ```
 3. Be sure that you can connect ssh passwordless from your pipelines jenkins to your cassandra, from the spark user to `someuser` in cassandra  that can run the previous script.
 4. Adapt the migration-uuid job to fit to your infrastructure and users
-5. Copy the migration jar to your pipelines master. Currently this is a WIP. See [this issue](https://github.com/AtlasOfLivingAustralia/ala-install/issues/584).
+5. Verify that you have `la-pipelines-migration` installed in your pipelines master. Verify that the `Migrate-uuid` pipelines job JAR is pointing to `/usr/share/la-pipelines/la-pipelines.jar`. See [this issue](https://github.com/AtlasOfLivingAustralia/ala-install/issues/584).
 
 ## Your layers
 
