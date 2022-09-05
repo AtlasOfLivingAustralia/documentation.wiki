@@ -97,6 +97,8 @@ This is the alphabetical list of known recommended dependencies:
 
 ### OS dependencies
 
+**Note**: This part is a WIP section while we complete tests of [#598](https://github.com/AtlasOfLivingAustralia/ala-install/issues/598) and [#599](https://github.com/AtlasOfLivingAustralia/ala-install/issues/599).
+
 - collectory: ubuntu (>= 18.04 <= 20.04)
 - ala_hub: ubuntu (>= 18.04 <= 20.04)
 - biocache_service: ubuntu (>= 18.04 <= 20.04)
