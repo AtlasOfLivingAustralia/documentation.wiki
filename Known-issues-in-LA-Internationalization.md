@@ -94,6 +94,25 @@ https://github.com/AtlasOfLivingAustralia/bie-index/blob/e9e6685c6902ee3f4cf5f3b
 - [ ] ![image](https://user-images.githubusercontent.com/180085/166232702-3d8bf3f0-fa3d-463d-b548-255a2d958183.png)
 [source](https://github.com/AtlasOfLivingAustralia/ala-bie-hub/blob/c658f4758fd630b5e80cd6b0c988d14016d93803/grails-app/views/species/search.gsp#L24)
 
+## Current spatial-hub / spatial-service issues
+
+
+- [ ] The drop-down list shown for "Facet" (left side menu) has not translated terms. Some of them are arranged vertically.
+
+![image](https://user-images.githubusercontent.com/99327523/190130445-70db52cd-b50a-43c8-ba63-93f2c79953a0.png)
+
+
+- [ ] There are many forms which have many terms and sentences not translated into Spanish that are not present in Crowdin. E.g.
+
+![image](https://user-images.githubusercontent.com/99327523/190131731-77d1d045-b186-4c2b-be42-57dda97e769a.png)
+
+
+- [ ] There sentences and words that are translated from English to Spanish in Crowdin, but remain not translated in forms. E.g.
+
+![image](https://user-images.githubusercontent.com/99327523/190135602-32c3ad2c-47da-4da8-b5f5-6315391461dd.png)
+
+
+
 ## ALA or Australia occurrences in messages
 
 - alerts: `more.blogsnews.update.message=New ALA blog items have been added.$`
