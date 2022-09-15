@@ -11,6 +11,20 @@ Many of these i18n functionalities are not necessary per se for ALA node so PRs 
 
 ## Current collectory i18n issues
 
+- [ ] The sentence related to the number of registers for each group shown in the left side of the main page, is not present in Crowdin. Traslations should be as follows:
+- 89 colecciones de fauna
+- 21 colecciones de insectos
+- 78 colecciones de plantas
+- 4 colecciones de hongos
+
+- E.g.
+
+![image](https://user-images.githubusercontent.com/99327523/190325763-d55622dc-fb3d-4c10-994d-568036454cdd.png)
+
+
+
+
+
 - [ ] When there is no data to display in the sections included in "Registros" tab "No data to display" is shown. It should be written in Spanish ("Sin datos que mostrar"). I can't find it in Crowdin.
 ![image](https://user-images.githubusercontent.com/99327523/185906153-bba0426b-1a2b-473b-ab7c-de67b7c91723.png)
 
