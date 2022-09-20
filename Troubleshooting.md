@@ -60,11 +60,23 @@ A simple check like `service tomcat7 status` or `service cas status` etc can giv
 
 Check the follow services are running in your servers:
 - `nginx` and or `apache2`
-- `tomcat7`
+- `tomcat7`, `tomcat8` or `tomcat9`
 - `postgres`
 - `mysql`
 - `solr`
 - `cassandra`
+
+Or other ALA services like:
+- `image-service` 
+- `doi-service` 
+- `ala-namematching-service`
+- `ala-sensitive-data-service` 
+
+you can verify too with:
+```
+service ala-namematching-service status 
+journalctl -u ala-namematching-service 
+```
 
 If you are using CAS, verify also these services are up and running correctly:
 - `cas`
