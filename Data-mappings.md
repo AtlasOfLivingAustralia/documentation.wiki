@@ -11,7 +11,7 @@
 * [Example](#example)
 * [Testing](#testing)
 * [In case don't have collectionCode in your datasets](#in-case-dont-have-collectioncode-in-your-datasets)
-
+* [Missing mappings](#missing-mappings)
 ## Introduction
 
 Data mappings link Institutions and/or Collections in your LA Collectory with DwC-A `institutionCode` and `collectionCode` values in Occurrence records so that Data Resources are linked with their respective LA entities when ingested by biocache. We explain here how to map `institutionCode` and `collectionCode` in our DwC-A occurrences files to Institutions and Collections in the LA Collectory service, so that records and counts are associated with them in the Collectory service.
@@ -224,3 +224,12 @@ If some of your publishers do not include `collectionCode` in their datasets a s
 A capture of adding default `collectionCode` in data resource edition:
 
 ![default collectionCode](/AtlasOfLivingAustralia/documentation/wiki/img/defaultColCode.png)
+
+## Missing mappings
+
+You can search for collections or institutions without mappings:
+
+```sql
+SELECT c.id, c.acronym, c.name FROM collection c WHERE c.id NOT IN (SELECT pm.collection_id FROM provider_map pm);
+SELECT i.id, i.acronym, i.name FROM institution i WHERE i.id NOT IN (SELECT pm.institution_id FROM provider_map pm);
+```
