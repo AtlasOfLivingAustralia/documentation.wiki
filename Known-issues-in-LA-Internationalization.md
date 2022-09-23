@@ -15,6 +15,14 @@ Many of these i18n functionalities are not necessary per se for ALA node so PRs 
 
 ![image](https://user-images.githubusercontent.com/99327523/191919213-05510a23-9ed9-465d-adaa-b3d59d22333a.png)
 
+- [ ] When creating a new account in https://auth.gbif.es/userdetails/registration/createAccount?lang=es, many warning messages can be shown. They are not present in Crowdin so they can't be translated: 
+
+![image](https://user-images.githubusercontent.com/99327523/191920482-c7210251-b39a-4fd2-a93c-6df26fb7b9a6.png)
+
+- [ ] On of the texts informing that the login has been succesful in https://auth.gbif.es/cas/login?locale=es&lang=es is translated in Crowdin but shown in English: 
+
+![image](https://user-images.githubusercontent.com/99327523/191921705-ae1da70e-f743-4cc5-b9f7-e798076b4cd5.png)
+
 
 ## Current collectory i18n issues
 
