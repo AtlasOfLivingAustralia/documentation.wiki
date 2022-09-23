@@ -9,6 +9,13 @@ As soon as these PRs are merged, released and deployed the internationalization 
 
 Many of these i18n functionalities are not necessary per se for ALA node so PRs and translations from other countries with these necessities are welcome.
 
+## Current userdetails issues
+
+- [ ] The heading introducing the forgotten password link (https://auth.gbif.es/userdetails/registration/forgottenPassword) is translated in Crowdin but still shown in English in that page: 
+
+![image](https://user-images.githubusercontent.com/99327523/191919213-05510a23-9ed9-465d-adaa-b3d59d22333a.png)
+
+
 ## Current collectory i18n issues
 
 - [ ] The sentence related to the number of registers for each group shown in the left side of the main page, is not present in Crowdin. Traslations should be as follows:
