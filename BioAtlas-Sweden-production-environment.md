@@ -55,9 +55,9 @@ The BioAtlas Sweden Data Portal has the following front-end components:
 ## Overview of Content
 The BioAtlas Sweden Data Portal currently serves over 79 million occurrence records.
 
-The portal also hosts an online web-based platform for reproducible open research, Mirroreum, which is available at:
-
-https://mirroreum.bioatlas.se/
+###  mirroreum / rstudio 
+- The portal also hosts an online web-based platform for reproducible open research, Mirroreum, which is available at:
+- https://mirroreum.bioatlas.se/
 
 ## Overview of Production Environment
 The BioAtlas Sweden Data Portal is hosted on a virtual server with the following specifications:
