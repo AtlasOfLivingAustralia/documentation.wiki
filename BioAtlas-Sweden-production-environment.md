@@ -47,8 +47,8 @@ The BioAtlas Sweden Data Portal has the following front-end components:
 | wordpress     | https://bioatlas.se/ | https://biodiversitydata.se/ |
 | biocachehub   | https://bioatlas.se/generic-hub/search | - |
 | collectory    | https://bioatlas.se/collectory/ | https://collections.biodiversitydata.se |
-| imageservice  | https://bioatlas.se/images/ | https://api.biodiversitydata.se/ |
-| apiservice    | https://bioatlas.se/api/ | https://bioatlas.se/api/ |
+| imageservice  | https://bioatlas.se/images/ | https://images.biodiversitydata.se/ |
+| apiservice    | https://bioatlas.se/api/ |  https://api.biodiversitydata.se/ |
 | mirroreum     | https://mirroreum.bioatlas.se/ | https://mirroreum.biodiversitydata.se |
 
 ## Overview of Content
