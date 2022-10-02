@@ -42,14 +42,14 @@ https://help.github.com/articles/about-releases/ .
 ## Components in Production
 The BioAtlas Sweden Data Portal has the following front-end components:
 
-| Components  | URL |
-| ------------- | ------------- |
-| wordpress     | https://bioatlas.se/ |
-| biocachehub   | https://bioatlas.se/generic-hub/search |
-| collectory    | https://bioatlas.se/collectory/ |
-| imageservice  | https://bioatlas.se/images/ |
-| apiservice    | https://bioatlas.se/api/ |
-| mirroreum     | https://mirroreum.bioatlas.se/ |
+| Components  | old URL | new URL  
+| ------------- | ------------- |  ------------- |
+| wordpress     | https://bioatlas.se/ | https://bioatlas.se/ |
+| biocachehub   | https://bioatlas.se/generic-hub/search | https://bioatlas.se/generic-hub/search |
+| collectory    | https://bioatlas.se/collectory/ | https://bioatlas.se/collectory/ |
+| imageservice  | https://bioatlas.se/images/ | https://bioatlas.se/images/ |
+| apiservice    | https://bioatlas.se/api/ | https://bioatlas.se/api/ |
+| mirroreum     | https://mirroreum.bioatlas.se/ | https://mirroreum.bioatlas.se/ |
 
 ## Overview of Content
 The BioAtlas Sweden Data Portal currently serves over 79 million occurrence records.
