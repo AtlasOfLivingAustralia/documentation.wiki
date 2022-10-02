@@ -3,8 +3,8 @@
 BioAtlas Sweden Data Portal is a multi-container Docker application based on ALA components deployed together as Docker services. Each of the ALA modules/components and their necessary backend components (database, search index, webserver, proxy ) run in individual docker containers. Named volumes are used for persisting data generated and used by the docker containers.
 
 The portal is under active development and the source code is publicly available at:
-
-https://github.com/bioatlas/ala-docker
+- https://github.com/bioatlas/ala-docker
+- mirroreum is available at https://github.com/biodiversitydata-se/mirroreum 
 
 Usage instructions for deploying the system are here:
 
