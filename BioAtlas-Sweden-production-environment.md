@@ -49,8 +49,8 @@ The BioAtlas Sweden Data Portal has the following front-end components:
 | collectory    | https://bioatlas.se/collectory/ | https://collections.biodiversitydata.se | - |
 | imageservice  | https://bioatlas.se/images/ | https://images.biodiversitydata.se/ | - |
 | apiservice    | https://bioatlas.se/api/ |  https://api.biodiversitydata.se/ | - |
-| spatial portal | - | https://spatial.biodiversitydata.se | - |
-| mirroreum     | https://mirroreum.bioatlas.se/ | https://mirroreum.biodiversitydata.se | - |
+| spatial portal | - | https://spatial.biodiversitydata.se | YES |
+| mirroreum     | https://mirroreum.bioatlas.se/ | https://mirroreum.biodiversitydata.se | YES |
 
 ## Overview of Content
 The BioAtlas Sweden Data Portal currently serves over 79 million occurrence records.
