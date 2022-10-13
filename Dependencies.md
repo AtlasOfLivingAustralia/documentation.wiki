@@ -62,46 +62,4 @@ but these are invalid:
 
 ## Dependencies list
 
-This is the alphabetical list of known recommended dependencies:
-
-- ala-install (>= 2.0.3): ansible (2.10.3) [↗](https://github.com/AtlasOfLivingAustralia/ala-install/releases/tag/v2.0.3), ubuntu (>= 18.04)
-- biocache-service (>= 2.5.0): tomcat (>= 9)
-- biocache-service (>= 2.7.0): biocache-store (>= 2.6.1) [↗](https://github.com/AtlasOfLivingAustralia/biocache-service/releases/tag/2.7.0)
-- biocache-store (any): biocache-service (< 3.0.0) 
-- biocache-store (>= 2.4.5): image-service (>= 1.0.7) [↗](https://github.com/AtlasOfLivingAustralia/biocache-store/releases/tag/2.4.5)
-- image-service (>= 1.1): ala-install (>= 2.0.8) [↗](https://github.com/AtlasOfLivingAustralia/ala-install/releases/tag/v2.0.8)
-- pipelines (any): biocache-service (>= 3.0.0)
-- pipelines (any): ala-install (>= 2.1.0) [↗](https://github.com/AtlasOfLivingAustralia/ala-install/releases/tag/v2.1.0)
-- pipelines (any): ala-namematching-service (> 1.0.0) [↗](https://github.com/AtlasOfLivingAustralia/biocache-service/commit/b91602e9d914ceee3ea41ba7656dd1c73e95662a#commitcomment-57637779)
-- pipelines (any) image-service (>= 1.1.7.4) [↗](https://github.com/AtlasOfLivingAustralia/image-service/releases/tag/1.1.0) 
-- spatial-hub (>= 0.3.12): spatial-service (> 0.3.12) [↗](https://github.com/AtlasOfLivingAustralia/spatial-hub/releases/tag/0.3.12)
-- spark (^2.4.5): java (^8)
-- hadoop(^2.8.2): java (^8)
-- pipelines (any): java (^8) [↗](https://github.com/gbif/pipelines/issues/611)
-- solr (^8) + zookeeper: java (^11) both
-- ala-namematching-service (with ala-name-matching >= 0.4.0): lucene 8 indexes
-- ala-namematching-service (with ala-name-matching < 0.4.0): lucene 6 indexes
-- ala-sensitive-data-service (< 1.4.7): lucene 6 indexes
-- ala-sensitive-data-service (>= 1.4.7): lucene 8 indexes
-- bie-index: nameindex (lucene 6 indexes)
-- species-list (< 4.0): nameindex (lucene 6 indexes)
-- species-list (>= 4.0): namematching-ws service (so lucene 8 indexes) [↗](https://github.com/AtlasOfLivingAustralia/specieslist-webapp/issues/199)
-- sds: nameindex (lucene 6 indexes)
-- ala-cas-5 (>= 6.5.6-3): cas-management (>= 6.5.5-2), userdetails (>= 3.0.1), apikey (>= 1.7.0), java (>= 11)
-- cas-management (>= 6.5.5-2): ala-cas-5 (>= 6.5.6-3), userdetails (>= 3.0.1), apikey (>= 1.7.0), java (>= 11)
-- userdetails (>= 3.0.1): ala-cas-5 (>= 6.5.6-3), cas-management (>= 6.5.5-2),  apikey (>= 1.7.0), java (>= 11)
-- apikey (>= 1.7.0): ala-cas-5 (>= 6.5.6-3): cas-management (>= 6.5.5-2), userdetails (>= 3.0.1), java (>= 11)
-- ala-bie-hub (> 2.0.1): java (>= 11), 
-- alerts (>= 2.0.0): java (>= 11), 
-- logger (> 4.0.1): java (>= 11),
-
-### Other dependencies relevant only for the LA Community
-
-This is a list of dependencies only relevant for the LA Community for some reason (for instance, because the code is adapted to be used by the LA community outside Australia).
-
-- alerts (>= 1.5.1): regions (>= 3.3.5), biocache-hub (>= 3.2.9), bie-hub (>= 1.5.0) [↗](https://github.com/AtlasOfLivingAustralia/alerts/issues/57)
-- dashboard (>= 2.2): ala-install (>= 2.0.5) [↗](https://github.com/AtlasOfLivingAustralia/ala-install/releases/tag/v2.0.5)
-- doi (>= 1.1): biocache-service (>= 2.5.0), regions (>= 3.3.4) [↗](https://github.com/AtlasOfLivingAustralia/doi-service/releases/tag/1.1)
-- (...)
-
-**Feel free to edit** and improve this page!
+The dependencies list is now maintained [here](https://raw.githubusercontent.com/living-atlases/la-toolkit-backend/master/assets/dependencies.yaml). Feel free to add issues or send PRs.
