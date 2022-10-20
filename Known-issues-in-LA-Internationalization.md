@@ -27,10 +27,10 @@ Many of these i18n functionalities are not necessary per se for ALA node so PRs 
 ## Current collectory i18n issues
 
 - [ ] The sentence related to the number of registers for each group shown in the left side of the main page, is not present in Crowdin. Traslations should be as follows:
-- 89 colecciones de fauna
-- 21 colecciones de insectos
-- 78 colecciones de plantas
-- 4 colecciones de hongos
+- 89 colecciones/bases de datos de fauna
+- 21 colecciones/bases de datos de insectos
+- 78 colecciones/bases de datos de plantas
+- 4 colecciones/bases de datos de hongos
 
 - E.g.
 
