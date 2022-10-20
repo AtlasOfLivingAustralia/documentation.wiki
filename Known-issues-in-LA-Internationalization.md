@@ -73,10 +73,6 @@ e.g.: Microorganismos
 ![image](https://user-images.githubusercontent.com/99327523/185095227-9aaf52d6-a253-414e-8dac-79f35d7babda.png)
 
 
-- [ ] The sentence "Actualmente solo las colecciones de GBIF.ES se muestran los socios" in Collectory main page (https://colecciones.gbif.es/?lang=es) should be translated as it is registered in Crowdin (https://crowdin.com/translate/ala-i18n/3/en-es?filter=basic&value=0#q=partners): "Actualmente sólo se muestran las colecciones de los socios del Portal de Datos".
-![image](https://user-images.githubusercontent.com/99327523/185093064-14525d8f-9a42-4db8-a151-8f370b6c052b.png)
-
-
 - [ ] The sentence "227,948 records puede ser accedido a través de Portal de Datos de GBIF.ES" in "Registros" tab (https://colecciones.gbif.es/public/show/co82?lang=es) is not in Crowdin. It should be translated as "Se puede accedee a 227,948 registros a través del Portal de Datos de GBIF.ES"
 ![image](https://user-images.githubusercontent.com/99327523/185092184-33a3800d-358b-493d-8f94-3350a79e3839.png)
 
