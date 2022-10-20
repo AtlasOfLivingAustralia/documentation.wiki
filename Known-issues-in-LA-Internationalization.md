@@ -73,7 +73,7 @@ e.g.: Microorganismos
 ![image](https://user-images.githubusercontent.com/99327523/185095227-9aaf52d6-a253-414e-8dac-79f35d7babda.png)
 
 
-- [ ] The sentence "227,948 records puede ser accedido a través de Portal de Datos de GBIF.ES" in "Registros" tab (https://colecciones.gbif.es/public/show/co82?lang=es) is not in Crowdin. It should be translated as "Se puede accedee a 227,948 registros a través del Portal de Datos de GBIF.ES"
+- [ ] The sentence "227,948 records puede ser accedido a través de Portal de Datos de GBIF.ES" in "Registros" tab (https://colecciones.gbif.es/public/show/co82?lang=es) is not in Crowdin. It should be translated as "Se puede acceder a 227,948 registros a través del Portal de Datos de GBIF.ES"
 ![image](https://user-images.githubusercontent.com/99327523/185092184-33a3800d-358b-493d-8f94-3350a79e3839.png)
 
 
