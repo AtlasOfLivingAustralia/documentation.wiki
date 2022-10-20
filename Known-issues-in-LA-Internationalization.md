@@ -65,11 +65,11 @@ e.g.: Microorganismos
 ![image](https://user-images.githubusercontent.com/99327523/185870540-c18f2022-1186-4c57-9390-30dff66c1b8e.png)
 
 
-- [ ] A message is shown in English about the number of collections when clicking on an institution pin on the map at Collectory main page (https://colecciones.gbif.es/?lang=es). It is desirable to get it in Spanish. 
+- [ ] A message is shown in English about the number of collections when clicking on an institution pin on the map at Collectory main page (https://colecciones.gbif.es/?lang=es). It is desirable to get it in Spanish, and having the term "colecciones/bases de datos". 
 ![image](https://user-images.githubusercontent.com/99327523/185866105-dd71d3fc-e68f-4921-a6e7-2a87781f4cd2.png)
 
 
-- [ ] The sentence "Mostrar todo 111 colecciones" in the button "Todas las colecciones" in Collectory main page (https://colecciones.gbif.es/?lang=es) should be translated as "Mostrar 111 colecciones". It is not present in Crowdin.
+- [ ] The sentence "Mostrar todo 111 colecciones" in the button "Todas las colecciones" in Collectory main page (https://colecciones.gbif.es/?lang=es) should be translated as "Mostrar 111 colecciones/bases de datos". It is not present in Crowdin.
 ![image](https://user-images.githubusercontent.com/99327523/185095227-9aaf52d6-a253-414e-8dac-79f35d7babda.png)
 
 
