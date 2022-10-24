@@ -233,3 +233,19 @@ You can search for collections or institutions without mappings:
 SELECT c.id, c.acronym, c.name FROM collection c WHERE c.id NOT IN (SELECT pm.collection_id FROM provider_map pm);
 SELECT i.id, i.acronym, i.name FROM institution i WHERE i.id NOT IN (SELECT pm.institution_id FROM provider_map pm);
 ```
+
+Also you can search for drs without institution:
+
+http://your-solr/solr/biocache/select?q=-institution_uid:[%22%22%20TO%20*]&rows=0&wt=json&facet.field=data_resource_uid&facet=on&facet.limit=-1&json.nl=map&facet.sort=index&facet.mincount=1
+
+and without collection code:
+
+http://your-solr/solr/biocache/select?q=-collection_uid:[%22%22%20TO%20*]&rows=0&wt=json&facet.field=data_resource_uid&facet=on&facet.limit=-1&json.nl=map&facet.sort=index&facet.mincount=1
+
+The same in pipelines indexes:
+
+http://your-solr/solr/biocache/select?q=-collectionUid:[%22%22%20TO%20*]&rows=0&wt=json&facet.field=dataResourceUid&facet=on&facet.limit=-1&json.nl=map&facet.sort=index&facet.mincount=1
+
+and:
+
+http://your-solr/solr/biocache/select?q=-institutionUid:[%22%22%20TO%20*]&rows=0&wt=json&facet.field=dataResourceUid&facet=on&facet.limit=-1&json.nl=map&facet.sort=index&facet.mincount=1
