@@ -345,6 +345,12 @@ cqlsh:occ> exit
 ```
 So there you can detect things like if some field like the `collectionUid_p` is not null or the institution to detect wrong data mappings.
 
+Or in one line:
+
+```
+cqlsh -e "expand on; use occ; select cl_p from occ where rowkey='4497d99a-21b4-40b0-b709-3f6762c36a53'"
+```
+
 ### Solr
 
 #### Accessing solr from the outside
