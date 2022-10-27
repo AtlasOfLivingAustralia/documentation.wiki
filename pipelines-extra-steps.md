@@ -235,6 +235,10 @@ The `validation-report` step and jenkins job generate some useful html reports t
 
 In order to make the html work in jenkins (using localhost works without problem) you have to "relax" the content security policy : https://wiki.jenkins.io/JENKINS/Configuring-Content-Security-Policy.html
 
+```
+System.setProperty("hudson.model.DirectoryBrowserSupport.CSP", "sandbox allow-scripts; default-src 'self' 'unsafe-inline'; img-src 'self'; style-src 'self' 'unsafe-inline';")
+```
+
 ![Validation-report](img/validation-report-sec.png).
 
-(probably this setting can be improved and restricted a bit.
+probably this setting can be improved and restricted a bit.
