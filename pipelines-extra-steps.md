@@ -239,6 +239,6 @@ In order to make the html work in jenkins (using localhost works without problem
 System.setProperty("hudson.model.DirectoryBrowserSupport.CSP", "sandbox allow-scripts; default-src 'self' 'unsafe-inline'; img-src 'self'; style-src 'self' 'unsafe-inline';")
 ```
 
-![Validation-report](img/validation-report-sec.png).
+![Validation-report](img/validation-report-sec.png)
 
 probably this setting can be improved and restricted a bit.
