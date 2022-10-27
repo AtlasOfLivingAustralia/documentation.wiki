@@ -1,7 +1,7 @@
  
 ### Spark / hadoop 
 
-#### Some hdfs commands
+Some hdfs commands useful for pipelines:
 
 ##### Make a directory:
 
@@ -36,7 +36,14 @@ hdfsadmin -dfs format
 ```
 (this was suggested by Dave in Slack).
 
-##### copy all duplicate key csv files into /tmp
+##### copy all duplicateKeys.csv files into /tmp
+
+If some dr has duplicate keys it cannot be indexed and you can see a log like:
+```
+The dataset can not be indexed. See logs for more details: HAS_DUPLICATES
+```
+
+In this case a duplicateKeys.csv file is generated with details of the duplicate records. You can copy these files into local filesystem with: 
 
 ```
 for i in `sudo -u spark /data/hadoop/bin/hdfs dfs -ls -S /pipelines-data/dr*/1/validation/duplicateKeys.csv | grep -v "     0 " | cut -d "/" -f 3` ; do sudo -u spark /data/hadoop/bin/hdfs dfs -copyToLocal -f /pipelines-data/$i/1/validation/duplicateKeys.csv /tmp/duplicateKeys-$i.csv; done
