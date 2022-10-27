@@ -226,3 +226,15 @@ sampling:
   baseUrl: https://spatial.l-a.site/ws/
 
 ```
+
+### Validation-report 
+
+The `validation-report` step and jenkins job generate some useful html reports to summarize the whole process results:
+
+![Validation-report](img/validation-report.png).
+
+In order to make the html work in jenkins (using localhost works without problem) you have to "relax" the content security policy : https://wiki.jenkins.io/JENKINS/Configuring-Content-Security-Policy.html
+
+![Validation-report](img/validation-report-sec.png).
+
+(probably this setting can be improved and restricted a bit.
