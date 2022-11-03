@@ -15,4 +15,4 @@ But for old running image services, depending on the version you are running you
 - new image service installed >= `1.1` 
   - stop the image service (since 1.0 with `service image-service stop`) 
   - Follow the [upgrading-from 1.0](https://github.com/AtlasOfLivingAustralia/image-service/wiki/Upgrading-from-1.0-to-1.1) steps.
-  - updated the `image-service` using a recent `ala-install` version
+  - update the `image-service` using a recent `ala-install` version
