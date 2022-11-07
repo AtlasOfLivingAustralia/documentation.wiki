@@ -2,9 +2,9 @@ There are two type of data here: those who are added by the administrator, and t
 
 One of the administrators rights is to upload data on LA portal; there are different types :
 
-• Metadata: collections, institutions, data providers, data hubs, contact, data resources
-• Configuration data: providerCode, providerMaps
-• Occurrence: Resource (including resources GBIF)
+- Metadata: collections, institutions, data providers, data hubs, contact, data resources
+- Configuration data: providerCode, providerMaps
+- Occurrence: Resource (including resources GBIF)
 
 You will find below a schema showing how the data type works together.
 
