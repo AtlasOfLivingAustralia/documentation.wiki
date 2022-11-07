@@ -16,6 +16,8 @@ You will find below a schema showing how the data type works together.
 4. One Data Resource can have one or more Institutions and one Data Provider but can be link to many Collections and many Institutions.
 5. One Data Hub can have many Collections, Institutions and Data Resources.
 
+These links are all optional - some Living Atlases are not using Data Providers - LAs which are largely connecting specimen data, and similarly some Living Atlases which are largely observational aren't using Institutions…
+
 ## Type of data
 
 The addition of these elements in the collectory service is carried out via the administration pages so, the first step is to login (something like `https://collectory.l-a.site/admin`)  in order to see it. The figure below is is the customization made by GBIF France but you will be able to see the same menu.
