@@ -1,10 +1,20 @@
-There are two type of data here: those who are added by the administrator, and those who are objects created by the GBIF.org (objects contained in the IPT).
+A Living Atlas collectory maintains metadata that describe:
+
+- collections: natural history collections;
+- institutions: institutions and organisations that manage collections;
+- dataProviders: providers of biodiversity information in electronic form, eg occurrence records, websites;
+- dataResources: specific resources made available by data providers;
+- tempDataResources: temporary resources holding records uploaded to the sandbox;
+- dataHubs: aggregators of biodiversity data; and
+- contacts: for any of the above resources.
+
+There are two type of data here: those who are added by the administrator, and those who are objects created by the GBIF.org (objects contained in some IPT).
 
 One of the administrators rights is to upload data on LA portal; there are different types :
 
 - Metadata: collections, institutions, data providers, data hubs, contact, data resources
 - Configuration data: providerCode, providerMaps
-- Occurrence: Resource (including resources GBIF)
+- Occurrence: Resource (including GBIF data resources)
 
 You will find below a schema showing how the data type works together.
 
