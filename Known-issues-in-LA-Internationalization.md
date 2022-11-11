@@ -135,7 +135,7 @@ https://github.com/AtlasOfLivingAustralia/bie-index/blob/e9e6685c6902ee3f4cf5f3b
 
 - [ ] In the page showing the occurrence records from a specific institution, the word institution should be translated as "Institución"
 
-
+E. g. https://registros.gbif.es/occurrence/search?q=institution_uid%3Ain119&lang=es
 
 ## ALA or Australia occurrences in messages
 
