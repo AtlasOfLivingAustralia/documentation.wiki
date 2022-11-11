@@ -127,9 +127,15 @@ https://github.com/AtlasOfLivingAustralia/bie-index/blob/e9e6685c6902ee3f4cf5f3b
 ![image](https://user-images.githubusercontent.com/99327523/190131731-77d1d045-b186-4c2b-be42-57dda97e769a.png)
 
 
-- [ ] There sentences and words that are translated from English to Spanish in Crowdin, but remain not translated in forms. E.g.
+- [ ] There are sentences and words that are translated from English to Spanish in Crowdin, but remain not translated in forms. E.g.
 
 ![image](https://user-images.githubusercontent.com/99327523/190135602-32c3ad2c-47da-4da8-b5f5-6315391461dd.png)
+
+## Data portal issues
+
+- [ ] In the page showing the occurrence records from a specific institution, the word institution should be translated as "Institución"
+
+- [ ]
 
 
 
