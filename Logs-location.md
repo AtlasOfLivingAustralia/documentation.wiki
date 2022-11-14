@@ -12,7 +12,7 @@ CAS and Related, and `imager-service`:
 - `/var/log/atlas/`
 
 Spatial:
-- `/data/ala/data/geoserver_data_dir/logs/geoserver.log`
+- `/data/geoserver_data_dir/logs/geoserver.log`
 
 Webservers:
 - `/var/log/apache2/`
