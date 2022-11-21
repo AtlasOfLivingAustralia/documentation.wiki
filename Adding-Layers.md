@@ -22,7 +22,7 @@ In this page we document how to:
         2. View configuration for layers (default username/password = admin/geoserver)
     2. Test the following JSON services:
         1. Check your layer appears in the layer list: [http://spatial.l-a.site/ws/layers](http://spatial.l-a.site/ws/layers)
-        2. Check you field(s) appears in the fields list: [http://spatial.l-a.site/ws/fields](http://spatial.l-a.site/ws/fields)
+        2. Check your field(s) appears in the fields list: [http://spatial.l-a.site/ws/fields](http://spatial.l-a.site/ws/fields)
         3. List the objects in the field [http://spatial.l-a.site/ws/objects/](http://spatial.l-a.site/ws/objects/)`<FIELD_ID>`
          - eg. [http://spatial.l-a.site/ws/objects/](http://spatial.l-a.site/ws/objects/)`cl10003`
         5. Retrieve the details of single object [http://spatial.l-a.site/ws/object/](http://spatial.l-a.site/ws/object/)`<OBJECT_ID>`
