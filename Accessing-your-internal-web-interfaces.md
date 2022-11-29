@@ -60,7 +60,18 @@ Follow: https://www.forwardproxy.com/2018/12/using-putty-to-setup-a-quick-socks-
 
 You can configure your proxy in your computer to use that `8765` but it's better to only use it for some subdomains and use direct Internet connection to the rest. For that we recommend the chrome extension [Proxy SwitchyOmega]( https://chrome.google.com/webstore/detail/proxy-switchyomega/padekgcemlokbadohgkifijomclgjgif).
 
-## Step 3: Configure the proxy extension
+## Step 3: Configure your portal gateway /etc/hosts
+
+Imagine that you want to access to solr or a la-toolkit you installed in your portal. In this case, you have to add the internal IPs and names of this VMs to the `/etc/hosts` of your ssh portal gateway. For instance:
+
+```
+10.0.0.123 gbif-es-solrcloud-2022-1
+10.0.0.143 gbif-es-la-toolkit
+```
+
+In the next step we'll use these names to access to these internal IPs but through the ssh socks tunnel.
+
+## Step 4: Configure the proxy extension
 
 Now we'll configure the extension to automatic use the socks ssh proxy for some of our internal servers (if this example, those starting with `gbif-es-*` names in the `/etc/hosts` of our portal gateway).
 
