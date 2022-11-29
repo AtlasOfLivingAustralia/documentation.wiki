@@ -5,7 +5,9 @@ Many times you have to access to some web interface of a internal server in your
 You can use ssh port redirection but if you have to access to many other ports or to many other software (jenkins, spark, hadoop) is better to use other approach (like add some auth proxy vhost in your frontend to access to these interfaces). In this page we'll show you how to use a socks proxy in a GNU/Linux environment or [similar free sophisticated tanks](https://steve-parker.org/articles/others/stephenson/mgbs.shtml), but you can do something equivalent in Windows or Mac.
 
 
-# Using `ssh`
+## Step 1: Socks proxy
+
+### Using `ssh`
 
 Let's say that `ssh ubuntu@your-portal-gateway` is how you access to your portal gateway or to some of your portal servers. If you exec:
 
@@ -16,7 +18,7 @@ ssh -D 8765 ubuntu@your-portal-gateway
 This configure a `socks` ssh proxy in your local port `8765`. Using this proxy in a browser will redirect all your web petitions as they were accessing from `your-portal-gateway`. `autossh` maintains that socks proxy open.
 
 
-## Or better do the same using `autossh`
+### Or better do the same using `autossh`
 
 For this, install `autossh`:
 
@@ -50,15 +52,15 @@ This does the same that `ssh` but tries to maintain open that proxy until you re
 
 Now let's use that proxy (that is like a secure pipe or VPN between you and your portal).
 
-## Other option: using Windows and putty
+### Other option: using Windows and putty
 
 Follow: https://www.forwardproxy.com/2018/12/using-putty-to-setup-a-quick-socks-proxy/
 
-## Install a proxy extension in your browser
+## Step 2: Install a proxy extension in your browser
 
 You can configure your proxy in your computer to use that `8765` but it's better to only use it for some subdomains and use direct Internet connection to the rest. For that we recommend the chrome extension [Proxy SwitchyOmega]( https://chrome.google.com/webstore/detail/proxy-switchyomega/padekgcemlokbadohgkifijomclgjgif).
 
-## Configure the proxy extension
+## Step 3: Configure the proxy extension
 
 Now we'll configure the extension to automatic use the socks ssh proxy for some of our internal servers (if this example, those starting with `gbif-es-*` names in the `/etc/hosts` of our portal gateway).
 
