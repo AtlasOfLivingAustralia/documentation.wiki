@@ -50,6 +50,10 @@ This does the same that `ssh` but tries to maintain open that proxy until you re
 
 Now let's use that proxy (that is like a secure pipe or VPN between you and your portal).
 
+## Other option: using Windows and putty
+
+Follow: https://www.forwardproxy.com/2018/12/using-putty-to-setup-a-quick-socks-proxy/
+
 ## Install a proxy extension in your browser
 
 You can configure your proxy in your computer to use that `8765` but it's better to only use it for some subdomains and use direct Internet connection to the rest. For that we recommend the chrome extension [Proxy SwitchyOmega]( https://chrome.google.com/webstore/detail/proxy-switchyomega/padekgcemlokbadohgkifijomclgjgif).
