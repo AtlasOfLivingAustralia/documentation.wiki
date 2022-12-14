@@ -359,6 +359,12 @@ For administration tasks of `solr`, tunnel through the firewall using SSH by run
 
 and then visiting `http://localhost:8983/solr` in a browser
 
+[More advanced options](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Accessing-your-internal-web-interfaces).
+
+#### org.apache.solr.common.SolrException: missing content stream
+
+It seems that you are trying to import and index something in `bie-index` but you didn't send to solr any document to index (typically if you don't have a wordpress or some service ready to index).
+
 #### Solr Suggester error: Suggester was not build
 
 Access to your server with an url like
