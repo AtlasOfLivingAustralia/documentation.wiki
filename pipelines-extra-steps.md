@@ -155,7 +155,7 @@ This file is a csv (tab delimiter) with the name of your state or provinces, the
 
 A typical [stateProvince centroids file](https://github.com/gbif/pipelines/blob/dev/livingatlas/pipelines/src/main/resources/stateProvinceCentrePoints.txt) and the bbox (Marker of the centroid in blue, SW in black, NE in red): 
 
-![Australian centroids and bbox](img/stateProvinceCenterPoints.png).
+![Australian centroids and bbox](/AtlasOfLivingAustralia/documentation/wiki/img/stateProvinceCenterPoints.png).
 
 A node js snippet to generate your `stateProvinceCentrePoints.txt`:
 
@@ -231,7 +231,7 @@ sampling:
 
 The `validation-report` step and jenkins job generate some useful html reports to summarize the whole process results:
 
-![Validation-report](img/validation-report.png).
+![Validation-report](/AtlasOfLivingAustralia/documentation/wiki/img/validation-report.png).
 
 In order to make the html work in jenkins (using localhost works without problem) you have to "relax" the content security policy : https://wiki.jenkins.io/JENKINS/Configuring-Content-Security-Policy.html
 
@@ -239,6 +239,31 @@ In order to make the html work in jenkins (using localhost works without problem
 System.setProperty("hudson.model.DirectoryBrowserSupport.CSP", "sandbox allow-scripts; default-src 'self' 'unsafe-inline'; img-src 'self'; style-src 'self' 'unsafe-inline';")
 ```
 
-![Validation-report](img/validation-report-sec.png)
+![Validation-report](/AtlasOfLivingAustralia/documentation/wiki/img/validation-report-sec.png)
 
 probably this setting can be improved and restricted a bit.
+
+### Unattended upgrades and pipelines, ala-namematching-server and ala-sensitive-data-service
+
+Currently if you are using the `unattended-upgrades` package to keep you servers up-to-date, it will upgrade too these three packages. We pin them via this task:
+
+```
+- hosts: namematching
+  roles:
+    - role: jnv.unattended-upgrades
+      unattended_origins_patterns:
+        - 'origin=Ubuntu,archive=${distro_codename}-security'
+        - 'o=Ubuntu,a=${distro_codename}-updates'
+        # - '. bionic:bionic'
+        - "site=apt.gbif.es"
+      unattended_package_blacklist: [la-pipelines,ala-sensitive-data-service,ala-namematching-service]
+      unattended_mail: 'sysadmins@gbif.es'
+      when: ansible_distribution == 'Ubuntu' 
+      tags: unat
+```
+
+That adds this:
+
+![image](https://user-images.githubusercontent.com/180085/218706048-838454be-e23e-4276-9a82-65869fc6ddbf.png)
+
+to `/etc/apt/apt.conf.d/50unattended-upgrades`.
