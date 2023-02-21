@@ -517,6 +517,20 @@ drwxr-xr-x  2 tomcat7 tomcat7 4096 Aug  3 18:22 1596470330070
 ```
 and move it with: `mv /data/spatial-data/uploads/1596470330070 /tmp`, and refresh the upload page. The error should gone. Verify that the uploaded layer [[has the correct contents in the zip|Adding-Layers]].
 
+#### Could not find layer in geoserver
+
+If you get an error like `org.geoserver.platform.ServiceException: Could not find layer st_2022` try to use a layer "Diplay name" without underscore. Avoid this:
+
+![image](https://user-images.githubusercontent.com/180085/220369691-a8080ad9-fed2-4ddc-9195-bac88886c585.png)
+
+and use these names without underscore instead:
+
+![image](https://user-images.githubusercontent.com/180085/220369757-68985897-1e82-4101-bc56-48e92e88dfe7.png)
+
+
+```term
+
+
 ### Flyway
 
 You can enable flyway debug logs adding to `/data/cas/config/log4j2.xml` (or similar in other modules):
