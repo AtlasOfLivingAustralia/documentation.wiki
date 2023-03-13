@@ -465,6 +465,16 @@ This is usually a [[mapping issue|Data-mappings]]. But sometimes if numbers don'
 
 ![](/AtlasOfLivingAustralia/documentation/wiki/img/wrong-occurrences.png)
 
+
+#### Enable debugging in biocache-store
+
+Change `INFO` to `DEBUG` in:
+
+![image](https://user-images.githubusercontent.com/180085/224724551-64a67b4a-1a0f-4563-aaec-de542f996136.png)
+
+In something like `/usr/lib/biocache/biocache-store-2.6.1/etc/log4j.xml` or similar version and re-run biocache-cli.
+
+
 ### Nameindex and BIE issues
 
 #### "null has been blacklisted" error
