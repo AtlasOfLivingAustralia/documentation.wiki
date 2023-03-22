@@ -23,6 +23,6 @@ or editing your inventories (adding `data_quality_enabled = true` to your invent
 
 - Import your adapted profiles in your deployed data quality service admin interface:
 
-![Import the profiles]((/AtlasOfLivingAustralia/documentation/wiki/img/dq-import.png)
+![Import the profiles](/AtlasOfLivingAustralia/documentation/wiki/img/dq-import.png)
 
 - Depending on the backend you are using, enable the legacy profiles or the pipelines profiles.
