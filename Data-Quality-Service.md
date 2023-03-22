@@ -1,18 +1,18 @@
-## Data Quality Service installation and extra steps
+### Introduction
+
+In this page we will provide you with detailed steps to install, configure and deploy this service.
 
 ### Installation
 
-The Data Quality Service provided by ALA can be deployed as an additional and optional service. Some steps and tips to deploy and configure it:
+The Data Quality Service provided by the Atlas of Living Australia (ALA) can be deployed as an additional and optional service. To ensure proper installation and compatibility, follow these steps:
 
-- Be careful and install compatible versions and profiles depending on the backend you are using. The `la-toolkit` should give you some advices about how to install compatible versions. For instance, you'll need `data-quality < 1.3.0` if you still use `biocache-store`` and not a recent `data-quality` service.
-- Deployed it with ansible
-- Enable the service, for instance, via the `la-toolkit`:
-
+- Install compatible versions and profiles based on the backend you are using. The `la-toolkit` provides guidance on how to install compatible versions. For example, if you are still using `biocache-store`, you will need to install `data-quality < 1.3.0`, instead of a recent `data-quality` service.
+- Deploy the service with `ansible`.
+- Enable the service using the `la-toolkit`.
 ![Data Quality Enabled in the la-toolkit](/AtlasOfLivingAustralia/documentation/wiki/img/dq-toolkit.png)
+- or by editing your inventories (adding `data_quality_enabled = true` to your inventories).
 
-or editing your inventories (adding `data_quality_enabled = true` to your inventories).
-
-- Download these sample profiles, edit and adapt them for you needs (you can translate our use your portal name instead of `LA`.)
+- Download the sample profiles and adapt them to your needs. For instance, you can translate or replace `LA` with your portal name:
 
   - [profile_la.json](dq/profile_la.json)
   - [profile_la_legacy.json](dq/profile_la_legacy.json)
