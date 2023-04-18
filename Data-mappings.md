@@ -137,11 +137,19 @@ Lets use this dataResource as example:
 
 https://colecciones.gbif.es/public/show/dr684
 
-Getting the codes:
+First we get the field inst/col indexes (see that index starts in zero):
 
 ```
-$ export INST_IDX=5
-$ export COLL_IDX=6
+egrep "<id index|institutionCode|collectionCode" meta.xml<id index="0" />
+<field index="6" term="http://rs.tdwg.org/dwc/terms/institutionCode"/>
+<field index="7" term="http://rs.tdwg.org/dwc/terms/collectionCode"/>
+```
+
+And now we get the codes, printing that fields (but now we use the index + 1 in `awk`), sorting and getting unique values:
+
+```
+$ export INST_IDX=7
+$ export COLL_IDX=8
 $ cat occurrence.txt | tail -n +2 | awk -F"	" -v a="$INST_IDX" '{print $a}' | sort | uniq
 IEOCA
 $ cat occurrence.txt | tail -n +2 | awk -F"	" -v a="$COLL_IDX" '{print $a}' | sort | uniq
@@ -152,11 +160,11 @@ So in:
 
 https://colecciones.gbif.es/providerCode/list?offset=0&max=100
 
-we look for `IEOCA` and `IEO` if they don't exist we create it.
+we look for `IEOCA` and `IEO` if they don't exist we create it:
 
 ![image](https://user-images.githubusercontent.com/180085/232781227-bb08a1bb-979b-49d2-b5e0-66efdaed2120.png)
 
-Now the provider map:
+And now the provider map:
 
 https://colecciones.gbif.es/providerMap/list?sort=id&max=100&offset=0&order=desc
 
@@ -169,7 +177,6 @@ https://colecciones.gbif.es/dataResource/show/dr684
 and we set the record consumers
 
 ![record consumers](/AtlasOfLivingAustralia/documentation/wiki/img/recordConsumers.png)
-
 
 ## Testing
 
