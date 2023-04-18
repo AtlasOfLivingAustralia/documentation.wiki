@@ -140,7 +140,8 @@ https://colecciones.gbif.es/public/show/dr684
 First we get the field inst/col indexes (see that index starts in zero):
 
 ```
-egrep "<id index|institutionCode|collectionCode" meta.xml<id index="0" />
+egrep "<id index|institutionCode|collectionCode" meta.xml
+<id index="0" />
 <field index="6" term="http://rs.tdwg.org/dwc/terms/institutionCode"/>
 <field index="7" term="http://rs.tdwg.org/dwc/terms/collectionCode"/>
 ```
