@@ -111,6 +111,23 @@ changing the name, and adding "Delegated Authentication" if you decide to use Go
 
 ![](/AtlasOfLivingAustralia/documentation/wiki/img/cas-delegated-auth.png)
 
+## Configure github Oauth
+
+Create an oauth application like this in:
+
+https://github.com/settings/applications/new
+
+![image](https://user-images.githubusercontent.com/180085/234695910-f195e9d2-912b-486c-8dd0-22c4fdbf5c02.png)
+
+Configure your inventories with that key/secret:
+```
+pac4j_github_consumer_key=XXXXX
+pac4j_github_consumer_secret=YYYY
+```
+More info: https://apereo.github.io/cas/6.5.x/integration/Delegate-Authentication.html
+
+The Google OAUTH is quite similar.
+
 ## Next steps
 
 With `CAS`, `userdetails` and `apikeys` running you should [[create and configure your API Keys|API-Keys]] in your inventories.
