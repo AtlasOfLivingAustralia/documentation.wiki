@@ -60,7 +60,25 @@ Sample logs:
 2019-08-21 08:14:11,215 WARN [org.apereo.cas.util.cipher.BaseBinaryCipherExecutor] - <Generated encryption key [cVwdaeaDws_QzcIydP5cRg] of size [16]. The generated key MUST be added to CAS settings under setting [cas.webflow.crypto.encryption.key].>
 ```
 ## CAS external authentication service keys
-If you want to use external authentication providers (like Google, Github, Facebook), you will need keys from the providers you want to use. Some examples are in the [[local-extras inventory template|https://github.com/living-atlases/generator-living-atlas/blob/master/generators/app/templates/quick-start-local-extras.ini#L161]]. See also the [[OAuth-OpenId-Authentication Documentation|https://apereo.github.io/cas/5.1.x/installation/OAuth-OpenId-Authentication.html]]. 
+
+If you want to use external authentication providers (like Google, Github, Facebook), you will need keys from the providers you want to use. Some examples are in the [[local-extras inventory template|https://github.com/living-atlases/generator-living-atlas/blob/master/generators/app/templates/quick-start-local-extras.ini#L161]]. See also the [[OAuth-Authentication Documentation|https://apereo.github.io/cas/6.5.x/integration/Delegate-Authentication.html]]. 
+
+### Sample: Configure github Oauth
+
+Create an oauth application like this in:
+
+https://github.com/settings/applications/new
+
+![image](https://user-images.githubusercontent.com/180085/234695910-f195e9d2-912b-486c-8dd0-22c4fdbf5c02.png)
+
+Configure your inventories with that key/secret:
+```
+pac4j_github_consumer_key=XXXXX
+pac4j_github_consumer_secret=YYYY
+```
+
+The Google OAUTH is quite similar.
+
 Once CAS is running you will also need to enable those providers in cas-management, see [[below|https://github.com/AtlasOfLivingAustralia/documentation/wiki/CAS-postinstall-steps#configure-cas-management]].
 
 ## Restart of services after first run
@@ -111,22 +129,6 @@ changing the name, and adding "Delegated Authentication" if you decide to use Go
 
 ![](/AtlasOfLivingAustralia/documentation/wiki/img/cas-delegated-auth.png)
 
-## Configure github Oauth
-
-Create an oauth application like this in:
-
-https://github.com/settings/applications/new
-
-![image](https://user-images.githubusercontent.com/180085/234695910-f195e9d2-912b-486c-8dd0-22c4fdbf5c02.png)
-
-Configure your inventories with that key/secret:
-```
-pac4j_github_consumer_key=XXXXX
-pac4j_github_consumer_secret=YYYY
-```
-More info: https://apereo.github.io/cas/6.5.x/integration/Delegate-Authentication.html
-
-The Google OAUTH is quite similar.
 
 ## Next steps
 
