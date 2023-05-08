@@ -85,6 +85,11 @@ But if you are still using an old version of `ala-collectory` or `collectory`, a
 
 ```bash
 for i in `grep -r pk.eyJ1IjoibWFwYm94IiwiYSI6ImNpejY4NXVycTA2emYycXBndHRqcmZ3N3gifQ.rJcFIG214AriISLbB6B5aw /var/lib/tomcat9/ | cut -d":" -f 1`; do perl -p -i -e 's/pk.eyJ1IjoibWFwYm94IiwiYSI6ImNpejY4NXVycTA2emYycXBndHRqcmZ3N3gifQ.rJcFIG214AriISLbB6B5aw/SOMENEWACCESSTOKENHERE/g' $i; done
+
+cd $(dirname `find /var/lib/tomcat9 -name 'map*js.gz'  | head -1 `)
+for i in `ls application-map-*.js map.js`; do gzip -kf $i; done
+service tomcat9 restart
+
 ```
 
 ## Summary to new LA deployments
