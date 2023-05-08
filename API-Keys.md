@@ -39,6 +39,7 @@ but not for the rest of calls.
 You should request and configure (via, for instance, your ansible inventories) some API Keys from external services in order to ALA modules work properly:
 
 - Google Map API Key (used by several services like Biocache or Spatial): https://developers.google.com/maps/documentation/javascript/get-api-key (set `google_api_key` and `google_apikey` in your inventories)
+- Mapbox access token (used by collections: https://account.mapbox.com/auth/signup/) 
 - Trove API Key (used by species): https://help.nla.gov.au/trove/building-with-trove/api (`trove_api_key` ansible variable)
 - BHL API key (used also by species): https://www.biodiversitylibrary.org/getapikey.aspx (`bhl_api_key` variable)
 - Maxmind (the company providing the geoip database): https://dev.maxmind.com/geoip/geoipupdate/ (`maxmind_account_id` and `maxmind_license_key` ansible variable). You need to create and [account here](https://www.maxmind.com/en/geolite2/signup) and later your license key and also set `geoip_enabled=true` in your inventories to download it.
@@ -76,6 +77,16 @@ In general it's better to use these generated new keys in old LA deployments ins
 | spatial-service | <sub>`serviceKey`</sub> | <sub>`spatial_service_service_key`</sub> | <sub>FIXME: It seeems that this is used to have several spatial-service slaves and authenticate tasks operations. Can be a valid new API key or simple match the spatial-hub `api_key`.</sub> |
 | spatial-service | <sub>`slaveKey`</sub> | <sub>`spatial_service_slave_key`</sub> | <sub>FIXME: It seems that this is used to have several spatial-service slaves and authenticate tasks operations.</sub> |
 
+## Mapbox collectory workaround
+
+Since `collectory` `3.1.3` the mapbox access token should be configured, as the previous access token was hard coded and cannot be used. In this case, you should create a mapbox account and request an access token and configure it via the ansible variable `mapbox_access_token`. 
+
+But if you are still using an old version of `ala-collectory` or `collectory`, and you don't want to migrate still to `collectory` `3.1.3` you can workaround this with something like:
+
+```bash
+for i in `grep -r pk.eyJ1IjoibWFwYm94IiwiYSI6ImNpejY4NXVycTA2emYycXBndHRqcmZ3N3gifQ.rJcFIG214AriISLbB6B5aw /var/lib/tomcat9/ | cut -d":" -f 1`; do perl -p -i -e 's/pk.eyJ1IjoibWFwYm94IiwiYSI6ImNpejY4NXVycTA2emYycXBndHRqcmZ3N3gifQ.rJcFIG214AriISLbB6B5aw/SOMENEWACCESSTOKENHERE/g' $i; done
+```
+
 ## Summary to new LA deployments
 
-After `CAS`/`userdetails`/`apikey` deployment you should generate and configure in your inventories the above `ansible variables` for ALA API Keys as well as the non ALA API keys in order to integrate all LA modules and external services correctly.
+After `CAS`/`userdetails`/`apikey` deployment you should generate and configure in your inventories the above `ansible variables` for ALA API Keys (although if you are using the LA-Toolkit this is done automatically with the toolkit) as well as the non ALA API keys in order to integrate all LA modules and external services correctly.
