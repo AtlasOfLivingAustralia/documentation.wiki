@@ -232,6 +232,8 @@ And configurations like `/data/sample-hub/config/sample-hub-config.properties"`.
 
 But in this case you will need a custom grails hub app (and artifact) to read the configuration from this locations. See for instance the [OZCAM hub](https://github.com/AtlasOfLivingAustralia/ozcam-hub/blob/8f51f44fe079ab3f11eaf5289adac7754cb4493d/grails-app/conf/backup#L5). The [generic-hub](https://github.com/AtlasOfLivingAustralia/generic-hub) is a starting project for this kind of grails biocache hubs.
 
+See how the ala-hubs reads [its config here](https://github.com/AtlasOfLivingAustralia/ala-hub/blob/develop/grails-app/conf/application.yml) in the standard config `/data/ala-hub/...`
+
 ## Customizations
 
 See [this page](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Cases-of-customisations) for info about hubs customizations.
