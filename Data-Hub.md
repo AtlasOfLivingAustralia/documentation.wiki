@@ -234,6 +234,16 @@ But in this case you will need a custom grails hub app (and artifact) to read th
 
 See how the ala-hubs reads [its config here](https://github.com/AtlasOfLivingAustralia/ala-hub/blob/develop/grails-app/conf/application.yml) in the standard config `/data/ala-hub/...`
 
+
+Other option is to deploy the standard ala-hub war etc, and add in the generated inventories:
+
+``` 
+biocache_hub = ala-hub
+biocache_hub_artifact = ala-hub
+```
+
+to not customize the war.
+
 ## Customizations
 
 See [this page](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Cases-of-customisations) for info about hubs customizations.
