@@ -125,7 +125,47 @@ Host my_server
 
 ### scp, sftp
 
-TODO
+`scp` and `sftp` are two utilities that allow for secure file transfers over SSH.
+
+`scp` (Secure Copy) is a command-line utility that allows you to securely copy files and directories between two locations. With `scp`, you can copy a file or directory:
+
+- From your local system to a remote system
+- From a remote system to your local system
+- Between two remote systems from your local system
+
+Here is the basic syntax of `scp`:
+
+    scp source_file user@dest:/path/to/destination
+
+For example, if you have a file on your local machine called `test.txt` that you want to copy to a remote machine with IP `1.2.3.4`, you could use:
+
+    scp test.txt jane@1.2.3.4:/home/jane
+
+`sftp` (SSH File Transfer Protocol) is another method of transferring files securely between hosts. It is more interactive and flexible than `scp` because it allows you to navigate the directory structure, create directories, and delete files on the remote host, among other things. 
+
+Here is how you might start a session:
+
+    sftp jane@1.2.3.4
+
+Once connected, you can use `ls` to list files, `cd` to change directory, `get` to download files, and `put` to upload files.
+
+### rsync
+
+`rsync` is a utility for efficiently transferring and synchronizing files across computer systems. It's commonly used for backups and mirroring and as an improved copy command for everyday use. The `rsync` command will only transfer changes in the source files to the destination, making it very efficient.
+
+Here is the basic syntax of `rsync`:
+
+    rsync options source destination
+
+For example, to copy a directory from your local system to a remote system, you might use:
+
+    rsync -av /local/dir/ jane@1.2.3.4:/remote/dir/
+
+The `-a` option is for archive, which preserves permissions, links, etc. The `-v` option is for verbose, which provides detailed output of what the command is doing.
+
+Or more complex command like this that rsync some directory recursively (`-a`) but using sudo to maintain users/groups and permissions (if you are transferring data from users different than jane), maintaining links (`-H`), continuing a previous transfer (`--partial`), and using some specific ssh key.
+
+    rsync -aH --partial -e "ssh -i ~/.ssh/some-key" --rsync-path="sudo rsync" /data jane@1.2.3.4:/data/ 
 
 ### SSH Clients
 
