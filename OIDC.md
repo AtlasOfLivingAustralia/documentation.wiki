@@ -4,7 +4,7 @@ Recent versions of CAS services and ALA modules with `java` 11 use the [ala-auth
 
 ### Configuration
 
-To migrate from `cas` to `oidc` authentication you should have something like in your moduile configurations:
+To migrate from `cas` to `oidc` authentication you should have something like in your module configurations:
 
 ``` 
 security:
@@ -14,7 +14,7 @@ security:
     enabled: true
 ```
 
-But also you need to configure the OIDC provider in that applications:
+You also need to configure the OIDC provider in those applications:
 
 ```
 security:
@@ -31,7 +31,7 @@ Recent versions of ala-install (>= `2.1.14`), generates in CAS that client/secre
 
 ![](img/oauth/oauth-autogeneration.png)
 
-### Manually create the client Id and client secret 
+### Manually create the Client Id and Client Secret 
 
 But if you want to do this manually for some reason, here the steps to do it. 
 
@@ -61,4 +61,4 @@ But if you want to do this manually for some reason, here the steps to do it.
 
 ![](img/oauth/scopes-ok.png)
 
-7) And press the Save icon. That is. Now just copy the `Client ID` and `Client Secret` in your LA module configuration as we mentioned at the beggining of this page to use it.
+7) And press the Save icon. That is. Now just copy the `Client ID` and `Client Secret` in your LA module configuration as we mentioned at the beginning of this page to use it.
