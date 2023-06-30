@@ -38,6 +38,8 @@ Notable examples of hubs:
 
 - UK [NBN Atlas](https://nbnatlas.org/) has 4 regional portals: [NBN Atlas Northern Ireland](https://isleofman.nbnatlas.org/), [NBN Atlas Scotland](https://scotland.nbnatlas.org/) and [NBN Atlas Wales](https://wales.nbnatlas.org/).
 - [GBIF Togo](http://portail.togo.gbif.fr/)
+- [
+Plateforme Régionale des Collections des Herbiers d’Afrique de l'Ouest et d'Afrique Centrale](http://records.african-herbaria.org/occurrences/search?q=&sort=score#tab_recordsView)
 - - -
 ## Biocache, Regions and BIE
 
