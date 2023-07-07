@@ -85,9 +85,67 @@ mongorestore --db [new_database_name] [directory_path]
 ```
 Replace `[new_database_name]` and `[directory_path]` with the name of the new database you want to restore to and the directory path of your backup data.
 
-## Cassandra
+### Apache Solr:
 
-### Schemas migration
+**1. Backup (Dump):**
+
+In Solr, you can create a backup of a core or a collection (if you're using SolrCloud) using the BACKUP command via the Collections API or Core Admin API.
+
+For a **single core**:
+
+```shell
+curl http://[solr_server]:[solr_port]/solr/[core_name]/replication?command=BACKUP&location=[backup_directory]&name=[backup_name]
+```
+
+For **SolrCloud**:
+
+```shell
+curl "http://[solr_server]:[solr_port]/solr/admin/collections?action=BACKUP&name=[backup_name]&collection=[collection_name]&location=[backup_directory]"
+```
+Replace `[solr_server]`, `[solr_port]`, `[core_name]`, `[collection_name]`, `[backup_directory]`, and `[backup_name]` with your Solr server's address, port number, the name of the core/collection you want to backup, the directory where you want the backup to be stored, and a name for your backup, respectively.
+
+**2. Restore:**
+
+You can restore a backup using the RESTORE command via the Collections API or Core Admin API.
+
+For a **single core**:
+
+```shell
+curl http://[solr_server]:[solr_port]/solr/[core_name]/replication?command=RESTORE&location=[backup_directory]&name=[backup_name]
+```
+
+For **SolrCloud**:
+
+```shell
+curl "http://[solr_server]:[solr_port]/solr/admin/collections?action=RESTORE&name=[backup_name]&collection=[collection_name]&location=[backup_directory]"
+```
+Replace `[solr_server]`, `[solr_port]`, `[core_name]`, `[collection_name]`, `[backup_directory]`, and `[backup_name]` with your Solr server's address, port number, the name of the core/collection you want to restore, the directory where your backup is stored, and the name of your backup, respectively.
+
+### Apache Cassandra:
+
+**1. Backup (Dump):**
+
+Cassandra does not have a built-in backup tool like `mysqldump` or `pg_dump`. Instead, you need to manually copy the data files (SSTables) stored in the data directory.
+
+```shell
+cp -R /var/lib/cassandra/data/[keyspace]/[table]-* /backup/location
+```
+
+Replace `[keyspace]`, `[table]`, and `/backup/location` with the keyspace of the database you want to backup, the name of the table you want to backup, and the directory where you want to store the backup, respectively.
+
+**2. Restore:**
+
+To restore the backup, simply copy the backed up data files back to the data directory.
+
+```shell
+cp -R /backup/location/[table]-* /var/lib/cassandra/data/[keyspace]
+```
+
+Replace `/backup/location`, `[table]`, and `[keyspace]` with the directory where your backup is stored, the name of the table you want to restore, and the keyspace where you want to restore the table, respectively.
+
+Remember, you must stop Cassandra before restoring the backup, and clean up the commit log and saved caches directory afterwards.
+
+### Casandra schemas migration
 
 From [time](https://github.com/AtlasOfLivingAustralia/ala-install/commit/127f0d9388f286f759eac6094f4bcc2b2f0d5d06#diff-bcc68e4707423d31c813b2c91e505563) to [time](https://github.com/AtlasOfLivingAustralia/ala-install/commit/7794e32df2e75027e116c5efb0e1ad1eeafb6c6f) our cassandra schema changes. We can use `ALTER TABLE` statements to update it, however the `biocache-store` detects missing fields and adds them automatically.
 
