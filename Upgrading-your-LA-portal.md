@@ -19,6 +19,72 @@ Also sometimes you have to migrate some services to maintain compatibilities and
 
 If you managed your `/data/*/config` manually for some reason instead of using `ansible` and you want to use `ala-install` instead, you have to create a correct `ansible` inventory with all these manual `/data/` configurations translated into the corresponding ansible variables. The [la-toolkit](https://github.com/living-atlases/la-toolkit) can help you to get an initial version of your inventories, update your config and see the differences. For this is good to keep track of you configurations. We tried to describe this (and other related recommendations) [here](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Version-control-of-your-configurations).
 
+
+## Database Backup and Restore 
+
+Here are instructions for backing up (dumping) and restoring databases from MySQL, PostgreSQL, and MongoDB. Typically you dump the db in the old server and restore the dump in a new machine. If the service is using tomcat, it's better to have it stopped during the restore.
+
+### MySQL:
+
+**1. Backup (Dump):**
+
+Open your terminal and type the following command:
+
+```shell
+mysqldump -u [username] -p [database_name] > [filename].sql
+```
+Replace `[username]`, `[database_name]`, and `[filename]` with your MySQL username, the name of the database you want to backup, and the desired filename for your backup file, respectively. You will be asked to enter your password.
+
+**2. Restore:**
+
+To restore the backup to another MySQL server, copy the [filemane].sql to the new machine and use the following command:
+
+```shell
+mysql -u [username] -p [new_database_name] < [filename].sql
+```
+Replace `[username]`, `[new_database_name]`, and `[filename]` with your MySQL username, the name of the new database you want to restore to, and the filename of your backup file, respectively. You will be asked to enter your password.
+
+### PostgreSQL:
+
+**1. Backup (Dump):**
+
+The same with PostgreSQL, open your terminal and type the following command:
+
+```shell
+pg_dump -U [username] -W -F t [database_name] > [filename].tar
+```
+Replace `[username]`, `[database_name]`, and `[filename]` with your PostgreSQL username, the name of the database you want to backup, and the desired filename for your backup file, respectively. You will be asked to enter your password.
+
+**2. Restore:**
+
+To restore the backup to another PostgreSQL server, copy the [filename].tar and use the following command:
+
+```shell
+pg_restore -U [username] -d [new_database_name] -F t [filename].tar
+```
+
+Replace `[username]`, `[new_database_name]`, and `[filename]` with your PostgreSQL username, the name of the new database you want to restore to, and the filename of your backup file, respectively. You will be asked to enter your password.
+
+### MongoDB:
+
+**1. Backup (Dump):**
+
+Open your terminal and type the following command:
+
+```shell
+mongodump --db [database_name] --out [directory_path]
+```
+Replace `[database_name]` and `[directory_path]` with the name of the database you want to backup and the desired directory path for your backup data.
+
+**2. Restore:**
+
+To restore the backup to another MongoDB server, use the following command:
+
+```shell
+mongorestore --db [new_database_name] [directory_path]
+```
+Replace `[new_database_name]` and `[directory_path]` with the name of the new database you want to restore to and the directory path of your backup data.
+
 ## Cassandra
 
 ### Schemas migration
