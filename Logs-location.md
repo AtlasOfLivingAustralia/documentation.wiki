@@ -8,7 +8,7 @@ Main/core services:
 - `/var/log/cassandra/*.log`
 - `/opt/solr-*/server/logs/solr.log` 
 
-CAS and Related, and `imager-service`:
+CAS and Related, and `image-service`:
 - `/var/log/atlas/`
 
 Spatial:
