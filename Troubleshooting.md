@@ -242,8 +242,8 @@ so you can type: `ala` `TAB` `some query` (or some "quoted query") in your `chro
 Look for [chrome://settings/searchEngines](chrome://settings/searchEngines) or right click in the chrome url bar -> `Edit Search engines`.
 
 *Recommendation*: You can add a similar search engine for GBIF repos in github, if for example, your LA node uses IPT and you want to search fast for some IPT error. Also useful to add nexus searcher for:
-- Search LA components in nexus: https://nexus.ala.org.au/#nexus-search;classname~%s
-- Search wars `sha1sum` in nexus: https://nexus.ala.org.au/#nexus-search;checksum~%s so you can identify with the version of some war
+- Search LA components in nexus: https://nexus.ala.org.au/service/rest/v1/search?q=%s
+- Search wars `sha1sum` in nexus: https://nexus.ala.org.au/service/rest/v1/search/assets?sha1=%s so you can identify the version of some war
 
 ### XY problem?
 
