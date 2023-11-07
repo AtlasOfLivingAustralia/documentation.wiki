@@ -317,19 +317,24 @@ Fetching origin
 and pull/rebase your fork:
 
 ```
-$ git pull --rebase upstream master
+$ git pull --rebase upstream develop
 From github.com:AtlasOfLivingAustralia/ala-install
- * branch              master     -> FETCH_HEAD
+ * branch              develop     -> FETCH_HEAD
 Already up to date.
-Current branch master is up to date.
+Current branch develop is up to date.
 ```
-
 When you want to send a PR:
 
 ```
 $ git checkout -b some-new-feature    # I create a local branch to add something
 Switched to a new branch 'some-new-feature'
 ```
+Or directly forking from `develop`:
+
+```
+git checkout -b some-new-feature upstream/develop
+```
+
 Do some fix/enhancement in "whatever" file and commit it:
 
 ```
