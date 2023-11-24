@@ -16,18 +16,11 @@ Using a Macintosh as an example, here are steps to get these tools ready:
         $ brew update
         $ brew install ansible
 
-The recommended server requirements are:
-* Virtual machine with Ubuntu 12 or 13.
+The recommended minimal server requirements are:
+* Virtual machine with Ubuntu 18.04.
 * 100GB of free disk storage (ideally SSD), the indexing and processing of data consumes space very fast.
 * 32 GB RAM.
 * 2 CPUs.
-
-However, in this guide, the [Vagrantfile](https://github.com/AtlasOfLivingAustralia/ala-install/blob/master/vagrant/ubuntu/Vagrantfile) will determine the server configurations for you.
-
-Now you're ready to start the actual installation of the ALA portal.
-
-## Tested environment
-* Vagrant 1.6.2 + VirtualBox v4.3.12 r93733 + Ansible 1.6.1 on Mac OS X 10.8.5.
 
 ## Pipelines requirements
 
