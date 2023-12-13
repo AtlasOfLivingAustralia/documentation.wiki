@@ -13,7 +13,11 @@ We can also configure preferred Images of Species. This is a functionality that 
 
 That is basically a species list that "stores" all the species with preferred portal images. That species list can be configured in a global ansible variable `specieslist_preferredDruid`.
 
-Searching for occurrences an species images, you can star a preferred image (that basically it adds it to that species list and it's the one that is shown first). In ALA this list is. An example:
+Searching for species, you can star a preferred image (that basically it adds it to that species list and it's the one that is shown first). 
+
+![image](https://github.com/AtlasOfLivingAustralia/documentation/assets/180085/b3e77864-2eb1-494b-bdd9-1c1bf2084dc1)
+
+In ALA this list is this one:
 
 - https://lists.ala.org.au/speciesListItem/list/dr4778
 - https://lists.ala.org.au/speciesListItem/list/dr4778?q=Raven
