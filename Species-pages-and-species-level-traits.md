@@ -22,4 +22,5 @@ Searching for occurrences an species images, you can star a preferred image (tha
 You should add to your inventories something like (following the ALA example):
 ```
 specieslist_preferredDruid=dr4778
+specieslist_preferredListName=ALA Preferred Species Images
 ```
