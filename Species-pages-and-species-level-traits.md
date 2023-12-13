@@ -1,6 +1,21 @@
+## Adding species lists
+
 We can continue our basic configuration and use of our LA services, loading data into BIE and Species Lists tool.
 
 1. Load DwCA with an extension into BIE using the admin interface at `/bie-index/admin`. An example DwCA archive is [here](https://drive.google.com/open?id=1zWsClOR9BLxt1owI2DRrFtwz0nG9nQIS). This is s subset of GBIF Backbone Taxonomy containing only Mammals. To load the archive, `scp` the file to `/data/bie/import/` of your server hosting your BIE service, and extract. Note: you made to change the permissions of the uploaded archive (`chown -R tomcat7:tomcat7 /data/bie/import/dwc-a`). Go to "DwCA Import" to import it. Once the `DwC` archive has loaded, you need to swap the `SOLR` cores using the `SOLR` web interface (see above for how to create SSH tunnel to see SOLR interface). In `SOLR` admin, chose “Core admin” and then select the BIE core and then the “swap” button. More info [[here|A-Guide-to-Getting-Names-into-the-ALA#step-4-import-into-the-bie]] and [[here|SOLR-Admin-Tasks]].
 2. Upload a CSV of trait information into species lists list service. Mark the list as “Authoritative” for it to appear on species pages.
 3. Use that species list in the spatial portal to load a number of species in one layer.
 4. Index against the list.
+
+## Selecting preferred images for species
+
+We can also configure preferred Images of Species. This is a functionality that highlight images as "preferred" in species searches. 
+
+That is basically a species list that "stores" all the species with preferred portal images. That species list can be configured in a global ansible variable `specieslist_preferredDruid`.
+
+Searching for occurrences an species images, you can star a preferred image (that basically it adds it to that species list and it's the one that is shown first). In ALA this list is. An example:
+
+- https://lists.ala.org.au/speciesListItem/list/dr4778
+- https://lists.ala.org.au/speciesListItem/list/dr4778?q=Raven
+- https://bie.ala.org.au/species/https://biodiversity.org.au/afd/taxa/713303da-f7b7-47a9-8ba1-2880941f9d28
+
