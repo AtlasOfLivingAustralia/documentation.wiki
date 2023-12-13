@@ -19,3 +19,7 @@ Searching for occurrences an species images, you can star a preferred image (tha
 - https://lists.ala.org.au/speciesListItem/list/dr4778?q=Raven
 - https://bie.ala.org.au/species/https://biodiversity.org.au/afd/taxa/713303da-f7b7-47a9-8ba1-2880941f9d28
 
+You should add to your inventories something like (following the ALA example):
+```
+specieslist_preferredDruid=dr4778
+```
