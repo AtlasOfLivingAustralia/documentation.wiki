@@ -15,7 +15,7 @@ That is basically a species list that "stores" all the species with preferred po
 
 Searching for species, you can star a preferred image (that basically it adds it to that species list and it's the one that is shown first). 
 
-![image](https://github.com/AtlasOfLivingAustralia/documentation/assets/180085/b3e77864-2eb1-494b-bdd9-1c1bf2084dc1)
+![image](https://github.com/AtlasOfLivingAustralia/documentation/assets/180085/271227fd-2a22-4772-8fee-6c9a697967eb)
 
 In ALA this list is this one:
 
