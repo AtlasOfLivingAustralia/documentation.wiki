@@ -38,23 +38,29 @@ These applications are use a banner, footer and head html block that you can cus
 
 ## Advanced styling
 
-If you want to integrate also things like CAS authentication links, or language menus you need a more advanced banner/head/footer.
+The [base-branding](https://github.com/living-atlases/base-branding) is a good start in order to have an advanced branding to start with. It uses the [ALA common-ui component](https://github.com/AtlasOfLivingAustralia/commonui-bs3-2019/) as dependency so you don't have compatibility issues when the branding is used with the ALA grails apps.
 
-For instance `ala-bootstrap3` dependency library [replace](https://github.com/AtlasOfLivingAustralia/ala-bootstrap3/blob/887e3b7467454a8e5321a4b2d7a1e37f76b9c2d8/grails-app/taglib/au/org/ala/bootstrap3/HeaderFooterTagLib.groovy#L218) some `::tags::` when rendering the layout:
+## Using a Wordpress (or other CMS) as front page of your portal
+
+If you are installing a test LA portal or a demo LA portal, in general is not necessary to install a front page. You can use the la-toolkit generated base-branding to just deploy the branding in:
+- the same base-brading in the `/` of your domain
+- and additionally in some typically `/2024-branding`. This will be configured to each ALA module as base-branding as, for instance:
 
 ```
-content = content.replaceAll(/::headerFooterServer::/, headerAndFooterBaseURL)
-content = content.replaceAll(/::centralServer::/, alaBaseURL)
-content = content.replaceAll(/::searchServer::/, bieBaseURL) // change for BIE to grailServerURL
-(...)
-content = content.replaceAll(/::loginURL::/, buildLoginLink(attrs))
-content = content.replaceAll(/::logoutURL::/, buildLogoutLink(attrs))
-content = content.replaceAll(/::loginStatus::/, signedInOutClass)
+headerAndFooter.baseURL=https://l-a.site/2024-branding
 ```
 
-So this tags used in your header/footer/banner html files are replaced with the correct urls when rendered. See the use in [commonui-bs3-2019](https://github.com/AtlasOfLivingAustralia/commonui-bs3-2019/blob/master/banner.html#L55).
+And if you want to install a different thing (like a Wordpress) in the root of your domain or subdomain, you can deploy later a WPress in the root of your domain with a similar style and `/2024-branding` directory will still working for the modules (in this case, you'll deploy your branding only to that directory).
 
-For information about how to add a lang selector, [[see this|ALA-Internationalization-(i18n)#ui-lang-selection-via-htmljs]].
+## How to develop a branding
+
+- For this you maintain a `/2024-branding` for production (or similar) without affecting your current portal
+- You develop in local your new branding and when start to be ready, you can
+- deploy it in `/2024-dev-branding` or similar. In a testing portal you can test this branding with a configuration like:
+```
+headerAndFooter.baseURL=https://l-a.site/2024-dev-branding
+```
+and see how looks like. Or just have a vhost for the testing branding (in Spain we use https://demo.gbif.es for that).
 
 ## Clearing the header/footer cache during development
 
@@ -63,5 +69,3 @@ The header and footer is cached so during development you can call this
 do delete some service header/footer cache. [More details](https://github.com/AtlasOfLivingAustralia/ala-bootstrap3/blob/master/grails-app/controllers/au/org/ala/bootstrap3/HeaderFooterController.groovy).
 
 ## LA Base styling
-
-The https://github.com/living-atlases/base-branding is a good start in order to have an advanced branding to start with. It uses ALA [commonui-bs3-2019](https://github.com/AtlasOfLivingAustralia/commonui-bs3-2019/) as dependency.
