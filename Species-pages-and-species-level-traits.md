@@ -28,3 +28,11 @@ You should add to your inventories something like (following the ALA example):
 specieslist_preferredDruid=dr4778
 specieslist_preferredListName=ALA Preferred Species Images
 ```
+
+## Hidden images 
+
+In `/data/bie-index/config/hidden-images-lists.json` you can setup a list with images to hide. See the [ALA hidden image list](https://lists.ala.org.au/speciesListItem/list/dr22612) for a sample.
+
+## Wikipedia species page
+
+Similarly, in `/data/bie-index/config/wiki-lists.json` you can setup a list of wikipedia pages you want to link to your species. See the [ALA Species Wikipedia URL](https://lists.ala.org.au/speciesListItem/list/dr22613).
