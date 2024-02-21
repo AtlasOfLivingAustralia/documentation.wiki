@@ -161,6 +161,9 @@ notice that `../biocache-hubs` should be in your files system in a sibling direc
   project(':biocache-hubs').projectDir = new File(settingsDir,'../biocache-hubs')
 ```
 
+![image](https://github.com/AtlasOfLivingAustralia/documentation/assets/180085/bb2ab3a5-956f-4b65-bba3-f76d40d8d521)
+
+
 ## Development configuration
 
 As we mentioned previously your LA module will look to `/data` for configuration properties like in production. So we need to generate some configuration.
