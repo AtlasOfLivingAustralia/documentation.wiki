@@ -7,6 +7,8 @@
   * [if you use biocache-store, is cassandra running?](#if-you-use-biocache-store-is-cassandra-running)
   * [Other services that biocache-service needs](#other-services-that-biocache-service-needs)
   * [Start order](#start-order)
+  * [Increase the biocache log level](#increase-the-biocache-log-level)
+
 <!--te-->
 
 ## Intro
