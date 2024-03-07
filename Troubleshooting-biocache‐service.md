@@ -214,3 +214,9 @@ If you suffer so power outage and your VMs restart, sometimes biocache-service s
 root@ala-install-test-1:~# touch /var/lib/tomcat8/webapps-records-ws.l-a.site/ROOT.war 
 ```
 
+## Increase the biocache log level
+
+Edit `/data/biocache/config/log4j.xml` and increase the log levels to get a more verbose logs.
+
+![image](https://github.com/AtlasOfLivingAustralia/documentation/assets/180085/88bde141-62ce-4f0c-86a3-5ad763772adf)
+
