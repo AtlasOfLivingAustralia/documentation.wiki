@@ -90,6 +90,8 @@ sudo -u spark /data/spark/sbin/start-slaves.sh
 
 ### Remove old backup of identifiers
 
+⚠️ Double check this before executing it to be sure (for instance adding a echo to the rm command to verify what will do)
+
 ```
 #!/bin/bash
 
@@ -102,4 +104,46 @@ do
 done
 ```
 
+### Remove all except identifiers/uuids
 
+If you want to delete all except the identifiers info to preserver the same uuids.
+
+⚠️ Double check this before executing it to be sure (for instance adding a echo to the rm command to verify what will do)
+
+```
+#!/bin/bash
+
+# List all the base directories in /pipelines-data
+sudo -u spark /data/hadoop/bin/hdfs dfs -ls /pipelines-data | grep '^d' | awk '{print $8}' | while read -r base_dir
+do
+    # Ensure the base_dir variable is not empty
+    if [[ -z "$base_dir" ]]; then
+        #echo "The base_dir variable is empty, skipping deletion."
+        continue
+    fi
+
+    # List all subdirectories except the '1' directory which should contain the 'identifiers'
+    sudo -u spark /data/hadoop/bin/hdfs dfs -ls "$base_dir" | grep -v '^d.*\/1$' | awk '{print $8}' | while read -r sub_dir_to_delete
+    do
+        # Ensure the sub_dir_to_delete variable is not empty
+        if [[ -z "$sub_dir_to_delete" ]]; then
+            continue
+        fi
+        # Delete the subdirectory
+        sudo -u spark /data/hadoop/bin/hdfs dfs -rm -r "$sub_dir_to_delete"
+    done
+
+    # If the '1' directory exists, list and delete all contents except the 'identifiers' subdirectory
+    if sudo -u spark /data/hadoop/bin/hdfs dfs -test -e "$base_dir/1"; then
+        sudo -u spark /data/hadoop/bin/hdfs dfs -ls "$base_dir/1" | grep -v 'identifiers' | awk '{print $8}' | while read -r content_to_delete
+        do
+            # Ensure the content_to_delete variable is not empty
+            if [[ -z "$content_to_delete" ]]; then
+                continue
+            fi
+            # Delete the content
+            sudo -u spark /data/hadoop/bin/hdfs dfs -rm -r "$content_to_delete"
+        done
+    fi
+done
+```
