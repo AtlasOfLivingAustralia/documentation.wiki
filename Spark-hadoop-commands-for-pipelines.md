@@ -87,3 +87,19 @@ sudo -u hdfs /data/hadoop/sbin/start-dfs.sh
 sudo -u spark /data/spark/sbin/start-master.sh
 sudo -u spark /data/spark/sbin/start-slaves.sh 
 ```
+
+### Remove old backup of identifiers
+
+```
+#!/bin/bash
+
+# Find and delete all 'ala_uuid_backup' in any sub-directory of '/pipelines-data/*/1/identifiers/'
+sudo -u spark /data/hadoop/bin/hdfs dfs -ls /pipelines-data/*/1/identifiers/ | grep 'ala_uuid_backup' | awk '{print $8}' | while read -r file
+do
+    if [[ -n "$file" ]]; then
+        sudo -u spark /data/hadoop/bin/hdfs dfs -rm -r "$file"
+    fi
+done
+```
+
+
