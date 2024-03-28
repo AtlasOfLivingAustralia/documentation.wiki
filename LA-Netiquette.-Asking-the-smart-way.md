@@ -1,5 +1,3 @@
-# Draft
-
 ## Table of Contents
 
 - [Introduction](#introduction)
@@ -31,7 +29,6 @@ To foster a culture of shared knowledge:
 
 - Prefer public posts in `Slack` or issue tracking over direct messages or emails. Emails tend to disappear into the void, while public inquiries can benefit others in the future.
 - Keep your profile up-to-date with your organization and location to help others understand your context better.
-- Ensure your national node page in our wiki is current.
 - Provide comprehensive information to help others understand your issue: include a detailed description, error logs, screenshots, and URLs of any services experiencing issues. Background context (e.g., recent upgrades or installations) is also helpful.
 - Avoid vague descriptions like "Some service does not work". Offer detailed information to enable others to assist you effectively.
 
@@ -39,7 +36,7 @@ To foster a culture of shared knowledge:
 
 - If you receive a solution, provide feedback to help others who may face the same issue.
 - If a solution remains elusive, consider opening a GitHub issue in the relevant repository, detailing your problem as thoroughly as possible.
-- If the issue is critical and unresolved, consider delving into debugging. Our LA Developer's Guide will offer more insights on this.
+- If the issue is critical and unresolved, consider delving into debugging. Our [LA Developer's Guide](https://github.com/AtlasOfLivingAustralia/documentation/wiki/LA-Development-Guide) will offer more insights on this.
 
 ## Strategies to Enhance Our Documentation
 
