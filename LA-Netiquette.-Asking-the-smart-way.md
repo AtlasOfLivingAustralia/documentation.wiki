@@ -1,54 +1,54 @@
-*Draft*
+# Draft
 
-##  Table of Contents
+## Table of Contents
 
-<!--ts-->
-* [Intro](#intro)
-* [Before asking](#before-asking)
-* [When asking](#when-asking)
-* [After asking](#after-asking)
-* [Possible strategies for improve our documentation with responses and shared knowledge](#possible-strategies-for-improve-our-documentation-with-responses-and-shared-knowledge)
-* [Further readings](#further-readings)
-<!--te-->
+- [Introduction](#introduction)
+- [Before Asking for Help](#before-asking-for-help)
+- [While Asking for Help](#while-asking-for-help)
+- [After Asking for Help](#after-asking-for-help)
+- [Strategies to Enhance Our Documentation](#strategies-to-enhance-our-documentation)
+- [Recommended Reading](#recommended-reading)
 
-## Intro
+## Introduction
 
-This page tries to give some basic recommendations before and after looking for help in our LA `slack` channel, or using emails or mailing lists.
+Welcome to our guide on seeking assistance within our Living Atlases (`LA`) community through `Slack` channels, emails, or mailing lists. Encountering service problems provides a valuable opportunity not only to deepen your understanding of the LA software but also to refine your skills in tuning your infrastructure. Remember, when facing a bug, "Keep calm and mind the bug". This is also a chance to enrich our documentation, paving the way for a more robust LA ecosystem by aiding future inquiries.
 
-Service problems is a good way to understand how the LA software works and/or to learn how to tune your infrastructure, so "Keep calm and mind the bug".
+## Before Asking for Help
 
-Also is a good way to improve our documentation and provide future help and solutions to others, and then for having a healthful LA ecosystem.
+Before reaching out for help, consider the following steps to find existing solutions:
 
-## Before asking
+- Search the `Slack` channel for similar questions and solutions.
+- Explore `GitHub` ALA repositories for related issues. [Here's a tip for effective searching](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Troubleshooting#search-la-github--slack-channel-for-your-error).
+- Consult this ALA wiki documentation for guidance.
+- Review our [troubleshooting tips](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Troubleshooting).
+- For standard errors (e.g., Java errors), search the internet for your specific error message.
 
-- Try to search the `slack`channel for previous similar questions & solutions
-- Try to search `github` ALA repositories for some similar issue. Here you have [some tip to search LA repositories easily](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Troubleshooting#search-la-github--slack-channel-for-your-error).
-- Try to search the ALA documentation
-- Try our [troubleshooting tips](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Troubleshooting)
-- If you have a standard error (like a java error) try to search the internet for your error.
-- If all this fails ask for help, so:
+If these steps don't resolve your issue, it's time to ask for help.
 
-## When asking
+## While Asking for Help
 
-- Try to avoid direct messages in `slack` or email to other LA members because we want to share knowledge, solutions, tips. Emails are very ephemeral and a "knowledge sink". In contraposition, issues or slack channel are searchable and public to others in the future.
-- Try to have your personal profile updated with your organization, country, etc so it's more easy to others to understand your node situation and help
-- Try to have your national node page updated in this wiki
-- Try to provide enough info to facilitate others to understand your problem and to try to help you: a good description of your situation, some error logs, screenshots, URLs of your faulty service, a little of background (if your problem arises after an upgrade, or a initial installation, etc).
-- Avoid non-descriptive errors like simple "Some service does not work". Using a metaphor, imagine that you fell sick and you call a doctor just saying "I'm sick". This forces your doctor to make you questions to try to understand and help you from the distance getting more info about your problem. Well with IT and LA infrastructure it's the same, others members don't have super-powers that detect what is going on in others machines & software, so please provide meaningful information of your problem.
+To foster a culture of shared knowledge:
 
-## After asking
+- Prefer public posts in `Slack` or issue tracking over direct messages or emails. Emails tend to disappear into the void, while public inquiries can benefit others in the future.
+- Keep your profile up-to-date with your organization and location to help others understand your context better.
+- Ensure your national node page in our wiki is current.
+- Provide comprehensive information to help others understand your issue: include a detailed description, error logs, screenshots, and URLs of any services experiencing issues. Background context (e.g., recent upgrades or installations) is also helpful.
+- Avoid vague descriptions like "Some service does not work". Offer detailed information to enable others to assist you effectively.
 
-- Did some answer solves your issue?, please give feedback, so others can find the solution in the future
-- If after some time you cannot find a solution to your node problem, try to fill a issue in `github` in the relevant component repository with as much info as you can (like when asking).
-- If all this fails and this issue is something important for your node, try to debug. FIXME (link to future Dev Guide).
+## After Asking for Help
 
-## Possible strategies for improve our documentation with responses and shared knowledge
+- If you receive a solution, provide feedback to help others who may face the same issue.
+- If a solution remains elusive, consider opening a GitHub issue in the relevant repository, detailing your problem as thoroughly as possible.
+- If the issue is critical and unresolved, consider delving into debugging. Our LA Developer's Guide will offer more insights on this.
 
-- *"Who ask, should document"*: If you ask, please try to document the answers or improve the wiki documentation. Many times the one that answer are quite busy to also document or don't have the same environment like the one who ask. So please try to improve this wiki.
-- other option is *"Who answer, first, document"* or improve this documentation and answer with a link to the answer (instead of a ephemeral chat/email)
+## Strategies to Enhance Our Documentation
 
-This will avoid respond again and again the same questions.
+- **"Who Asks, Should Document"**: If you've asked a question, take the initiative to document the response or improve the wiki. Answerers are often too busy to document, and the asker is in the best position to detail the solution in the context of their environment.
+- Another approach is **"Who Answers, First, Documents"**: Document the solution and share a link to this documentation instead of providing a transient answer via chat or email.
 
-## Further readings
+This strategy aims to reduce repetitive questions and enrich our collective knowledge.
 
-- The classic [How To Ask Questions The Smart Way, by Eric Steven Raymond](http://www.catb.org/~esr/faqs/smart-questions.html)
+## Recommended Reading
+
+For anyone seeking help or offering support, [How To Ask Questions The Smart Way by Eric Steven Raymond](http://www.catb.org/~esr/faqs/smart-questions.html) is an invaluable resource.
+
