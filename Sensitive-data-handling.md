@@ -1,5 +1,3 @@
-# Sensitive Data handling
-
 The ALA handles potentially sensitive data by generalising record data.
 In general, this means rounding off latitude and longitude values so
 that the location is only accurate to a specified level (eg. rounded to
