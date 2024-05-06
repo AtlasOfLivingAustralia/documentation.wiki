@@ -1,5 +1,3 @@
-# Pipelines process overview
-
 This is a general overview of the steps needed in processing data to be
 stored in the ALA biocache. Also the legacy biocache-store process is shown.
 
