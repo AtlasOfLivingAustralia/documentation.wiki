@@ -158,7 +158,7 @@ If not, check again dns resolution and firewall rules to allow this tcp traffic.
 Let's check is a quick way if other services more than `solr` and `cassandra` are up an reacheable:
 
 ```
-root@ala-install-test-1:~# for i in $(grep https /data/biocache/config/biocache-config.properties  | cut -d "=" -f 2 | grep -v zip | sort | uniq) ; do echo; echo $i ----; curl --write-out '%{http_code}' --silent --output /dev/null $i; done
+root@ala-install-test-1:~# for i in $(grep http /data/biocache/config/biocache-config.properties  | cut -d "=" -f 2 | grep -v zip | sort | uniq) ; do echo; echo $i ----; curl --write-out '%{http_code}' --silent --output /dev/null $i; done
 
 https://auth.l-a.site/userdetails ----
 302
