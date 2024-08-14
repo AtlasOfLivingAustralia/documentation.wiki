@@ -23,10 +23,32 @@ allowProxy:
 
 ### Skinning 
 
-
 - create a custom version of [portal.gsp](https://github.com/AtlasOfLivingAustralia/spatial-hub/blob/master/grails-app/views/layouts/portal.gsp) (as portal-yoursite.gsp)
 - put that custom skin file in `/data/spatial-hub/views/layouts/portal-yoursite.gsp`
 - point to that file in `/data/spatial-hub/config/spatial-hub-config.yml` with eg. `skin.layout=portal-yoursite`
 - restart spatial and see how looks like
 
 See [the spatial-hub README](https://github.com/AtlasOfLivingAustralia/spatial-hub) for skinning options for the Spatial Portal.
+
+### change the support email in the i18n messages
+
+Some messages in spatial-hub hava support@ala.org.au on them. You can overwrite them adding to `/var/opt/atlas/i18n/spatial-hub/messages.properties`: 
+```
+292=Please send feedback to <a href="mailto:support@l-a.site">support@l-a.site</a>
+540=An error occurred. Please try again and if the same error occurs, send an email to support@l-a.site and include the URL to this page, the error message and what steps you performed that triggered this error.
+```
+And to other languages, like: `/var/opt/atlas/i18n/spatial-hub/messages_es.properties`:
+```
+292=Por favor, envíe sus comentarios a <a href\="mailto\:support@l-a.site">support@l-a.site</a>
+540=Se ha producido un error. Por favor, inténtelo de nuevo y si ocurre el mismo error, envíe un correo electrónico a support@l-a.site e incluya la URL a esta página, el mensaje de error y los pasos que realizó y que desencadenaron este error.
+```
+
+### Customize the Area report
+
+The area report can be customized as described on the [README of spatial-service](https://github.com/AtlasOfLivingAustralia/spatial-service?tab=readme-ov-file#pdf-area-report) in other to translate it, or to change the header and footer,... 
+
+But to make some queries work you need to setup your portal species lists in order to work properly, like threatened species, invasive species, iconic species and migratory species, and add the drID of the list to the `AreaReportDetails.json'.
+
+### gazetteer 
+
+The nearest location tool needs a layer with your local place names. And setup the layer in the `gaz_field` ansible variable. But we need some extra info about this layer to make it work like in the ALA portal.
