@@ -42,3 +42,14 @@ Once this is working, the service is activated in the biocache hub downloads `/d
 doi.mintDoi=true
 ```
 
+The downloads can be configured to be stored locally or in AWS S3, for instance:
+
+```
+doi:
+  service:
+    # ANDS or DATACITE
+    provider:
+      mapping: { ALA: 'DATACITE' }
+  storage:
+    provider: LOCAL
+```
