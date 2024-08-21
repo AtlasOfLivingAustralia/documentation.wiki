@@ -12,7 +12,7 @@ and similary in other services.
 
 The next step is to configure the DOI provider. Currently, two providers are supported: DATACITE and ANDS (the Australian National Data Service), which is used by ALA.
 
-This is selected in the configuration at `/data/doi-service/config/doi-service-config.yml:
+This is selected in the configuration at `/data/doi-service/config/doi-service-config.yml`:
 
 ```
 doi:
@@ -33,7 +33,7 @@ datacite:
       user: YOU_USER
       password: SOMEPASSWORD
       prefix: '10.99999'
-      shoulder: your-l-a.site
+      shoulder: l-a.site
 ```
 
 Once this is working, the service is activated in the biocache hub downloads `/data/ala-hub/config/ala-hub-config.properties`:
