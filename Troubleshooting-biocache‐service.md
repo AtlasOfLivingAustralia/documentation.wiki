@@ -206,7 +206,9 @@ https://records-ws.l-a.site/biocache-media/ ----
 404
 ```
 
-If you see some 500 error or more 404 errors, verify that services.
+If you see some 500 error or more 404 errors, verify that services. 
+
+There is a script that do this better and more visually [here](https://gist.github.com/vjrj/dc584ea7a203161f8e1737c3a8d744c4).
 
 ## Start order
 
