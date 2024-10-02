@@ -1,8 +1,17 @@
-Some info about deleting data
 
-## Removing records of some resource from cassandra & solr
+Some info about deleting data.
 
-Imagine that you want to remove the occurrences of some new `dr0` you have created for later ingestion. Easy:
+## Removing records of a data resource from pipelines
+
+There is a job for that in `jenkins` and a `dag` for `airflow`.
+
+If you use `HDFS` see this [job in jenkins](https://github.com/AtlasOfLivingAustralia/ala-install/blob/4abb011d49f69bddd6f07544a00eb91d5e6a42fd/ansible/roles/pipelines_jenkins/templates/jenkins/jobs/Delete-dwca-from-hdfs/config.xml.j2#L61) that deletes the `dr` from `HDFS` so the next time it's not indexed (also you should delete the `dr` in your collectory).
+
+ALA now uses [EMR and airflow](https://github.com/AtlasOfLivingAustralia/pipelines-airflow/) so [the equivalent job is this](https://github.com/AtlasOfLivingAustralia/pipelines-airflow/blob/develop/dags/delete_drs_dag.py).
+
+## Removing records of a resource from legacy cassandra & solr (biocache-store)
+
+Imagine that you want to remove the occurrences of a new `dr0` you have created for later ingestion. Easy:
 
 ```
 biocache delete-records -dr dr0
