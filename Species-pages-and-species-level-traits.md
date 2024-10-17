@@ -36,3 +36,10 @@ In `/data/bie-index/config/hidden-images-lists.json` you can setup a list with i
 ## Wikipedia species page
 
 Similarly, in `/data/bie-index/config/wiki-lists.json` you can setup a list of wikipedia pages you want to link to your species. See the [ALA Species Wikipedia URL](https://lists.ala.org.au/speciesListItem/list/dr22613).
+
+You can start such a list with something like:
+```
+scientificname,commonname,kingdom,url
+Onopordum macracanthum Schousb.,cardo borriquero,plantae,hide
+```
+You can remove later that specie.
