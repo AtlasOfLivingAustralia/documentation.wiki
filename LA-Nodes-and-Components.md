@@ -46,22 +46,22 @@ Please, add & update your node components (try to use an alphabetical order):
 | [SiBBr - Sistemas de Informações sobre a Biodiversidade Brasileira](https://www.sibbr.gov.br/)                      | [✓](https://collectory.sibbr.gov.br/collectory/) | [✓](https://ala-hub.sibbr.gov.br/ala-hub/)    | [✓](https://biocache-service.sibbr.gov.br/biocache-service/) | [✓](https://ala-bie.sibbr.gov.br/ala-bie/) | [✓](https://bie-webservice.sibbr.gov.br/bie-index/) | [✓](https://specieslist.sibbr.gov.br/)            |                                         | [✓](https://images.sibbr.gov.br/images/)        | [✓](https://portal-espacial.sibbr.gov.br/spatial-hub/) | [✓](https://cas.sibbr.gov.br/cas/)       |                                    |                                        |                                   |                                        |                                 |                                       |                                                  |                                         |                                    |                             |   |
 | [SNIBgt - Sistema Nacional de Información sobre Diversidad Biológica de Guatemala](https://snib.conap.gob.gt) | [✓](https://snib.conap.gob.gt/colecciones) | [✓](https://snib.conap.gob.gt/registros) | [✓](https://snib.conap.gob.gt/registros-ws) | [✓](https://snib.conap.gob.gt/especies) | [✓](https://snib.conap.gob.gt/especies-ws) | [✓](https://snib.conap.gob.gt/listas) | [✓](https://regiones.snib.conap.gob.gt/) | [✓](https://imagenes.snib.conap.gob.gt/) | [✓](https://geoespacial.snib.conap.gob.gt) | [✓](https://aut.snib.conap.gob.gt/cas) | | | | [✓](https://snib.conap.gob.gt/logger/) | | | [✓](https://aut.snib.conap.gob.gt/userdetails)
 |   |
-| | | |B| | | | | | | | | | | | | | | | | | |
-| | | |I| |S| | | | | | | | | | | | | | | | |
-| | | |O| |P| | | | | | | | | | | | | | | | |
-| | | |C| |E| | | | | | | | | | | | | | | |A|
-| | | |A| |C|S| | | | | | | | | | | | | | |D|
-| | | |C| |I|P| | | | | | | | | | |U| | | |D|
-| |C| |H| |E|E| | | | | | | | | | |S| | | | |
-| |O| |E| |S|C| | | | |S| |V| | |D|E|B|P| |M|
-| |L|B| | | |I| | | | |I| |O| | |A|R|I|H| |O|
-| |L|I|S|S|S|E|R| |S| |G| |L| |S|S|D|C|Y| |R|
-| |E|O|E|P|E|S|E|I|P| |H|A|U|L|A|H|E|O|L| |E|
-| |C|C|R|E|R| |G|M|A| |T|L|N|O|N|B|T|L|O| | |
-|N|T|A|V|C|V|L|I|A|T| |I|E|T|G|D|O|A|L|L| |H|
-|O|O|C|I|I|I|I|O|G|I|C|N|R|E|G|B|A|I|E|I|D|E|
-|D|R|H|C|E|C|S|N|E|A|A|G|T|E|E|O|R|L|C|N|O|R|
-|E|Y|E|E|S|E|T|S|S|L|S|S|S|R|R|X|D|S|T|K|I|E|
+|N|C|B|B|S|S|S|R|I|S|C|S|A|V|L|S|D|U|B|P|D|A|
+|O|O|I|I|P|P|P|E|M|P|A|I|L|O|O|A|A|S|I|H|O|D|
+|D|L|O|O|E|E|E|G|A|A|S|G|E|L|G|N|S|E|O|Y|I|D|
+|E|L|C|C|C|C|C|I|G|T| |H|R|U|G|D|H|R|C|L| | |
+| |E|A|A|I|I|I|O|E|I| |T|T|N|E|B|B|D|O|O| |M|
+| |C|C|C|E|E|E|N|S|A| |I|S|T|R|O|O|E|L|L| |O|
+| |T|H|H|S|S|S|S| |L| |N| |E| |X|A|T|L|I| |R|
+| |O|E|E| | | | | | | |G| |E| | |R|A|E|N| |E|
+| |R| | | |S|L| | | | |S| |R| | |D|I|C|K| | |
+| |Y| |S| |E|I| | | | | | | | | | |L|T| | |H|
+| | | |E| |R|S| | | | | | | | | | |S| | | |E|
+| | | |R| |V|T| | | | | | | | | | | | | | |R|
+| | | |V| |I| | | | | | | | | | | | | | | |E|
+| | | |I| |C| | | | | | | | | | | | | | | | |
+| | | |C| |E| | | | | | | | | | | | | | | | |
+| | | |E| | | | | | | | | | | | | | | | | | |
 <!--tends-->
 
 
