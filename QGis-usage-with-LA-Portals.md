@@ -2,6 +2,10 @@
 
 This page shows different uses of QGIS with the LA Portals
 
+## Adding Layers to Spatial.
+
+Read [[Adding-Layers]].
+
 ## Connecting to the ALA WMS in QGIS
 
 This guide explains how to set up a **WMS connection** in **QGIS** to access species occurrence layers from our LA portals.
