@@ -1,55 +1,6 @@
 
 ## Past -knew- devops efforts and current situation
 
-<style>
-  .table-container {
-    max-height: 500px;
-    overflow: auto;
-    position: relative;
-    border: 1px solid #ccc;
-    font-size: 11px; 
-    margin-top: 10px;
-  }
-  
-  table {
-    width: 100%;
-    border-collapse: collapse;
-    white-space: nowrap;
-  }
-
-  .red-cross {
-    color: red;
-    font-weight: 900;
-    font-size: 1.5em;
-  }
-  
-  th, td {
-    padding: 6px;
-    border: 1px solid #ddd;
-    text-align: left;
-  }
-
-  th {
-    background: #fff;
-    position: sticky;
-    top: 0;
-    z-index: 2;
-    font-weight: bold;
-  }
-
-  td:first-child, th:first-child,
-  td:nth-child(2), th:nth-child(2) {
-    position: sticky;
-    left: 0;
-    background: #fff;
-    z-index: 3;
-  }
-  
-  tbody tr:hover {
-    background-color: rgba(0, 150, 255, 0.1);
-  }
-</style>
-
 <div class="table-container">
   <table>
     <thead>
