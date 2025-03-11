@@ -1,6 +1,4 @@
 
-## Past -knew- devops efforts and current situation
-
 <div class="table-container">
   <table>
     <thead>
@@ -10,7 +8,7 @@
         <th>Based</th>
         <th>Active</th>
         <th>Out-of-the-box?</th>
-        <th>Multi-Domain & /paths ?</th>
+        <th>SubDomains & /paths ?</th>
         <th>AWS Specific?</th>
         <th>ALA Supported?</th>
         <th>Notes</th>
@@ -37,14 +35,14 @@
         <td>✅ Yes</td>
         <td><span class="red-cross">❌</span> No</td>
         <td>✅ Yes</td>
-        <td><a href="https://atlaslivingaustralia.slack.com/archives/CCTFGEU1G/p169709959540453">Proposal for TDWG 2023</a> (Dave Martin and Vicente Ruiz)</td>
+        <td><a href="https://atlaslivingaustralia.slack.com/archives/CCTFGEU1G/p169709959540453">POC presented in TDWG 2023</a></td>
       </tr>
       <tr>
         <td>Atlas of Living Australia</td>
         <td><a href="https://github.com/AtlasOfLivingAustralia/alerts/tree/testing">Alerts</a> | <a href="https://github.com/AtlasOfLivingAustralia/userdetails/tree/testing">Userdetails</a> | <a href="https://github.com/AtlasOfLivingAustralia/species-lists">Species Lists</a></td>
-        <td>AWS EKS + Helm</td>
+        <td>AWS Cloudformation +<br>AWS EKS + Helm</td>
         <td>2024-now ✅</td>
-        <td>❓ Probably No</td>
+        <td>No</td>
         <td>✅ Yes</td>
         <td>✅ Yes</td>
         <td>✅ Yes</td>
@@ -58,8 +56,8 @@
         <td>✅ Yes</td>
         <td>✅ Yes</td>
         <td><span class="red-cross">❌</span> No</td>
-        <td>⚠️ Partial (only the ala-install part)</td>
-        <td>Developed currently by Vicente Ruiz for LA Community</td>
+        <td>⚠️ Partial<br>(only the ala-install part)</td>
+        <td>Developed by Vicente Ruiz for LA Community</td>
       </tr>
       <tr>
         <td>Sweden (BioAtlas)</td>
@@ -92,24 +90,24 @@
         <td>❓ Unknown</td>
         <td><span class="red-cross">❌</span> No</td>
         <td><span class="red-cross">❌</span> No</td>
-        <td>Private , as it includes infrastructure setup also</td>
+        <td>Private, as it includes infrastructure setup also</td>
       </tr>
       <tr>
         <td>Brazil</td>
         <td><a href="https://github.com/vertigoala">vertigoala</a></td>
-        <td>Docker + K8s</td>
+        <td>Docker + K8s + helm + <br>CI/CD with private gitlab</td>
         <td>≃2019-now ✅</td>
         <td><span class="red-cross">❌</span> No</td>
         <td>❓ Unknown</td>
         <td><span class="red-cross">❌</span> No</td>
         <td><span class="red-cross">❌</span> No</td>
-        <td></td>
+        <td>Current repository is private gitlab<br>and we use rancher for environment management</td>
       </tr>
       <tr>
         <td>France</td>
         <td><a href="https://github.com/gbiffrance/gbiffrance-install-docker/">gbiffrance-install-docker</a></td>
         <td>Docker-Compose</td>
-        <td>2020-now ✅</td>
+        <td>2020-2021<br>Last commit 4y ago</td>
         <td><span class="red-cross">❌</span> No</td>
         <td><span class="red-cross">❌</span> No</td>
         <td><span class="red-cross">❌</span> No</td>
