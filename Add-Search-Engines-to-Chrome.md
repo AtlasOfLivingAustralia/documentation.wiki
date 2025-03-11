@@ -3,10 +3,10 @@
 
 Why Custom Search Engines?
 
-- Quickly search ALA or GBIF issues and documentation directly from the browser’s address bar.
-- Save time and avoid extra clicks and navigation.
-- Check for existing issues, similar discussions, or previous solutions before creating a new issue or wiki page.
-- Instead you can read previous conversations, improve documentation, or add missing issues or wiki pages.
+- **Quickly search** ALA or GBIF issues and documentation directly from the browser’s address bar.
+- Save time and **avoid extra clicks** and navigation.
+- **Check for existing** issues, similar discussions, or previous solutions **before creating** a new issue or wiki page.
+- Instead you can read **previous** conversations, improve documentation, **or add missing** issues or wiki pages.
 
 ---
 
