@@ -52,3 +52,8 @@ But to make some queries work you need to setup your portal species lists in ord
 ### gazetteer 
 
 The nearest location tool needs a layer with your local place names. And setup the layer in the `gaz_field` ansible variable. But we need some extra info about this layer to make it work like in the ALA portal.
+
+### Adding layers
+
+Currently the spatial portal does not handle different kinds of projections well.
+If you encounter issues with adding layers, you should try to change them to use WGS84 projection before adding them.
