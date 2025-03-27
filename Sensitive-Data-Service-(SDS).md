@@ -50,3 +50,7 @@ Be careful of [this issue](https://github.com/AtlasOfLivingAustralia/sds/issues/
 - https://sds.gbif.es/
 - https://sds.nbnatlas.org/
 - https://sds.vtatlasoflife.org/
+
+## Other links
+
+- [Comparison of Sensitive data service approaches](https://github.com/inbo/vlaams-biodiversiteitsportaal/wiki/Sensitive-data)
