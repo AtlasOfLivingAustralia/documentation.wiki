@@ -31,15 +31,34 @@ specieslist_preferredListName=ALA Preferred Species Images
 
 ## Hidden images 
 
-In `/data/bie-index/config/hidden-images-lists.json` you can setup a list with images to hide. See the [ALA hidden image list](https://lists.ala.org.au/speciesListItem/list/dr22612) for a sample.
+In `/data/bie-index/config/hidden-images-lists.json` you can set up a list with images to hide. See the [ALA hidden image list](https://lists.ala.org.au/speciesListItem/list/dr22612) for a sample. You can set up this list adding a file like `your-hidden-images-lists.json`  in your inventory directory with something like this JSON:
+
+```
+{
+  "lists": [
+    {
+      "uid": "dr22612",
+      "imageId": "image Id"
+    }
+  ]
+}
+```
+
+Instead of `dr22612` you have to set up the list your created to mark images to hide in your lists tool.
+
+And via inventory in your inventory like:
+
+``` 
+hidden_images_file=your-hidden-images-lists.json
+```
 
 ## Wikipedia species page
 
-Similarly, in `/data/bie-index/config/wiki-lists.json` you can setup a list of wikipedia pages you want to link to your species. See the [ALA Species Wikipedia URL](https://lists.ala.org.au/speciesListItem/list/dr22613).
+Similarly, in `/data/bie-index/config/wiki-lists.json` you can set up a list of Wikipedia pages you want to link to your species. See the [ALA Species Wikipedia URL](https://lists.ala.org.au/speciesListItem/list/dr22613).
 
 You can start such a list with something like:
 ```
 scientificname,commonname,kingdom,url
 Onopordum macracanthum Schousb.,cardo borriquero,plantae,hide
-```
+
 You can remove later that specie.
