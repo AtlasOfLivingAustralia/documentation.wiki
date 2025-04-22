@@ -586,7 +586,8 @@ If those services (SDS and spatial services) are not running in your portal, the
 
 **Workarounds**: 
 - Preferred solution: Ensure the SDS and spatial services are already up and running in your environment.
-** Shortcut:
+
+** Shortcut**:
 - Install the package manually with `apt install`. When prompted for the SDS URLs, provide the ones from ALA. Once your own equivalent to `sds.ala.org.au` and `spatial.ala.org.au` is working, reconfigure the package to use your portal’s URLs.
 
 ## Other resources:
