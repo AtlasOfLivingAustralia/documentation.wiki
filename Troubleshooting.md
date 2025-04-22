@@ -419,7 +419,7 @@ So, disable the collectory cache.
 
 #### Error creating bean with name qidCacheDao: Unsatisfied dependency expressed through field searchDAO
 
-Despite of that weird message, it seems that for some reason `biocache-service` is not connecting to `solr`/`cassandra` at startup. It's somehow also a start dependency problem.
+Despite that weird message, it seems that for some reason `biocache-service` is not connecting to `solr`/`cassandra` at startup. It's somehow also a start dependency problem.
 
 Verify also that the `solr` cores are correct.
 
@@ -556,6 +556,42 @@ You can enable flyway debug logs adding to `/data/cas/config/log4j2.xml` (or sim
 ```
         <AsyncLogger name="org.flywaydb" level="debug" />
 ```
+
+### Problem Installing `ala-sensitive-data-service` Package
+
+The `ala-sensitive-data-service` package fails to install:
+```
+TASK [sensitive-data-service : Install the ala-sensitive-data-service package]
+fatal: [risky-nameserver]: FAILED! => {
+  ...
+  "msg": "'/usr/bin/apt-get ... install 'ala-sensitive-data-service=1.2-SNAPSHOT+0~20230216033437.18~1.gbp9904d8'' failed:
+W: --force-yes is deprecated, use one of the options starting with --allow instead.
+E: Sub-process /usr/bin/dpkg returned an error code (1)",
+  ...
+  "stdout_lines": [
+    ...
+    "ala-sensitive-data-service is already the newest version (1.2-SNAPSHOT+0~20230216033437.18~1.gbp9904d8).",
+    "Setting up ala-sensitive-data-service ...",
+    "Downloading SDS configs...",
+    "dpkg: error processing package ala-sensitive-data-service (--configure):",
+    " installed ala-sensitive-data-service package post-installation script subprocess returned error exit status 60",
+    "Errors were encountered while processing:",
+    " ala-sensitive-data-service"
+  ]
+}
+```
+
+This happens because the Debian package attempts to configure the `ala-sensitive-data-service` by downloading some XML files from the SDS service and spatial service.
+
+See the post-install script here:
+👉 [ala-sensitive-data-service.postinst](https://github.com/AtlasOfLivingAustralia/ala-sensitive-data-service/blob/master/debian/ala-sensitive-data-service.postinst)
+
+If those services (SDS and spatial services) are not running in your portal, the installation will fail.
+
+**Workarounds**: 
+- Preferred solution: Ensure the SDS and spatial services are already up and running in your environment.
+** Shortcut:
+- Install the package manually with `apt install`. When prompted for the SDS URLs, provide the ones from ALA. Once your own equivalent to `sds.ala.org.au` and `spatial.ala.org.au` is working, reconfigure the package to use your portal’s URLs.
 
 ## Other resources:
 
