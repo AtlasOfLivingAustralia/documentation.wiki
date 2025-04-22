@@ -546,10 +546,6 @@ and use these names without underscore instead:
 
 ![image](https://user-images.githubusercontent.com/180085/220369757-68985897-1e82-4101-bc56-48e92e88dfe7.png)
 
-
-```term
-
-
 ### Flyway
 
 You can enable flyway debug logs adding to `/data/cas/config/log4j2.xml` (or similar in other modules):
