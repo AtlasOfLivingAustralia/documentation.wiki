@@ -515,6 +515,19 @@ You can decrease the rate in `biocache-store` config setting `media.store.maxreq
 
 ### Spatial service
 
+#### Geoserver deployment issue
+
+During the deployment of spatial, `geoserver` does not start correctly and the deployment of spatial fails. A typical log:
+
+```
+FAILED - RETRYING: [risky-spatial]: wait for geoserver to come up (Ping https://spatial.risky.gbif.pt/geoserver. Check if is spatial.l-a.site in /etc/hosts?) (114 retries left).
+```
+Some tips:
+- look in the geoserver logs https://github.com/AtlasOfLivingAustralia/documentation/wiki/Logs-location
+- Try to access to that `geoserver` url from that VM with `wget`, `curl` or `links`.
+- Verify the resources of the VM (typically memory)
+Probably is an SSL issue or (local) `/etc/hosts` issue, or something like this.
+
 #### Error in uploads  
 
 When I accces to `https://myspatial.l-a.site/ws/manageLayers/uploads` I get an simple `Error` page. In the tomcat logs I can see a `Wrong magic number, expected XXXX, got YYYY`. Goto ` /data/spatial-data/uploads/` and move the last directory layer you created:
