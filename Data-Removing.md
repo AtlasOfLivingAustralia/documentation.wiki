@@ -47,6 +47,12 @@ On this new page you have a button "Admin Functions", then use "Deleted images".
 
 ![Removing selected images](/AtlasOfLivingAustralia/documentation/wiki/img/removing-images.png)
 
+## Removing orphaned images from removed data resources
+
+See:
+
+https://github.com/AtlasOfLivingAustralia/image-service/issues/117
+
 ## Sorl documents deletion:
 
 If you want to delete all the documents from a core (for instance from bie-offline), you can use something like:
