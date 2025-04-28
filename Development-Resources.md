@@ -8,11 +8,10 @@ Although sometimes outdated, here you have some documentation resources related 
 
 ## Main ALA repositories
 
-* https://github.com/AtlasOfLivingAustralia/ala-collectory
-* https://github.com/AtlasOfLivingAustralia/collectory-plugin
+* https://github.com/AtlasOfLivingAustralia/collectory
 * https://github.com/AtlasOfLivingAustralia/ala-hub
 * https://github.com/AtlasOfLivingAustralia/biocache-hubs
-* https://github.com/AtlasOfLivingAustralia/ala-bie
+* https://github.com/AtlasOfLivingAustralia/ala-bie-hub
 * https://github.com/AtlasOfLivingAustralia/bie-plugin
 * https://github.com/AtlasOfLivingAustralia/specieslist-webapp
 * https://github.com/AtlasOfLivingAustralia/image-service
