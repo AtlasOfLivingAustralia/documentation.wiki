@@ -14,6 +14,7 @@ Although sometimes outdated, here you have some documentation resources related 
 * https://github.com/AtlasOfLivingAustralia/ala-bie-hub
 * https://github.com/AtlasOfLivingAustralia/bie-plugin
 * https://github.com/AtlasOfLivingAustralia/specieslist-webapp
+* https://github.com/AtlasOfLivingAustralia/species-lists
 * https://github.com/AtlasOfLivingAustralia/image-service
 * https://github.com/AtlasOfLivingAustralia/regions
 * https://github.com/AtlasOfLivingAustralia/spatial-hub
@@ -28,4 +29,7 @@ Although sometimes outdated, here you have some documentation resources related 
 * https://github.com/AtlasOfLivingAustralia/dashboard
 * https://github.com/AtlasOfLivingAustralia/logger-service
 * https://github.com/AtlasOfLivingAustralia/ala-namematching-service
+* https://github.com/AtlasOfLivingAustralia/ala-sensitive-data-service
 * https://github.com/gbif/pipelines/
+* https://github.com/AtlasOfLivingAustralia/biocollect
+* https://github.com/AtlasOfLivingAustralia/ecodata
