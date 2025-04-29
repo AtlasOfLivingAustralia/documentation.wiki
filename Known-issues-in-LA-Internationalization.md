@@ -1,20 +1,22 @@
-More that the level of internationalization of each LA module code, this is a list of known enhancement and bug issues related with i18n in LA software. After the Madrid 2025 workshop, we are trying to organize the issues using parent i18n issues on each repository to track progress and to try to not duplicate efforts. Here a list of parent issues:
+More that the level of internationalization of each LA module code, this is a list of known enhancement and bug issues related with `i18n` in LA software. After the Madrid 2025 workshop, we are trying to organize the `i18n` issues using parent `i18n` issues on each repository to track progress and to try to not duplicate efforts. 
 
-- https://github.com/AtlasOfLivingAustralia/collectory/issues/265
-- https://github.com/AtlasOfLivingAustralia/biocache-hubs/issues/638
+Here is a list of parent issues:
+
 - https://github.com/AtlasOfLivingAustralia/ala-bie-hub/issues/144
+- https://github.com/AtlasOfLivingAustralia/ala-cas-5/issues/60
+- https://github.com/AtlasOfLivingAustralia/alerts/issues/431
 - https://github.com/AtlasOfLivingAustralia/bie-plugin/issues/266
-- https://github.com/AtlasOfLivingAustralia/specieslist-webapp/issues/329
-- https://github.com/AtlasOfLivingAustralia/species-lists/issues/351
+- https://github.com/AtlasOfLivingAustralia/biocache-hubs/issues/638
+- https://github.com/AtlasOfLivingAustralia/biocollect/issues/1700
+- https://github.com/AtlasOfLivingAustralia/collectory/issues/265
+- https://github.com/AtlasOfLivingAustralia/dashboard/issues/138
+- https://github.com/AtlasOfLivingAustralia/doi-service/issues/101
 - https://github.com/AtlasOfLivingAustralia/image-service/issues/230
 - https://github.com/AtlasOfLivingAustralia/regions/issues/110
 - https://github.com/AtlasOfLivingAustralia/spatial-hub/issues/494
-- https://github.com/AtlasOfLivingAustralia/ala-cas-5/issues/60
+- https://github.com/AtlasOfLivingAustralia/species-lists/issues/351
+- https://github.com/AtlasOfLivingAustralia/specieslist-webapp/issues/329
 - https://github.com/AtlasOfLivingAustralia/userdetails/issues/223
-- https://github.com/AtlasOfLivingAustralia/alerts/issues/431
-- https://github.com/AtlasOfLivingAustralia/doi-service/issues/101
-- https://github.com/AtlasOfLivingAustralia/dashboard/issues/138
-- https://github.com/AtlasOfLivingAustralia/biocollect/issues/1700
  
 Or in a link: https://github.com/search?q=org%3AAtlasOfLivingAustralia+i18n%3A+Parent+issue+for+all+translation+tasks&type=issues
 
