@@ -1,4 +1,13 @@
-More that the level of internationalization of each LA module code, this is a list of known enhancement and bug issues related with i18n in LA software: 
+More that the level of internationalization of each LA module code, this is a list of known enhancement and bug issues related with i18n in LA software. After the Madrid 2025 workshop, we are trying to organize the issues using parent i18n issues on each repository to track progress and to try to not duplicate efforts. Here a list of parent issues:
+
+- https://github.com/AtlasOfLivingAustralia/collectory/issues/265
+- https://github.com/AtlasOfLivingAustralia/biocache-hubs/issues/638
+- https://github.com/AtlasOfLivingAustralia/ala-bie-hub/issues/144
+- https://github.com/AtlasOfLivingAustralia/bie-plugin/issues/266
+- https://github.com/AtlasOfLivingAustralia/specieslist-webapp/issues/329
+- https://github.com/AtlasOfLivingAustralia/species-lists/issues/351
+
+## Old i18n issues tracking
 
 * It seems that right-to-left languages are not [supported right now](https://collections.ala.org.au/?lang=he_IL), so LA needs some basic patching to [support it](https://stackoverflow.com/questions/45609733/grails-i18n-not-working-for-locale-he-hebrew).
 * For now, spatial only works well with `ISO-8859-1` layers. See [this thread](https://github.com/AtlasOfLivingAustralia/spatial-service/issues/142#issuecomment-571796518) for a summary of next development steps.
