@@ -6,8 +6,19 @@ More that the level of internationalization of each LA module code, this is a li
 - https://github.com/AtlasOfLivingAustralia/bie-plugin/issues/266
 - https://github.com/AtlasOfLivingAustralia/specieslist-webapp/issues/329
 - https://github.com/AtlasOfLivingAustralia/species-lists/issues/351
+- https://github.com/AtlasOfLivingAustralia/image-service/issues/230
+- https://github.com/AtlasOfLivingAustralia/regions/issues/110
+- https://github.com/AtlasOfLivingAustralia/spatial-hub/issues/494
+- https://github.com/AtlasOfLivingAustralia/ala-cas-5/issues/60
+- https://github.com/AtlasOfLivingAustralia/userdetails/issues/223
+- https://github.com/AtlasOfLivingAustralia/alerts/issues/431
+- https://github.com/AtlasOfLivingAustralia/doi-service/issues/101
+- https://github.com/AtlasOfLivingAustralia/dashboard/issues/138
+- https://github.com/AtlasOfLivingAustralia/biocollect/issues/1700
+ 
+Or in a link: https://github.com/search?q=org%3AAtlasOfLivingAustralia+i18n%3A+Parent+issue+for+all+translation+tasks&type=issues
 
-## Old i18n issues tracking
+## Old i18n issues tracking.
 
 * It seems that right-to-left languages are not [supported right now](https://collections.ala.org.au/?lang=he_IL), so LA needs some basic patching to [support it](https://stackoverflow.com/questions/45609733/grails-i18n-not-working-for-locale-he-hebrew).
 * For now, spatial only works well with `ISO-8859-1` layers. See [this thread](https://github.com/AtlasOfLivingAustralia/spatial-service/issues/142#issuecomment-571796518) for a summary of next development steps.
