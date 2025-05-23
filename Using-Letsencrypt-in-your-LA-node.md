@@ -8,7 +8,7 @@
    * [certbot certifications request](#certbot-certifications-request)
 * [ALA letsencrypt certificates configuration](#ala-letsencrypt-certificates-configuration)
    * [A certificate for each subdomain or a certificate for several subdomains](#a-certificate-for-each-subdomain-or-a-certificate-for-several-subdomains)
-* [ALA generic certificates configuration](*#ala-generic-certificates-configuration)
+* [ALA generic certificates configuration](#ala-generic-certificates-configuration)
 <!--te-->
 
 ## Intro
