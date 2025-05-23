@@ -116,3 +116,18 @@ ssl_certificate_server_dir=/etc/letsencrypt/live/example.org
 ```
 
 (*) This is useful if you have a small node with few servers so you can request a cert per server with multiple domains.
+
+## ALA generic certificates configuration
+
+The configuration of SSL if you don't use letsencrypt is not very different. You should put your certs in some `/etc/mycerts` in your servers, and configure your inventories to point to them. 
+
+```
+[all:vars]
+# full chain:
+ssl_cert_file=dados.gbif.pt.pem
+# priv key
+ssl_key_file=dados.gbif.pt.key
+ssl_certificate_server_dir=/etc/mycerts/ # here you should copy all the certs files on each vm
+(...)
+```
+And `ala-install` will configure your `nginx` with the correct path to your certs. If nginx does not restart correctly, just review the vhost configuration and the certs in that server.
