@@ -527,6 +527,11 @@ Some tips:
 - Try to access to that `geoserver` url from that VM with `wget`, `curl` or `links`.
 - Verify the resources of the VM (typically memory)
 Probably is an SSL issue or (local) `/etc/hosts` issue, or something like this.
+- Assure that tomcat9 has access to the machine's memory by adding the following line to your local-extras.ini:
+```
+[spatial:vars]
+tomcat_java_opts = -Xmx<Available GB of RAM>g -Xms<Available GB of RAM>g -Xss512k -Djava.awt.headless=true
+```
 
 #### Error in uploads  
 
