@@ -18,7 +18,7 @@ We explain here how to use `letsencrypt` certificates with ALA.
 
 ## certbot ansible role
 
-You can create a playbook to auto request your `letsencrypt` certs via the [coopdevs.certbot_nginx](https://github.com/coopdevs/certbot_nginx) role. Some sample configuration for some server (where you want to deploy `collectory`/`biocache`/`bie` and webservices):
+You can create a playbook to auto request your `letsencrypt` certs via the [coopdevs.certbot_nginx](https://github.com/coopdevs/certbot_nginx) role. Some sample configuration for some server (where you want to deploy `collectory`/`biocache`/`bie` and web services):
 
 ```
 - hosts: yourserver
@@ -93,7 +93,7 @@ ssl_certificate_server_dir=/etc/letsencrypt/live/bie-ws.example.org
 
 ### A certificate for each subdomain or a certificate for several subdomains
 
-In some cases (*), you can try to simplify your inventories: We recommend to request one certificate with multiple domain for each server/service of your node to simplify our inventories. That is, if you have these subdomains bie.example.org and bie-ws.example.org, instead of request two certificates, is easier to request one with the two domains.
+In some cases, you can try to simplify your inventories: We recommend to request one certificate with multiple domain for each server/service of your node to simplify our inventories. That is, if you have these subdomains bie.example.org and bie-ws.example.org, instead of request two certificates, is easier to request one with the two domains.
 
 So instead of configure different vars, like:
 
@@ -114,8 +114,6 @@ you have only one ansible var configuration in some inventory:
 ssl_certificate_server_dir=/etc/letsencrypt/live/example.org
 (...)
 ```
-
-(*) This is useful if you have a small node with few servers so you can request a cert per server with multiple domains.
 
 ## ALA generic certificates configuration
 
