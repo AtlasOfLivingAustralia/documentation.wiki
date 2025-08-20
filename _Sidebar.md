@@ -34,7 +34,6 @@
     * [[NBN Atlas Wales|NBN-Atlas-Wales-production-environment]]
     * [[Living Norway|Living-Norway]]
 * ALA modules
-    * [[Modules informations|Modules-informations]]
     * [[Modules specifications|Modules-specifications]]
     * [[ALA API|ALA-API]]
     * [[ALA4R|ALA4R]]
