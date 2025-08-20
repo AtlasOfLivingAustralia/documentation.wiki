@@ -25,7 +25,7 @@ While forking the ALA code is always technically possible, experience from the w
 4. **Cultural cost**
    - Forking is seen in open-source culture as a breakdown of collaboration.
    - It requires continuous justification and tends to harm trust within the community.
-   🔗 [Eric S. Raymond – *Homesteading the Noosphere* (1999), section *Taboos against forking*](http://www.catb.org/esr/writings/homesteading/homesteading/ar01s07.html)
+   🔗 [Eric S. Raymond – *Homesteading the Noosphere* (1999), section *Taboos against forking*](http://catb.org/~esr/writings/homesteading/homesteading/)
    🔗 [Karl Fogel – *Producing Open Source Software*, “Forks” chapter](https://producingoss.com/en/forks.html)
 
 Looking back at more than ten years of LA community experience, the forks that have taken place have consistently shown us the risks and problems described above.
