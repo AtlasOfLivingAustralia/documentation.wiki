@@ -33,7 +33,7 @@ The Atlas of Living Australia (ALA) software stack presents unique deployment co
 - Performing tasks manually instead of using DevOps tools like `ala-install` and related utilities
 - Under-provisioning hardware (e.g., attempting to run all services on a single server or with few servers). ALA typically deploys each service on a separate machine. Installing many services together is a common source of problems and requires additional effort to avoid, for instance, conflicts.
 - Lacking required skills (e.g., DevOps, systems administration)
-- Introducing local customizations that are hard to maintain or upgrade over time, especially if changes are only kept in private or local forks. Sharing the code is not enough — submitting pull requests and working to merge generic improvements into the upstream ALA codebase is key to long-term sustainability
+- [Introducing local customizations that are hard to maintain or upgrade over time](https://github.com/AtlasOfLivingAustralia/documentation/wiki/The-ALA-No%E2%80%90Fork-Path), especially if changes are only kept in private or local forks. Sharing the code is not enough — submitting pull requests and working to merge generic improvements into the upstream ALA codebase is key to long-term sustainability
 
 ### 3. Community Aspects
 
