@@ -60,6 +60,8 @@ Imagine ALA’s software is a technical book authored by many authors. A fork is
 
 What happens to those local changes of other LA team? They quickly drift out of sync. Reapplying them onto each new edition becomes costly and error-prone, because the official text has moved on. These LA Teams end up with two bad options: keep maintaining an outdated edition (and miss improvements), or discard their local edits to return to the current oficial latest edition. With ALA’s software—more like a shelf of multi-volume books written by many authors—the effort and risk compound even further. That is why forks feel fast at first, but become expensive detours over time.
 
+And it gets even worse: local changes, since they are not generalized, are usually of interest only to the team that made them. Other teams cannot benefit from those improvements, nor can they help maintain them.
+
 And that’s why, if a LA local team wants to fix errors, improve a chapter, or add a new section, it’s essential to send those changes promptly to the editors and authors. That way they can review and incorporate them, and—if accepted—your improvements will be included in future editions for everyone’s benefit.
 
 ---
@@ -71,6 +73,7 @@ Over the years, we have witnessed practical examples of all the above:
 - Portals heavily customized and then frozen in time, because the cost of re-upgrading became prohibitive—or they chose to switch to other software rather than update their customized portal.
 - Portals that eventually discarded large sets of local changes in order to upgrade and use the latest ALA releases.
 - Portals that attempted major improvements but not fast enough to upstream them, missing the window to send changes to the original maintainers.
+- Portal teams solving the same problem independently with varying success, duplicating costs and efforts across the LA community.
 - And portal teams that contributed their changes upstream, had them incorporated into new versions, and now see those improvements maintained alongside the rest of the releases.
 
 ---
