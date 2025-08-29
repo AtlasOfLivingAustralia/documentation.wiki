@@ -74,7 +74,7 @@ Over the years, we have witnessed practical examples of all the above:
 - Portals that eventually discarded large sets of local changes in order to upgrade and use the latest ALA releases.
 - Portals that attempted major improvements but not fast enough to upstream them, missing the window to send changes to the original maintainers.
 - Portal teams solving the same problem independently with varying success, duplicating costs and efforts across the LA community.
-- And portal teams that contributed their changes upstream, had them incorporated into new versions, and now see those improvements maintained alongside the rest of the releases.
+- And portal teams that contributed their changes upstream, had them incorporated into new versions, and now see those improvements maintained alongside the rest of the releases. ✅
 
 ---
 
