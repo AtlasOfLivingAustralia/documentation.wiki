@@ -45,7 +45,7 @@ However, experience shows that this is usually a **short-term reaction** rather 
 
 ---
 
-## ✅ Better Alternatives
+## Better Alternatives
 
 Before considering a fork, it is almost always better to:
 - Contribute changes **upstream ALA code** (via pull requests or shared design discussions).
@@ -54,7 +54,28 @@ Before considering a fork, it is almost always better to:
 
 ---
 
-## 📖 Conclusion
+## Forks explained for managers
+
+Imagine ALA’s software is a technical book authored by many authors. A fork is when a LA team takes the latest edition and makes local changes—fixes typos, adapts chapters, or even translates sections—without sending those edits back to the publisher and original authors. Meanwhile, the official "ALA" book keeps evolving: new editions add features, correct errors, and reflect the latest advances in the field.
+
+What happens to those local changes of other LA team? They quickly drift out of sync. Reapplying them onto each new edition becomes costly and error-prone, because the official text has moved on. These LA Teams end up with two bad options: keep maintaining an outdated edition (and miss improvements), or discard their local edits to return to the current oficial latest edition. With ALA’s software—more like a shelf of multi-volume books written by many authors—the effort and risk compound even further. That is why forks feel fast at first, but become expensive detours over time.
+
+And that’s why, if a LA local team wants to fix errors, improve a chapter, or add a new section, it’s essential to send those changes promptly to the editors and authors. That way they can review and incorporate them, and—if accepted—your improvements will be included in future editions for everyone’s benefit.
+
+---
+
+## What we have seen in our LA community
+
+Over the years, we have witnessed practical examples of all the above:
+
+- Portals heavily customized and then frozen in time, because the cost of re-upgrading became prohibitive—or they chose to switch to other software rather than update their customized portal.
+- Portals that eventually discarded large sets of local changes in order to upgrade and use the latest ALA releases.
+- Portals that attempted major improvements but not fast enough to upstream them, missing the window to send changes to the original maintainers.
+- And portal teams that contributed their changes upstream, had them incorporated into new versions, and now see those improvements maintained alongside the rest of the releases.
+
+---
+
+## Conclusion
 
 Forking may seem like the fastest path, but in reality it often leads to wasted effort, higher maintenance costs, security issues, and divided communities.
 The ALA community thrives when we work together — so let’s keep forks as a **last resort** and prioritize **collaboration with ALA upstream code**.
