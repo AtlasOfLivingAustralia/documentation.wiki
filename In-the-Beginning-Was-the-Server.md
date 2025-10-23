@@ -1,5 +1,3 @@
-# In the Beginning Was the Server
-
 Servers were like tractors: massive, clunky, and entirely yours.
 Physical machines, metal beasts with personal names: *pegaso*, *loki*, *olea*.
 If something broke, you knew exactly why. 
