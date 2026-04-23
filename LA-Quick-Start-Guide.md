@@ -70,13 +70,11 @@ These sessions help newcomers to have an overview of the LA modules.
 
 ## Install
 
-The recommended way to install LA is using our [ansible ala-install repository](https://github.com/AtlasOfLivingAustralia/ala-install).
+The recommended way to install LA is using the [LA Toolkit](https://github.com/living-atlases/la-toolkit), a GUI application that guides you through generating your custom inventories and running the ansible deployment. It wraps [ala-install](https://github.com/AtlasOfLivingAustralia/ala-install) under the hood and simplifies the whole process significantly.
 
-As you will need some custom inventories with the information about your portal, [the Living Atlas Ansible Generator](https://github.com/living-atlases/generator-living-atlas) command line tool or its more easy web interface [https://generator.l-a.site/](https://generator.l-a.site/) will do this for you simplifying the use of the previous repository. You can install all the recommended LA modules asking some basic questions and running one simple command `./ansiblew --alainstall=../ala-install all --nodryrun`.
+Alternatively, you can use the [Living Atlas Ansible Generator](https://github.com/living-atlases/generator-living-atlas) command-line tool or its web interface at [https://generator.l-a.site/](https://generator.l-a.site/) to generate custom inventories, then run the deployment with `./ansiblew --alainstall=../ala-install all --nodryrun`.
 
-If you need just to test some virtual machine with some LA basic modules, the [[ala-demo playbook installation|Installation-of-ala-demo]] of the [ala-install README](https://github.com/AtlasOfLivingAustralia/ala-install) is also a good basic start. There are some quite up-to-dates [inventories from our last workshop](https://github.com/AtlasOfLivingAustralia/ala-install/blob/master/ansible/inventories/workshop/) in that repository.
-
-We are reviewing the [use](https://github.com/bioatlas/ala-docker) of [Docker](https://vertigoala.github.io/docs/) & Debian packages for simplify even more all this process.
+For advanced users who prefer to work directly with ansible, the [ala-install repository](https://github.com/AtlasOfLivingAustralia/ala-install) contains all the playbooks. Some up-to-date [workshop inventories](https://github.com/AtlasOfLivingAustralia/ala-install/blob/master/ansible/inventories/workshop/) are available there as reference.
 
 ### Additional recommendations
 
@@ -103,7 +101,7 @@ If these basic services are not running correctly, other depending modules will 
 
 Probably one of the first things you want to do is to [[style your LA modules|Styling-the-web-app]] with your branding.
 
-The `ala-demo` playbook and the LA ansible generator installs for you some basic branding in `/srv/yourdomain.org/www`. But you can get more information in the previous link.
+The LA Toolkit and the LA ansible generator install some basic branding in `/srv/yourdomain.org/www`. But you can get more information in the previous link.
 
 The https://github.com/living-atlases/base-branding is a good start in order to have a more advanced branding to start with and personalize.
 
