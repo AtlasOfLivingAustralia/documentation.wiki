@@ -27,7 +27,7 @@ The core set of components that an Living Atlas will require as a starting point
 * Data registry (component name: `collectory`, example: [UK registry](https://registry.nbnatlas.org))
 * Occurrence search UI (component name: `biocache-hub`, example: [ALA occurrence search](https://biocache.ala.org.au))
 * Occurrence web services (component name: `biocache-service`)
-* Occurrence data loading tools (component name: `biocache-store` aka `biocache-cli`)
+* Occurrence data loading tools (component name: `biocache-store` aka `biocache-cli`) *(legacy — new installations use [pipelines](Pipelines-process-overview))*
 * Image service (component name: `image-service`, example: [ALA images](https://images.ala.org.au))
 * `Apache SOLR`
 * `Apache Cassandra`
@@ -41,7 +41,7 @@ These components will give a Living Atlas installation the following capabilitie
 * image storage and serving
 * basic mapping capabilities
 
-These components are installed as part of the [ALA demo installation scripts](https://github.com/AtlasOfLivingAustralia/ala-install#setup-the-living-atlas-demo). This is the recommended starting point for projects in the initial phase of looking at the Living Atlases components for their project.
+These components are installed as part of the [la-toolkit](https://github.com/living-atlases/la-toolkit) (recommended) or the [ala-install ansible scripts](https://github.com/AtlasOfLivingAustralia/ala-install). This is the recommended starting point for projects in the initial phase of looking at the Living Atlases components for their project.
 
 ### Additional components - advanced installations
 

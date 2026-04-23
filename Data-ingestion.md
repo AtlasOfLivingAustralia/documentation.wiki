@@ -1,5 +1,9 @@
 ##  Table of Contents
 
+> ⚠️ **Legacy:** This page describes data ingestion using the legacy `biocache-store` backend.
+> For new installations, use [pipelines](Pipelines-process-overview) instead.
+> This content is kept for reference for existing `biocache-store` deployments.
+
 <!--ts-->
 * [Ingest of resources](#ingest-of-resources)
   * [Just a Dataset](#just-a-dataset)

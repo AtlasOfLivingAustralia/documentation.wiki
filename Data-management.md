@@ -1,4 +1,9 @@
 ## Overview
+
+> ⚠️ **Legacy:** This page describes data management using the legacy `biocache-store` backend.
+> For new installations, use [pipelines](Pipelines-process-overview) instead.
+> This content is kept for reference for existing `biocache-store` deployments.
+
 This page will cover the process of management of data resource :
 * How to update data resource
 * Provider codes

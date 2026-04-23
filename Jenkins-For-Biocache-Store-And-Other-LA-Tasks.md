@@ -1,5 +1,9 @@
 ## Introduction
 
+> ⚠️ **Legacy:** This page describes using Jenkins with the legacy `biocache-store` backend.
+> For new installations, use [pipelines](Pipelines-process-overview) instead.
+> This content is kept for reference for existing `biocache-store` deployments.
+
 We explain in this page how to use jenkins as a task manager for `biocache-store` jobs and other LA operations.
 
 Running `biocache-store` from jenkins has some advantages:

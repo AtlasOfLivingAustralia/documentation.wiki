@@ -1,5 +1,8 @@
 ### Sample and Index against layers
 
+> ⚠️ **Legacy:** This page describes sampling and indexing using the legacy `biocache-store` backend.
+> For new installations, use [pipelines](Pipelines-process-overview) instead.
+
 ## Introduction
 
 In this page we document how to:
