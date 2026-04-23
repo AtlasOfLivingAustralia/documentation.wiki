@@ -64,7 +64,7 @@ Take into account some basic and recommended tasks [[before start your LA instal
 
 ### Need an initial extra help?
 
-To deploy a LA node is not an easy task. So furthermore our yearly in-person workshops we have a procedure based on [remote sessions to bootstrap and/or launch a new LA instance](https://tinyurl.com/la-bootstrap-sessions) within an institution with our help.
+To deploy a LA node is not an easy task. In addition to our yearly in-person workshops we have a procedure based on [remote sessions to bootstrap and/or launch a new LA instance](https://tinyurl.com/la-bootstrap-sessions) within an institution with our help.
 
 These sessions help newcomers to have an overview of the LA modules.
 
@@ -101,7 +101,7 @@ If these basic services are not running correctly, other depending modules will 
 
 ### Styling the LA modules
 
-Probably one of the first things you wanna do is to [[style your LA modules|Styling-the-web-app]] with your branding.
+Probably one of the first things you want to do is to [[style your LA modules|Styling-the-web-app]] with your branding.
 
 The `ala-demo` playbook and the LA ansible generator installs for you some basic branding in `/srv/yourdomain.org/www`. But you can get more information in the previous link.
 
@@ -109,7 +109,7 @@ The https://github.com/living-atlases/base-branding is a good start in order to 
 
 ### Logger basic configuration
 
-You should allowlisting your IPs in the logger admin interface to allow correct log recollection from that IPs.
+You should allowlist your IPs in the logger admin interface to allow correct log collection from those IPs.
 This is done in "Admin > Remote Addresses", that is `/admin/remoteAddress` URL. More info [here](https://github.com/AtlasOfLivingAustralia/documentation/wiki/Logger-service). 
 
 ### Enable CAS and https
@@ -174,7 +174,7 @@ More [info](https://github.com/AtlasOfLivingAustralia/ala-charts-plugin/).
 
 #### GBIF Account in collectory
 
-In order to use the GBIF API in the collectory (useful tu use the [repatriation tools](https://github.com/AtlasOfLivingAustralia/collectory-plugin/pull/185),...) configure an user/password in you inventories and reconfigure your collectory.
+In order to use the GBIF API in the collectory (useful to use the [repatriation tools](https://github.com/AtlasOfLivingAustralia/collectory-plugin/pull/185),...) configure a user/password in your inventories and reconfigure your collectory.
 
 ```
 [collectory:vars]

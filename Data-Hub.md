@@ -25,7 +25,7 @@ A display of a subset is a Hub. Hubs can be regional, taxonomic and thematic (de
 - - -
 One LA portal can have a lot of Hubs, each of them focused on different data and environnements: one can be about the data inside a specific region, an institution (like an Herbarium), another can show the data about a species in the 20s, et cetera.
 
-Hubs can have differents active modules inside them, each of them are independant from the others (at least on the front-end).
+Hubs can have different active modules inside them, each of them are independent from the others (at least on the front-end).
 - - -
 ## Hub Examples
 

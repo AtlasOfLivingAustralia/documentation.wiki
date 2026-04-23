@@ -411,7 +411,7 @@ If you try to deploy several servers in the same VM, [[see this section|Before-S
 
 #### Start error because a circular dependency
 
-If you enable the `collectory` cache in `biocache-service` with `caches.collections.enabled=true` (or `caches_collections_enabled=true` in you inventory, and you have the `collectory` and `biocache-service` in the same server, you can suffer a failed start because you have a circular dependency trying to boot both service at the same time. You'll see in your tomcat's `biocache-service.log`:
+If you enable the `collectory` cache in `biocache-service` with `caches.collections.enabled=true` (or `caches_collections_enabled=true` in your inventory, and you have the `collectory` and `biocache-service` in the same server, you can suffer a failed start because you have a circular dependency trying to boot both service at the same time. You'll see in your tomcat's `biocache-service.log`:
 ```
 2020-06-03 18:53:43,237 [biocache-ws.l-a.site-startStop-1] ERROR au.org.ala.biocache.util.CollectionsCache  (CollectionsCache.java:197) - RestTemplate error: 504 Gateway Time-out org.springframework.web.client.HttpServerErrorException: 504 Gateway Time-out
 ```
@@ -483,7 +483,7 @@ If during the generation of a new index you get this message `null has been blac
 
 #### Duplicate author names
 
-If you are using a `scientificName` in you DWCA including `scientificNameAuthoship`, you can generate wrong species names in your BIE service with duplicate author names. See [[this section of nameindexer page for more details|Name-indexer#about-using-the-gbif-backbone]].
+If you are using a `scientificName` in your DWCA including `scientificNameAuthoship`, you can generate wrong species names in your BIE service with duplicate author names. See [[this section of nameindexer page for more details|Name-indexer#about-using-the-gbif-backbone]].
 
 ### CAS/Userdetails/CAS-Management
 

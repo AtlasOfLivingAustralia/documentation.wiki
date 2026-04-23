@@ -52,7 +52,7 @@ If you want to use external **authentication via CAS** (like Google, Github, Fac
 
 ### ALA new keys
 
-For creating API keys you should be authenticated in you CAS system via `https://auth.l-a.site/cas/login` and have a `ROLE_ADMIN`. See [[Roles|User-Roles-and-Services]] for more info. Then you will able to create keys in your `https://auth.l-a.site/apikey`.
+For creating API keys you should be authenticated in your CAS system via `https://auth.l-a.site/cas/login` and have a `ROLE_ADMIN`. See [[Roles|User-Roles-and-Services]] for more info. Then you will able to create keys in your `https://auth.l-a.site/apikey`.
 
 In general it's better to use these generated new keys in old LA deployments instead of the dummy keys provided in the sample inventories.
 

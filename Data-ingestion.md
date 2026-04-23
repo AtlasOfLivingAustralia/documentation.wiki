@@ -7,7 +7,7 @@
     * [In case of a big dataresource ( &gt; 50k records and &lt; 8m)](#in-case-of-a-big-dataresource---50k-records-and--8m)
     * [In case of a really big dataresource ( DwC-A size &gt; 1 Go)](#in-case-of-a-really-big-dataresource--dwc-a-size--1-go)
   * [All of your resources](#all-of-your-resources)
-* [Use &amp; good pratices of Biocache](#use--good-pratices-of-biocache)
+* [Use &amp; good practices of Biocache](#use--good-practices-of-biocache)
 * [Command for spatial module](#command-for-spatial-module)
 * [Checks after ingestions](#checks-after-ingestions)
 
@@ -94,7 +94,7 @@ With the `-t` option, you will give the number of CPU you want to use for the pr
 
 With the `-ps` option, you will give the number of occurrences per pages on SOLR.
 
-## Use & good pratices of Biocache
+## Use & good practices of Biocache
 
 You can run these task via [[Jenkins|Jenkins-For-Biocache-Store-And-Other-LA-Tasks|]] so you can store logs of tasks, and share tasks with your team.
 

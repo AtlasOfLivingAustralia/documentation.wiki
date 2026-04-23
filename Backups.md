@@ -77,7 +77,7 @@ Once the new core is successfully created, click the new core and see if all det
 
 When ready, you can use the 'Swap' feature to use the backup.
 
-# Backup : Good pratices
+# Backup: Good Practices
 
 @todo : Good practices to add
 
