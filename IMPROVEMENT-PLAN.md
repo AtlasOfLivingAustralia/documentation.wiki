@@ -68,7 +68,7 @@ Move untracked files into the appropriate folder without breaking any existing t
 
 > **Note:** `Presenting-the-La-Toolkit.md` (the `.md` file) **stays in root** — it is tracked in git. Link to the la-toolkit GitHub repo directly in Quick Start, not to this presentation.
 
-### Status: ⬜ TODO
+### Status: ✅ Done (2026-04)
 
 ---
 
@@ -86,7 +86,7 @@ Move untracked files into the appropriate folder without breaking any existing t
 - `LA-Quick-Start-Guide.md` → various minor issues to audit
 - General: inconsistent capitalisation in headings across multiple files
 
-### Status: ⬜ TODO
+### Status: ✅ Done (2026-04) — 11 files corrected
 
 ---
 
@@ -110,9 +110,9 @@ Add blockquote legacy notices at the top of deprecated sections. Do not remove c
 | `Sample-And-Index.md` | Verify: biocache-store or pipelines? |
 | `Infrastructure-Requirements.md` | `biocache-store aka biocache-cli` mention |
 | `LA-Quick-Start-Guide.md` | Remove ala-demo recommendation; replace with la-toolkit |
-| `building-from-source.md` | Audit for outdated build instructions |
+| `building-from-source.md` | Audit for outdated build instructions — file is empty, no action needed |
 
-### Status: ⬜ TODO
+### Status: ✅ Done (2026-04)
 
 ---
 
@@ -130,7 +130,7 @@ Add blockquote legacy notices at the top of deprecated sections. Do not remove c
 
 **Key constraint:** Do not change the filename or any anchor URLs. Edit body text only.
 
-### Status: ⬜ TODO
+### Status: ✅ Done (2026-04)
 
 ---
 
