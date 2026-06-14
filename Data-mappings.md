@@ -1,3 +1,7 @@
+> ⚠️ **Note:** Steps 1–4 on this page (Collectory configuration of provider codes, institutions, and collections) apply to all Living Atlas deployments.
+> Step 5 (processing and indexing) describes the legacy `biocache-store` approach.
+> For new installations, use [pipelines](Pipelines-process-overview) for data processing instead of biocache commands.
+
 * [Introduction](#introduction)
 * [Overview](#overview)
 * [STEP 1: Find DwC-A Provider Values (institutionCode and collectionCode) in occurrence dataset](#step-1-find-dwc-a-provider-values-institutioncode-and-collectioncode-in-occurrence-dataset)
