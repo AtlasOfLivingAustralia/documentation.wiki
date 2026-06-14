@@ -60,6 +60,6 @@ In addition to the core components, the following components can be setup to enh
 
 ### Additional requirements
 
-* [spark hardware requirements](https://spark.apache.org/docs/0.9.1/hardware-provisioning.html)
+* [spark hardware requirements](https://spark.apache.org/docs/latest/hardware-provisioning.html)
 * [zookeeper hardware requirements](https://zookeeper.apache.org/doc/r3.3.3/zookeeperAdmin.html#Single+Machine+Requirements)
 * [hdfs storage calculation](http://hadooptutorial.info/formula-to-calculate-hdfs-nodes-storage/)
