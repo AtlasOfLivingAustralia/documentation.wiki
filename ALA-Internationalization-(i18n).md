@@ -27,6 +27,9 @@ For the rest of header/footer strings to internationalize [here a sample of usag
 
 ## UI lang selection via Grails
 
+> ⚠️ **Legacy:** The plugin installation method below (`BuildConfig.groovy`) applies to Grails 2/3 projects.
+> Current ALA modules use Grails 6 with Gradle (`build.gradle`). Consult the [ala-i18n](https://github.com/living-atlases/ala-i18n) project for the current approach to packaging and deploying translations.
+
 Here you have the instructions to do the correctly configuration of lang-selector plugin in your module.
 Now, we are going to suppose that you want to install and configure this plugin in generic-hub.
 
