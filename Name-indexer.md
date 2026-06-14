@@ -2,6 +2,10 @@ Name indexing happens during the "processing" phase of ingestion. If a customise
 
 ## Using the playbook nameindexer-standalone.yml
 
+> ⚠️ **Legacy:** The tutorial below uses Vagrant, which is now deprecated upstream.
+> For current deployments, run the `nameindexer-standalone.yml` playbook directly against a cloud or VM instance.
+> See [Setup a LA demo using microstack](Setup-a-LA-demo-using-microstack) or use [la-toolkit](https://github.com/living-atlases/la-toolkit) for instance management.
+
 Assuming you have an instance of ALA portal running, when you need to use your own name index, or update the existing name index, you want to run it separately so it doesn't potentially break the running service.
 
 So as the tutorial of building a customised name index, we start from a vanilla vagrant ubuntu box.
@@ -73,6 +77,9 @@ After regenerating the name index, in your `/data/lucene` directory, you'll see 
 To use the new name index, you can zip these two directories and unzip and replace the same one on your production site in the VMs that use nameindex (that is, `bie-index`, `biocache-cli`, `specieslists`, `sandbox`, `biocache-service`).
 
 ## Reindexing your data with the new name index
+
+> ⚠️ **Legacy:** The commands below (`biocache process`, `biocache index`) apply to legacy `biocache-store` deployments.
+> For new pipelines-based installations, trigger reprocessing via the [pipelines Jenkins jobs](Jenkins-for-Pipelines) or `la-pipelines` CLI.
 
 The next step would be to update the occurrence `solr` index to use this new name index.
 
