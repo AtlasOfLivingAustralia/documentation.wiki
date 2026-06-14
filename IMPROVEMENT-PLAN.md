@@ -134,16 +134,81 @@ Add blockquote legacy notices at the top of deprecated sections. Do not remove c
 
 ---
 
-## Phase 5 — KB Ollama integration (future / advanced)
+## Phase 5 — KB-assisted audit
 
-Once the Ollama KB is generated from all ALA repos via la-toolkit:
+Using the `living-atlas-kb` MCP (collection `la_toolkit_kb`, ~470k documents from ALA/LA source repos)
+to verify documentation accuracy against real source code, detect dead links, find coverage gaps,
+and mark remaining legacy content. Each edit cites KB evidence; one commit per file.
 
-- Audit version numbers mentioned in docs vs actual current versions in repos
-- Identify pages describing changed flows (e.g. CAS → OIDC migration)
-- Identify dead links (404s to GitHub files that moved or were deleted)
-- Propose targeted updates with evidence from source code
+**Methodology:** for each target page — enumerate verifiable claims → query KB → record finding in
+`drafts/kb-audit-findings.md` (not committed) → manual review → edit body text only → commit.
 
-### Status: ⬜ FUTURE
+> ⚠️ **CAS note:** CAS is still in use. Do not mark CAS as legacy. OIDC is documented as a
+> newer alternative, not a mandatory replacement.
+
+### 5.1 — Installation & deployment
+
+**Pages:** `LA-Quick-Start-Guide.md`, `Infrastructure-Requirements.md`,
+`Before-Start-Your-LA-Installation.md`, `Requirements.md`, `LA-Deployment-Types.md`,
+`Common-challenges-in-LA-new-deployments.md`, `Installation-of-ala-demo.md`,
+`Setup-a-LA-demo-using-microstack.md`
+
+**Focus:** supported OS versions, Ansible versions, la-toolkit role, Vagrant deprecation status.
+
+**Status:** ⬜ TODO
+
+### 5.2 — Data ingestion: pipelines vs biocache-store
+
+**Pages:** `Data-ingestion.md`, `Data-management.md`, `Data-mappings.md`, `Sample-And-Index.md`,
+`Pipelines-process-overview.md`, `pipelines-extra-steps.md`,
+`Spark-hadoop-commands-for-pipelines.md`, `Name-indexer.md`,
+`Jenkins-for-Pipelines.md`, `Jenkins-For-Biocache-Store-And-Other-LA-Tasks.md`
+
+**Focus:** verify Phase 3 legacy notices are correct; find remaining biocache-store mentions without notice.
+
+**Status:** ⬜ TODO
+
+### 5.3 — Auth & security (⚠️ CAS still in use)
+
+**Pages:** `ALA-AUTH-with-CAS-2.md`, `CAS-postinstall-steps.md`, `OIDC.md`, `API-Keys.md`,
+`Basic-Auth-in-your-LA-node-without-CAS.md`, `Secure-your-LA-infrastructure.md`,
+`User-Roles-and-Services.md`, CAS row in `CONTRIBUTING.md`
+
+**Focus:** CAS and OIDC as parallel valid paths; verify config params against source; fix CONTRIBUTING.md CAS row.
+
+**Status:** ⬜ TODO
+
+### 5.4 — Troubleshooting & i18n
+
+**Pages:** `Troubleshooting.md`, `Troubleshooting-biocache‐service.md`,
+`Known-issues-in-LA-Internationalization.md`, `Introduction.md` (i18n), `Translate.md`, `Know-issues.md`
+
+**Focus:** accuracy of error/flow descriptions, log paths, commands.
+
+**Status:** ⬜ TODO
+
+### 5.5 — Dead link sweep (cross-cutting)
+
+Check all tracked pages for broken GitHub and external links. Use KB for GitHub paths,
+WebFetch for external URLs.
+
+**Known candidates:** `biocache-store/blob/...` links, `tinyurl.com/la-bootstrap-sessions`,
+`generator.l-a.site`, `crowdin.com/project/ala-i18n`.
+
+**Status:** ⬜ TODO
+
+### 5.6 — Gap analysis
+
+Topics present in source code but absent/thin in docs (e.g. step-by-step la-toolkit guide,
+full OIDC setup). Drafts only — no new committed pages unless filling a clear 404 or gap.
+
+**Status:** ⬜ TODO
+
+### 5.7 — Apply & close
+
+Apply reviewed edits, update sub-phase statuses here, add KB methodology note to `CONTRIBUTING.md`.
+
+**Status:** ⬜ TODO
 
 ---
 
