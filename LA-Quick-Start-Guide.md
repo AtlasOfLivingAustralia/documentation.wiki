@@ -125,7 +125,7 @@ With `CAS`, `userdetails` and `apikeys` running you should [[create and configur
 
 ### Upload image-service licenses
 
-To finish the `image-service` installation use the ` https://images.your-l-a.site/admin` screen to load the licence information from `ala-install` files `ansible/roles/image-servicefiles/licence_mappings.csv` and `ansible/roles/image-service/files/licences.csv`.
+To finish the `image-service` installation use the ` https://images.your-l-a.site/admin` screen to load the licence information from `ala-install` files `ansible/roles/image-service/files/licence_mappings.csv` and `ansible/roles/image-service/files/licences.csv`.
 
 ### Configure properly sending mails
 
