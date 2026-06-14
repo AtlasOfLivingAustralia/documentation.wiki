@@ -2,6 +2,10 @@ The ALA Portal requires several components like Java, Tomcat and Cassandra, as w
 
 Besides Ansible playbooks, if you don't have a Linux instance ready, or just want to set up a clean on for this ALA Portal, you can consider the following two tools to create a clean instance:
 
+> ⚠️ **Legacy:** Vagrant-based local setup was used more in the past and is now deprecated upstream.
+> For current local demo deployments, see [Setup a LA demo using microstack](Setup-a-LA-demo-using-microstack)
+> or use [la-toolkit](https://github.com/living-atlases/la-toolkit) against a cloud instance instead.
+
 * [Vagrant](http://www.vagrantup.com/): Create and configure a virtual machine to host the ALA portal;
 * [VirtualBox](http://www.vagrantup.com/): The container of virtual machines;
 
@@ -17,7 +21,7 @@ Using a Macintosh as an example, here are steps to get these tools ready:
         $ brew install ansible
 
 The recommended minimal server requirements are:
-* Virtual machine with Ubuntu 18.04.
+* Virtual machine with Ubuntu 20.04.
 * 100GB of free disk storage (ideally SSD), the indexing and processing of data consumes space very fast.
 * 32 GB RAM.
 * 2 CPUs.
