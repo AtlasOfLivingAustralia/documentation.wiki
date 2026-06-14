@@ -155,7 +155,7 @@ and mark remaining legacy content. Each edit cites KB evidence; one commit per f
 
 **Focus:** supported OS versions, Ansible versions, la-toolkit role, Vagrant deprecation status.
 
-**Status:** ⬜ TODO
+**Status:** ✅ Done — Ubuntu version updated, Vagrant deprecated, image-service path fixed, Ansible version gap filled.
 
 ### 5.2 — Data ingestion: pipelines vs biocache-store
 
@@ -166,7 +166,7 @@ and mark remaining legacy content. Each edit cites KB evidence; one commit per f
 
 **Focus:** verify Phase 3 legacy notices are correct; find remaining biocache-store mentions without notice.
 
-**Status:** ⬜ TODO
+**Status:** ✅ Done — Legacy notices confirmed on Data-ingestion.md, Data-management.md, Sample-And-Index.md, Jenkins page; added to Data-mappings.md (STEP 5) and Name-indexer.md (Vagrant tutorial + Reindexing section).
 
 ### 5.3 — Auth & security (⚠️ CAS still in use)
 
@@ -176,7 +176,7 @@ and mark remaining legacy content. Each edit cites KB evidence; one commit per f
 
 **Focus:** CAS and OIDC as parallel valid paths; verify config params against source; fix CONTRIBUTING.md CAS row.
 
-**Status:** ⬜ TODO
+**Status:** ✅ Done — CONTRIBUTING.md CAS row corrected (CAS still active, OIDC is alternative not replacement); CAS pages verified accurate; OIDC.md framing confirmed correct; User-Roles-and-Services.md GitHub link verified live.
 
 ### 5.4 — Troubleshooting & i18n
 
@@ -185,7 +185,7 @@ and mark remaining legacy content. Each edit cites KB evidence; one commit per f
 
 **Focus:** accuracy of error/flow descriptions, log paths, commands.
 
-**Status:** ⬜ TODO
+**Status:** ✅ Done — Legacy notice added to Troubleshooting.md (biocache-store debug subsection); BuildConfig.groovy legacy notices added to ALA-Internationalization-(i18n).md and Introduction.md; Troubleshooting-biocache-service.md and Known-issues pages needed no changes.
 
 ### 5.5 — Dead link sweep (cross-cutting)
 
@@ -195,20 +195,20 @@ WebFetch for external URLs.
 **Known candidates:** `biocache-store/blob/...` links, `tinyurl.com/la-bootstrap-sessions`,
 `generator.l-a.site`, `crowdin.com/project/ala-i18n`.
 
-**Status:** ⬜ TODO
+**Status:** ✅ Done — tinyurl, generator.l-a.site, crowdin, biocache-store blob, ala-cas-5 commit all LIVE; Spark 0.9.1 link (Infrastructure-Requirements.md) was dead (HTTP 404) → fixed to `/docs/latest/`.
 
 ### 5.6 — Gap analysis
 
 Topics present in source code but absent/thin in docs (e.g. step-by-step la-toolkit guide,
 full OIDC setup). Drafts only — no new committed pages unless filling a clear 404 or gap.
 
-**Status:** ⬜ TODO
+**Status:** ✅ Done — Ansible version requirement (2.17.3 core / 10.3.0 community) added to Before-Start-Your-LA-Installation.md; Java/Grails version gap noted but skipped (insufficient direct KB evidence).
 
 ### 5.7 — Apply & close
 
 Apply reviewed edits, update sub-phase statuses here, add KB methodology note to `CONTRIBUTING.md`.
 
-**Status:** ⬜ TODO
+**Status:** ✅ Done
 
 ---
 

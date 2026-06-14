@@ -94,6 +94,17 @@ Before editing a tracked `.md` file:
 - [ ] No example URLs modified
 - [ ] If marking something deprecated, legacy notice added at section top
 
+## KB-assisted accuracy verification
+
+When verifying whether documented claims (versions, paths, commands, deprecations) are still accurate,
+use the `living-atlas-kb` MCP (collection `la_toolkit_kb`, ~470k documents indexed from ALA/LA source
+repos). Query it with `query_ala_kb` before making a factual change.
+
+**Rule:** no factual edit without KB evidence cited in `drafts/kb-audit-findings.md` (relevance score +
+source path). The KB orients — it does not decide; human review is still required.
+
+Severities used in the findings log: `error-factual` · `version-outdated` · `dead-link` · `gap` · `mark-legacy`.
+
 ## Commit conventions
 
 One commit per file changed. Commit message format:
