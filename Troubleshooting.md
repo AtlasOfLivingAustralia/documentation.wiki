@@ -466,6 +466,9 @@ This is usually a [[mapping issue|Data-mappings]]. But sometimes if numbers don'
 ![](/AtlasOfLivingAustralia/documentation/wiki/img/wrong-occurrences.png)
 
 
+> ⚠️ **Legacy:** The instructions below apply to legacy `biocache-store` / `biocache-cli` deployments.
+> For pipelines-based installations, check pipeline logs in HDFS or via the [Jenkins for Pipelines](Jenkins-for-Pipelines) jobs.
+
 #### Enable debugging in biocache-store
 
 Change `INFO` to `DEBUG` in:
