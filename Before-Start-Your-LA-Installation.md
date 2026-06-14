@@ -55,6 +55,12 @@ and the next `ssh` lessons of this course.
 
 Do you have problems using `ssh`, `scp` or `sftp`, give a try to [this graphical ssh/sftp client](https://github.com/subhra74/snowflake).
 
+#### Ansible version
+
+The `ala-install` playbooks require a specific version of Ansible. The current supported version is **2.17.3** (core) and **10.3.0** (community). Note that many Linux package managers ship older versions of Ansible — you may need to install it via `pip` rather than `apt`. See the [ala-install README](https://github.com/AtlasOfLivingAustralia/ala-install) for installation instructions.
+
+> **Note:** If you are using [la-toolkit](https://github.com/living-atlases/la-toolkit), the required Ansible version is managed for you.
+
 ### Default user (ubuntu)
 
 You need some user that `ansible` will use to access to your server, by default `ubuntu`. It's recommended to use some passwordless `ssh` strategy (`ssh` keys without passwords or better using `ssh-agent`).
