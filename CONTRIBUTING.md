@@ -64,7 +64,7 @@ For a full page that is legacy, for instance, in the case of the backend:
 |---|---|---|
 | `biocache-store` (Scala) | Legacy backend | [pipelines](Pipelines-process-overview) |
 | `ala-demo` playbook | Obsolete | [la-toolkit](https://github.com/living-atlases/la-toolkit) |
-| CAS 5.x manual install docs | Partially outdated | OIDC / la-toolkit managed install |
+| CAS 5.x auth stack | Still in active use | Install via la-toolkit (recommended); OIDC is a supported auth protocol on top of CAS (since ala-install 2.1.14) — CAS components remain deployed |
 | Confluence exports in `conflu/` | Historical reference only | — |
 
 ## Recommended Install Method
