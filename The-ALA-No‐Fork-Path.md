@@ -75,20 +75,21 @@ Imagine the LA community as gardeners sharing a common seed bank: the upstream A
 repositories. Everyone grows from the same stock, and everyone is expected to deposit
 back what they select.
 
-One dry summer, one of your plants survives where the others fail. You harvest it,
-you eat it, you move on. You did nothing wrong, the harvest was yours. You may even
-keep re-sowing that plant in your own garden for a few seasons, so the variety is not
-gone: it just lives in one garden only, undeposited and undocumented. It survives as
-long as the gardener who knows it stays on the team, and it disappears the day that
-person leaves and the next gardener sows from the common stock again. Meanwhile
-everyone else, including the rest of the bank, sows the same stock as before.
+One dry summer, one of your plants survives where the others fail. You eat the fruit
+and you keep a handful of its seed in your own shed for next season. You did nothing
+wrong, the harvest was yours. But that seed never reaches the bank: it stays in one
+garden only, in an unlabelled jar. The variety lasts as long as the gardener who knows
+what is in that jar stays on the team, and it is gone the day that person leaves and
+the next gardener sows from the common stock again. Meanwhile everyone else keeps
+sowing the same stock as before, and losing the same plants every dry summer.
 
 What this looks like in practice:
 
-- **Saving the seed costs a little more than eating the tomato.** Letting the fruit
-  ripen, drying it, labelling it: that extra step is the distance between "it works
-  on our portal" and offering the change back to the shared codebase. The work lands
-  right when the problem has already stopped hurting you.
+- **Depositing the seed costs a little more than keeping it in your shed.** Labelling
+  the jar, writing down what the plant survived, walking it to the bank: that extra
+  step is the distance between "it works on our portal" and offering the change back
+  to the shared codebase. The work lands right when the problem has already stopped
+  hurting you.
 - **The label matters as much as the seed.** An unlabelled bag helps nobody. Neither
   does a change with no explanation of what was broken and what it now does.
 - **Seeds locked in a shed are not in the bank.** A private repository, or a public
@@ -101,8 +102,9 @@ What this looks like in practice:
 
 None of this requires bad faith, only silence.
 
-> You ate the good tomato and did not save the seed. You did nothing wrong, but
-> that variety now grows in one garden only, and only for as long as you remember it.
+> You kept the good tomato's seed in your own shed and never took it to the bank.
+> You did nothing wrong, but that variety now grows in one garden only, for as long
+> as someone there still remembers the jar.
 
 ### How you actually deposit a seed
 
