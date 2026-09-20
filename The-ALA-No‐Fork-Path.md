@@ -63,6 +63,7 @@ What happens to those local changes of other LA team? They quickly drift out of 
 And it gets even worse: local changes, since they are not generalized, are usually of interest only to the team that made them. Other teams cannot benefit from those improvements, nor can they help maintain them.
 
 And that’s why, if a LA local team wants to fix errors, improve a chapter, or add a new section, it’s essential to send those changes promptly to the editors and authors. That way they can review and incorporate them, and—if accepted—your improvements will be included in future editions for everyone’s benefit.
+
 ---
 
 ## Another metaphor: the community seed bank
