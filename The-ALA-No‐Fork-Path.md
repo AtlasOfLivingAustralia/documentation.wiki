@@ -63,6 +63,64 @@ What happens to those local changes of other LA team? They quickly drift out of 
 And it gets even worse: local changes, since they are not generalized, are usually of interest only to the team that made them. Other teams cannot benefit from those improvements, nor can they help maintain them.
 
 And that’s why, if a LA local team wants to fix errors, improve a chapter, or add a new section, it’s essential to send those changes promptly to the editors and authors. That way they can review and incorporate them, and—if accepted—your improvements will be included in future editions for everyone’s benefit.
+---
+
+## Another metaphor: the community seed bank
+
+The book metaphor above describes the big, deliberate fork. Most divergence does
+not start there. It starts with a small fix that nobody thinks of as a fork at all.
+
+Imagine the LA community as gardeners sharing a common seed bank: the upstream ALA
+repositories. Everyone grows from the same stock, and everyone is expected to deposit
+back what they select.
+
+One dry summer, one of your plants survives where the others fail. You harvest it,
+you eat it, you move on. You did nothing wrong, the harvest was yours. You may even
+keep re-sowing that plant in your own garden for a few seasons, so the variety is not
+gone: it just lives in one garden only, undeposited and undocumented. It survives as
+long as the gardener who knows it stays on the team, and it disappears the day that
+person leaves and the next gardener sows from the common stock again. Meanwhile
+everyone else, including the rest of the bank, sows the same stock as before.
+
+What this looks like in practice:
+
+- **Saving the seed costs a little more than eating the tomato.** Letting the fruit
+  ripen, drying it, labelling it: that extra step is the distance between "it works
+  on our portal" and offering the change back to the shared codebase. The work lands
+  right when the problem has already stopped hurting you.
+- **The label matters as much as the seed.** An unlabelled bag helps nobody. Neither
+  does a change with no explanation of what was broken and what it now does.
+- **Seeds locked in a shed are not in the bank.** A private repository, or a public
+  copy that nobody ever checks against the original, looks like sharing but is not.
+  If no one can see what you changed, review it and sow it themselves, the variety
+  is still lost.
+- **Whoever does not deposit re-sows the same thing every year.** Several LA nodes
+  have spent seasons fighting the same pest, each inventing its own remedy, each
+  paying the full cost alone.
+
+None of this requires bad faith, only silence.
+
+> You ate the good tomato and did not save the seed. You did nothing wrong, but
+> that variety now grows in one garden only, and only for as long as you remember it.
+
+### How you actually deposit a seed
+
+In our tooling these words mean:
+
+- **Upstream** is the seed bank itself: the official ALA repositories everyone
+  grows from.
+- **An issue** is a note left at the bank saying "this plant failed here, this is
+  what I saw". It costs minutes and it already counts as depositing. You do not
+  need to know how to fix it.
+- **A pull request (PR)** is handing over the actual seed with its label: your
+  change, plus a short description, offered to the ALA maintainers. They review it,
+  ask questions if needed, and if accepted it becomes part of the next release and
+  is maintained by the community from then on.
+
+The threshold is lower than people assume. A change that never goes upstream is not
+a fix, it is a debt that comes due at every upgrade. Your team pays it first, and the
+whole community pays it again every time another node has to solve the same problem
+from scratch.
 
 ---
 
