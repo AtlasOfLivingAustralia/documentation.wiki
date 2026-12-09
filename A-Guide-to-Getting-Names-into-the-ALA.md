@@ -98,6 +98,8 @@ import.sequence=collectory,taxonomy-all,denormalise,conservation-lists,link-iden
 You may also want to modify the contents of `conservation-lists.json` and `image-lists.json` in the same directory. These are documented at https://github.com/AtlasOfLivingAustralia/bie-index
 Once you are happy, go to your server `http://localhost/bie-index/admin` and choose the "Import All" option. Click on the button and watch the log expand as it steps through the elements in the import sequence. The above sequence will first pull in all the data providers, data resources, collections, institutions, etc. from the `collectory`, then import all the taxa from `DwCAs` in `/data/bie/import` then denormalise the taxonomy and link synonyms, then load conservation status information, then scan for unique human readable links to species, then scan for images and finally load an estimate of the occurrences for each taxon into the index.
 
+If you use species lists (conservation lists, vernacular names, etc.), [[rematch them|Name-indexer#rematching-your-species-lists-with-the-new-name-index]] against the new name index before this import.
+
 ## Step 5: Configure your Species Subgroups
 
 Also probably you should [[configure your species subgroups]] to match this new nameindex hierarchy.

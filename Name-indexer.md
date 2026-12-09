@@ -87,6 +87,16 @@ You can test the `biocache` by processing a single record using `biocache proces
 
 Later you can re-process your data in the biocache with `biocache process -dr [druid]` and re-index your data to see the changes `biocache index -dr [druid]`. But probably you will need a [full reindex](https://github.com/AtlasOfLivingAustralia/documentation/wiki/A-Guide-to-Getting-Names-into-the-ALA#step-5-reprocess-and-reindex-the-biocache) of your data.
 
+## Rematching your species lists with the new name index
+
+The species lists tool (`specieslist-webapp`) stores the taxon ID (`guid`/LSID) that each list item was matched to. After changing the name index (a new backbone such as GBIF or Catalogue of Life, or just a newer version of the same one) those IDs can be stale, so the lists have to be rematched:
+
+1. Check that the lists tool uses the new index. Recent versions match names through the `ala-namematching-service` set in `namematching.serviceURL` of the lists configuration (it defaults to the ALA one), so it has to point to your own service, already running with the new index. Older versions read the index directory directly (see the previous sections).
+2. Restart the lists tool: it caches the name matches and that cache does not expire.
+3. As an admin, go to `https://lists.your.site/admin/speciesLists` and click `Rematch All`. The `Rematch` button of each row rematches a single list. `Rematching history` shows the progress and lets you download the full log.
+4. Review the result: an item whose name no longer matches is left without taxon ID.
+5. In the `bie-index` admin (`https://species-ws.your.site/admin`), on the `Import Species Lists` page, run again the imports you use (conservation, vernacular names, wiki URLs, hidden images, species lists). `bie-index` attaches the list data to the taxa using those taxon IDs. If you are doing a full `Import All`, rematch the lists first, as the import sequence includes `conservation-lists`.
+
 ## Supported checklist formats
 
 @Todo : Text to add (maybe images as well)
