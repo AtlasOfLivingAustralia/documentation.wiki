@@ -92,3 +92,33 @@ db.services.updateOne(
 This is the list that the stock `Atlas of Living Australia` CAS service (`ALA-10000003.json` in [ala-cas-5](https://github.com/AtlasOfLivingAustralia/ala-cas-5)) releases. CAS reloads its service registry periodically; restart CAS if the change does not show up after a few minutes.
 
 > **Note:** a hub that writes user properties may also need the `users/write` scope. This is not settled yet.
+
+### Check your OIDC services
+
+This read-only script lists the OIDC services in the CAS service registry and says which ones store capitalised standard scopes or release no user attributes. Do not judge by what cas-management shows: it always labels the standard scopes capitalised (`Openid`, `Email`, `Profile`), even when they are stored correctly in lowercase.
+
+The script is in [this gist](https://gist.github.com/vjrj/1aafbb94240929100dd1af85d9b19124). Download it and run it against the service registry database (`cas-service-registry` by default), with the credentials of your mongo:
+
+```
+curl -fsSLO https://gist.githubusercontent.com/vjrj/1aafbb94240929100dd1af85d9b19124/raw/check-oidc-services.js
+mongosh --quiet -u USER -p PASS --authenticationDatabase admin cas-service-registry check-oidc-services.js
+```
+
+In a docker deployment, copy it into the mongo container and run it there:
+
+```
+docker cp check-oidc-services.js <mongo container>:/tmp/
+docker exec <mongo container> mongosh --quiet -u USER -p PASS --authenticationDatabase admin cas-service-registry /tmp/check-oidc-services.js
+```
+
+Example output:
+
+```
+FIX old_hub (aaa)
+      capitalised scopes: Openid, Email, Profile
+      ReturnAllowedAttributeReleasePolicy with an empty allowedAttributes: releases nothing
+OK  fixed_hub (bbb)
+2 OIDC services checked, 1 to fix.
+```
+
+To fix what it reports, store the scopes in lowercase and see [Release user attributes](#release-user-attributes), or apply the fixes linked in [Automatically create the Client Id and Client Secret](#automatically-create-the-client-id-and-client-secret).
