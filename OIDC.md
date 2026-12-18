@@ -67,7 +67,7 @@ But if you want to do this manually for some reason, here the steps to do it.
 users/read openid email profile ala roles
 ```
 
-cas-management shows the standard scopes by their display name (`Openid`, `Email`, `Profile`); the stored values are lowercase. Copy these values, not the labels, for example when you write a service as JSON or from a script.
+**The scopes are lowercase** (`openid`, `email`, `profile`), even if cas-management shows them capitalised (`Openid`, `Email`, `Profile`). cas-management displays the standard scopes with a capitalised name, but it stores the lowercase value, and the lowercase value is the one that works. Copy the values above, not the labels, for example when you write a service as JSON or from a script.
 
 7) Press the Save icon. Then copy the `Client ID` and `Client Secret` to your LA module configuration, as described at the beginning of this page.
 
